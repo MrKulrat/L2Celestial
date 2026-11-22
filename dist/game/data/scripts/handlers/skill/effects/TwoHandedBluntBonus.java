@@ -108,7 +108,7 @@ public class TwoHandedBluntBonus extends AbstractEffect
 		_mAccuracyMode = params.getEnum("mAccuracyMode", StatModifierType.class, StatModifierType.DIFF);
 		
 		_pCritRateAmount = params.getDouble("pCritRateAmount", params.getDouble("critRateAmount", 0));
-		_pCritRateMode = params.getEnum("pCritRateMode", StatModifierType.class, params.getEnum("critRateMode", StatModifierType.DIFF));
+		_pCritRateMode = params.getEnum("pCritRateMode", StatModifierType.class, params.getEnum("critRateMode", StatModifierType.class, StatModifierType.DIFF));
 		
 		_mCritRateAmount = params.getDouble("mCritRateAmount", 0);
 		_mCritRateMode = params.getEnum("mCritRateMode", StatModifierType.class, StatModifierType.DIFF);
