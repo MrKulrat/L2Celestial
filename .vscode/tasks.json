@@ -1,0 +1,29 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Ant: Build All (jar)",
+            "type": "shell",
+            "command": "ant jar -Dbuild=\"${workspaceFolder}/build\"",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Ant: Build GameServer",
+            "type": "shell",
+            "command": "ant gameserver -Dbuild=\"${workspaceFolder}/build\"",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "Ant: Build LoginServer",
+            "type": "shell",
+            "command": "ant loginserver -Dbuild=\"${workspaceFolder}/build\"",
+            "group": "build",
+            "problemMatcher": []
+        }
+    ]
+}

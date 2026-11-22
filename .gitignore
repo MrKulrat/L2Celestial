@@ -1,0 +1,6 @@
+﻿/build/bin/
+/dist/game/log/
+/dist/login/log/
+/dist/game/cachedir/
+/log/
+*.class
