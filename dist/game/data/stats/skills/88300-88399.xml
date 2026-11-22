@@ -2324,6 +2324,7 @@
 		<targetType>ENEMY</targetType>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>10</abnormalTime>
+		<abnormalType>ALL_SPEED_DOWN</abnormalType>
 		<activateRate>80</activateRate>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>

@@ -285,7 +285,6 @@
 			<npc id="30683" x="83676" y="56144" z="-1520" heading="48000" respawnTime="60sec" /> <!-- Daunt - Prefect -->
 			<npc id="30682" x="83712" y="56000" z="-1523" heading="32000" respawnTime="60sec" /> <!-- Pekiron - Priest -->
 			<npc id="30681" x="83760" y="56096" z="-1523" heading="32500" respawnTime="60sec" /> <!-- Karia - High Prefect -->
-			<npc id="31688" x="82688" y="53056" z="-1494" heading="16500" respawnTime="60sec" /> <!-- Saige - Olympiad Manager -->
 			<npc id="31690" x="82752" y="53056" z="-1494" heading="16500" respawnTime="60sec" /> <!-- Monument of Heroes -->
 			<npc id="31031" x="79998" y="55455" z="-1568" heading="16384" respawnTime="5sec" /> <!-- Anchor Crystal -->
 			<npc id="30881" x="112740" y="-17944" z="-1797" heading="20480" respawnTime="60sec" /> <!-- Sanders - Border Patrol Secretary -->

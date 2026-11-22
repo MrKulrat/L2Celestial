@@ -45,7 +45,6 @@
 			<npc id="30634" x="-81199" y="151904" z="-3120" heading="27000" respawnTime="60sec" /> <!-- Galatea - Head Summoner -->
 			<npc id="31031" x="-81280" y="154369" z="-3165" heading="16384" respawnTime="5sec" /> <!-- Anchor Crystal -->
 			<npc id="31046" x="-81520" y="152256" z="-3120" heading="49376" respawnTime="60sec" /> <!-- Marsden - Tattoo Master -->
-			<npc id="31688" x="-84816" y="151056" z="-3120" respawnTime="60sec" /> <!-- Saige - Olympiad Manager -->
 			<npc id="31690" x="-84816" y="151008" z="-3120" respawnTime="60sec" /> <!-- Monument of Heroes -->
 			<npc id="32478" x="-82368" y="153664" z="-3168" heading="16500" respawnTime="60sec" /> <!-- Game Assistant - Special -->
 			<npc id="35392" x="-84596" y="152253" z="-3120" heading="53248" respawnTime="60sec" /> <!-- Bremmer - Clan Hall Manager -->

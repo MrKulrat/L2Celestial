@@ -47,7 +47,8 @@ public class MonumentOfHeroes extends Script
 	// Items
 	private static final int HERO_CLOAK = 30372;
 	// private static final int GLORIOUS_CLOAK = 30373;
-	private static final int WINGS_OF_DESTINY_CIRCLET = 6842;
+	private static final int GLORIOUS_CIRCLET = 93865;
+	private static final int WINGS_OF_DESTINY_CIRCLET = 93865;
 	private static final int[] WEAPONS =
 	{
 		6611, // Infinity Blade
@@ -108,7 +109,7 @@ public class MonumentOfHeroes extends Script
 			case "receiveCloak":
 			{
 				final int olympiadRank = getOlympiadRank(player);
-				if (olympiadRank == 1)
+				if ((olympiadRank == 1) || Hero.getInstance().isHero(player.getObjectId()) || player.isHero())
 				{
 					if (!hasAtLeastOneQuestItem(player, HERO_CLOAK/* , GLORIOUS_CLOAK */))
 					{
@@ -137,7 +138,7 @@ public class MonumentOfHeroes extends Script
 			}
 			case "heroWeapon":
 			{
-				if (Hero.getInstance().isHero(player.getObjectId()))
+				if (Hero.getInstance().isHero(player.getObjectId()) || player.isHero())
 				{
 					if (player.isInventoryUnder80(false))
 					{
@@ -156,7 +157,7 @@ public class MonumentOfHeroes extends Script
 			}
 			case "heroCirclet":
 			{
-				if (Hero.getInstance().isHero(player.getObjectId()))
+				if (Hero.getInstance().isHero(player.getObjectId()) || player.isHero())
 				{
 					if (hasQuestItems(player, WINGS_OF_DESTINY_CIRCLET))
 					{
@@ -168,7 +169,8 @@ public class MonumentOfHeroes extends Script
 					}
 					else
 					{
-						giveItems(player, WINGS_OF_DESTINY_CIRCLET, 1);
+						giveItems(player, GLORIOUS_CIRCLET, 1);
+						htmltext = "MonumentOfHeroes-circletDone.html";
 					}
 				}
 				else

@@ -740,7 +740,8 @@ public enum AbnormalType
 	TRANSFORM_DRAGONSKILL(606),
 	BR_CLAN_XP(998),
 	BR_CLAN_ATTACK(999),
-	DK_DEATH_WHISPER(1000);
+	DK_DEATH_WHISPER(1000),
+	POWER_OF_LIFE(1001);
 	
 	private final int _clientId;
 	

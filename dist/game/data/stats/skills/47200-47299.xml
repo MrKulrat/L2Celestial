@@ -3867,7 +3867,7 @@
 			<value level="4">4</value>
 		</abnormalLevel>
 		<abnormalTime>1200</abnormalTime>
-		<abnormalType>KNIGHT_SHIELD</abnormalType>
+		<abnormalType>POWER_OF_LIFE</abnormalType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
 		<coolTime>1000</coolTime>

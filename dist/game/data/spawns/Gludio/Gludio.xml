@@ -162,7 +162,6 @@
 			<npc id="30505" x="-12823" y="124887" z="-3126" heading="0" respawnTime="60sec" /> <!-- Drikus - High Prefect -->
 			<npc id="30507" x="-12788" y="124976" z="-3117" heading="0" respawnTime="60sec" /> <!-- Racoy - Priest -->
 			<npc id="30506" x="-12788" y="124764" z="-3126" heading="0" respawnTime="60sec" /> <!-- Buka - Prefect -->
-			<npc id="31688" x="-15120" y="122096" z="-3065" heading="3000" respawnTime="60sec" /> <!-- Saige - Olympiad Manager -->
 			<npc id="31690" x="-15104" y="122040" z="-3059" heading="3000" respawnTime="60sec" /> <!-- Monument of Heroes -->
 			<npc id="30289" x="-12784" y="121709" z="-2952" heading="32768" respawnTime="60sec" /> <!-- Raymond - High Priest -->
 			<npc id="30030" x="-13269" y="121884" z="-2966" heading="49152" respawnTime="60sec" /> <!-- Vivyan - Priestess -->

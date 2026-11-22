@@ -69,7 +69,6 @@
 			<npc id="30080" x="83587" y="147920" z="-3369" heading="30212" respawnTime="60sec" /> <!-- Clarissa - Gatekeeper -->
 			<npc id="34455" x="84900" y="146585" z="-3352" heading="23278" respawnTime="60sec" /> <!-- Eva's Avatar - Goddess of Water -->
 			<npc id="31690" x="82808" y="147487" z="-3472" heading="16068" respawnTime="60sec" /> <!-- Monument of Heroes -->
-			<npc id="31688" x="82762" y="147482" z="-3472" heading="15185" respawnTime="60sec" /> <!-- Saige - Olympiad Manager -->
 			<npc id="34053" x="82219" y="147509" z="-3472" heading="15983" respawnTime="60sec" /> <!-- Svein - Teacher -->
 			<npc id="30012" x="80389" y="147665" z="-3511" heading="32767" respawnTime="60sec" /> <!-- Fishing Guildsman -->
 			<npc id="30082" x="80407" y="147841" z="-3511" heading="32767" respawnTime="60sec" /> <!-- Denkus - Accessory Merchant -->
