@@ -609,19 +609,42 @@ public class AutoUseTaskManager
 				return false;
 			}
 			
-			final BuffInfo buffInfo = playableTarget.getEffectList().getBuffInfoBySkillId(skill.getId());
-			final BuffInfo abnormalBuffInfo = playableTarget.getEffectList().getFirstBuffInfoByAbnormalType(skill.getAbnormalType());
-			if (abnormalBuffInfo != null)
+			if (skill.isToggle())
 			{
-				if (buffInfo != null)
-				{
-					return (abnormalBuffInfo.getSkill().getId() == buffInfo.getSkill().getId()) && ((buffInfo.getTime() <= REUSE_MARGIN_TIME) || (buffInfo.getSkill().getLevel() < skill.getLevel()));
-				}
-				
-				return (abnormalBuffInfo.getSkill().getAbnormalLevel() < skill.getAbnormalLevel()) || abnormalBuffInfo.isAbnormalType(AbnormalType.NONE);
+				return !playableTarget.isAffectedBySkill(skill.getId());
 			}
 			
-			return buffInfo == null;
+			final BuffInfo buffInfo = playableTarget.getEffectList().getBuffInfoBySkillId(skill.getId());
+			if (buffInfo != null)
+			{
+				if (buffInfo.getTime() > REUSE_MARGIN_TIME)
+				{
+					return false;
+				}
+				if (buffInfo.getSkill().getLevel() > skill.getLevel())
+				{
+					return false;
+				}
+			}
+			
+			final AbnormalType abnormalType = skill.getAbnormalType();
+			if (abnormalType != AbnormalType.NONE)
+			{
+				final BuffInfo abnormalBuffInfo = playableTarget.getEffectList().getFirstBuffInfoByAbnormalType(abnormalType);
+				if (abnormalBuffInfo != null)
+				{
+					if (abnormalBuffInfo.getTime() > REUSE_MARGIN_TIME)
+					{
+						return false;
+					}
+					if (abnormalBuffInfo.getSkill().getAbnormalLevel() > skill.getAbnormalLevel())
+					{
+						return false;
+					}
+				}
+			}
+			
+			return true;
 		}
 		
 		private boolean canUseMagic(Playable playable, WorldObject target, Skill skill)
@@ -863,6 +886,18 @@ public class AutoUseTaskManager
 	{
 		player.getAutoUseSettings().setAutoPetPotionItem(0);
 		stopAutoUseTask(player);
+	}
+	
+	public static boolean isAttackSkill(Skill skill)
+	{
+		if (skill == null)
+		{
+			return false;
+		}
+		return skill.hasNegativeEffect()
+			|| skill.isDebuff()
+			|| (skill.getTargetType() == TargetType.ENEMY)
+			|| (!skill.isContinuous() && !skill.isToggle() && (skill.getTargetType() != TargetType.SELF) && (skill.getTargetType() != TargetType.SUMMON) && (skill.getTargetType() != TargetType.PET));
 	}
 	
 	/**

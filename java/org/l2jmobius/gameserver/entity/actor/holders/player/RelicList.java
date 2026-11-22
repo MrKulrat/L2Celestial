@@ -64,7 +64,8 @@ public class RelicList
 	private static final String INSERT_RELICS = "REPLACE INTO relics (`accountName`, `relicId`, `relicLevel`, `relicCount`, `relicIndex`, `relicSummonTime`) VALUES (?, ?, ?, ?, ?, ?)";
 	private static final String RESTORE_RELICS = "SELECT * FROM relics WHERE accountName=? ORDER BY `relicId`";
 	private static final String DELETE_RELICS = "DELETE FROM relics WHERE accountName=? AND relicId=? AND relicLevel=? AND relicCount=? AND relicIndex=? AND relicSummonTime=?";
-	private static final String INSERT_RELICS_COLLECTION = "REPLACE INTO relic_collections (`accountName`, `relicId`, `relicLevel`, `relicCollectionId`, `index`) VALUES (?, ?, ?, ?, ?)";
+	private static final String DELETE_RELICS_COLLECTIONS = "DELETE FROM relic_collections WHERE accountName=?";
+	private static final String INSERT_RELICS_COLLECTION = "INSERT INTO relic_collections (`accountName`, `relicId`, `relicLevel`, `relicCollectionId`, `index`) VALUES (?, ?, ?, ?, ?)";
 	private static final String RESTORE_RELICS_COLLECTION = "SELECT * FROM relic_collections WHERE accountName=? ORDER BY `relicCollectionId`";
 	
 	private final Player _player;
@@ -231,27 +232,44 @@ public class RelicList
 	 */
 	public void storeCollections()
 	{
-		try (Connection con = DatabaseFactory.getConnection();
-			PreparedStatement st = con.prepareStatement(INSERT_RELICS_COLLECTION))
+		try (Connection con = DatabaseFactory.getConnection())
 		{
-			_collections.forEach(data ->
+			final boolean oldAutoCommit = con.getAutoCommit();
+			try
 			{
-				try
+				con.setAutoCommit(false);
+				
+				try (PreparedStatement st = con.prepareStatement(DELETE_RELICS_COLLECTIONS))
 				{
 					st.setString(1, _player.getAccountName());
-					st.setInt(2, data.getRelicId());
-					st.setInt(3, data.getRelicLevel());
-					st.setInt(4, data.getRelicCollectionId());
-					st.setInt(5, data.getIndex());
-					st.addBatch();
+					st.execute();
 				}
-				catch (Exception e)
+				
+				try (PreparedStatement st = con.prepareStatement(INSERT_RELICS_COLLECTION))
 				{
-					LOGGER.log(Level.SEVERE, "Could not store relics collection for playerId " + _player.getObjectId() + ": ", e);
+					for (PlayerRelicCollectionData data : _collections)
+					{
+						st.setString(1, _player.getAccountName());
+						st.setInt(2, data.getRelicId());
+						st.setInt(3, data.getRelicLevel());
+						st.setInt(4, data.getRelicCollectionId());
+						st.setInt(5, data.getIndex());
+						st.addBatch();
+					}
+					st.executeBatch();
 				}
-			});
-			st.executeBatch();
-			// No need to call con.commit() as HikariCP autocommit is true.
+				
+				con.commit();
+			}
+			catch (Exception e)
+			{
+				con.rollback();
+				LOGGER.log(Level.SEVERE, "Could not store relics collection for playerId " + _player.getObjectId() + ": ", e);
+			}
+			finally
+			{
+				con.setAutoCommit(oldAutoCommit);
+			}
 		}
 		catch (Exception e)
 		{

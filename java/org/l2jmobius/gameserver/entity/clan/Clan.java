@@ -730,19 +730,7 @@ public class Clan
 			case 100:
 			case 200:
 			{
-				switch (_level)
-				{
-					case 11:
-					{
-						limit = 30;
-						break;
-					}
-					default:
-					{
-						limit = 20;
-						break;
-					}
-				}
+				limit = _level >= 11 ? 30 : 20;
 				break;
 			}
 			case 1001:
@@ -750,21 +738,7 @@ public class Clan
 			case 2001:
 			case 2002:
 			{
-				switch (_level)
-				{
-					case 9:
-					case 10:
-					case 11:
-					{
-						limit = 25;
-						break;
-					}
-					default:
-					{
-						limit = 10;
-						break;
-					}
-				}
+				limit = _level >= 9 ? 25 : 10;
 				break;
 			}
 			default:

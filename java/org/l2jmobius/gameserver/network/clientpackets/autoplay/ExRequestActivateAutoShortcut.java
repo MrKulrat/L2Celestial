@@ -185,7 +185,7 @@ public class ExRequestActivateAutoShortcut extends ClientPacket
 			// auto skill
 			if (skill != null)
 			{
-				if (skill.hasNegativeEffect())
+				if (AutoUseTaskManager.isAttackSkill(skill))
 				{
 					AutoUseTaskManager.getInstance().removeAutoSkill(player, skill.getId());
 				}
@@ -236,7 +236,7 @@ public class ExRequestActivateAutoShortcut extends ClientPacket
 			// auto skill
 			if (GeneralConfig.ENABLE_AUTO_SKILL && (skill != null))
 			{
-				if (skill.hasNegativeEffect())
+				if (AutoUseTaskManager.isAttackSkill(skill))
 				{
 					AutoUseTaskManager.getInstance().addAutoSkill(player, skill.getId());
 				}

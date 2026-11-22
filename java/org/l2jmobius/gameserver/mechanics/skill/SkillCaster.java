@@ -351,7 +351,10 @@ public class SkillCaster implements Runnable
 			// Also replace other intentions with idle. (Mainly done for MOVE_TO).
 			if (caster.isPlayer() && !_skill.hasNegativeEffect())
 			{
-				caster.getAI().setIntentionIdle();
+				if (!caster.isMoving())
+				{
+					caster.getAI().setIntentionIdle();
+				}
 			}
 		}
 		

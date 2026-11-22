@@ -48,10 +48,11 @@ public class CollectionList
 {
 	private static final Logger LOGGER = Logger.getLogger(CollectionList.class.getName());
 	
-	private static final String INSERT_COLLECTION = "REPLACE INTO collections (`accountName`, `itemId`, `collectionId`, `index`) VALUES (?, ?, ?, ?)";
+	private static final String DELETE_COLLECTIONS = "DELETE FROM collections WHERE accountName=?";
+	private static final String INSERT_COLLECTION = "INSERT INTO collections (`accountName`, `itemId`, `collectionId`, `index`) VALUES (?, ?, ?, ?)";
 	private static final String RESTORE_COLLECTION = "SELECT * FROM collections WHERE accountName=? ORDER BY `index`";
 	private static final String DELETE_COLLECTION_FAVORITE = "DELETE FROM collection_favorites WHERE accountName=?";
-	private static final String INSERT_COLLECTION_FAVORITE = "REPLACE INTO collection_favorites (`accountName`, `collectionId`) VALUES (?, ?)";
+	private static final String INSERT_COLLECTION_FAVORITE = "INSERT INTO collection_favorites (`accountName`, `collectionId`) VALUES (?, ?)";
 	private static final String RESTORE_COLLECTION_FAVORITE = "SELECT * FROM collection_favorites WHERE accountName=?";
 	
 	private final Player _player;
@@ -174,26 +175,43 @@ public class CollectionList
 			return;
 		}
 		
-		try (Connection con = DatabaseFactory.getConnection();
-			PreparedStatement st = con.prepareStatement(INSERT_COLLECTION))
+		try (Connection con = DatabaseFactory.getConnection())
 		{
-			_entries.forEach(data ->
+			final boolean oldAutoCommit = con.getAutoCommit();
+			try
 			{
-				try
+				con.setAutoCommit(false);
+				
+				try (PreparedStatement st = con.prepareStatement(DELETE_COLLECTIONS))
 				{
 					st.setString(1, _player.getAccountName());
-					st.setInt(2, data.getItemId());
-					st.setInt(3, data.getCollectionId());
-					st.setInt(4, data.getIndex());
-					st.addBatch();
+					st.execute();
 				}
-				catch (Exception e)
+				
+				try (PreparedStatement st = con.prepareStatement(INSERT_COLLECTION))
 				{
-					LOGGER.log(Level.SEVERE, "Could not store collection for playerId " + _player.getObjectId() + ": ", e);
+					for (PlayerCollectionData data : _entries)
+					{
+						st.setString(1, _player.getAccountName());
+						st.setInt(2, data.getItemId());
+						st.setInt(3, data.getCollectionId());
+						st.setInt(4, data.getIndex());
+						st.addBatch();
+					}
+					st.executeBatch();
 				}
-			});
-			st.executeBatch();
-			// No need to call con.commit() as HikariCP autocommit is true.
+				
+				con.commit();
+			}
+			catch (Exception e)
+			{
+				con.rollback();
+				LOGGER.log(Level.SEVERE, "Could not store collection for playerId " + _player.getObjectId() + ": ", e);
+			}
+			finally
+			{
+				con.setAutoCommit(oldAutoCommit);
+			}
 		}
 		catch (Exception e)
 		{
@@ -210,29 +228,38 @@ public class CollectionList
 	{
 		try (Connection con = DatabaseFactory.getConnection())
 		{
-			try (PreparedStatement st = con.prepareStatement(DELETE_COLLECTION_FAVORITE))
+			final boolean oldAutoCommit = con.getAutoCommit();
+			try
 			{
-				st.setString(1, _player.getAccountName());
-				st.execute();
-			}
-			
-			try (PreparedStatement st = con.prepareStatement(INSERT_COLLECTION_FAVORITE))
-			{
-				_favorites.forEach(data ->
+				con.setAutoCommit(false);
+				
+				try (PreparedStatement st = con.prepareStatement(DELETE_COLLECTION_FAVORITE))
 				{
-					try
+					st.setString(1, _player.getAccountName());
+					st.execute();
+				}
+				
+				try (PreparedStatement st = con.prepareStatement(INSERT_COLLECTION_FAVORITE))
+				{
+					for (int data : _favorites)
 					{
 						st.setString(1, _player.getAccountName());
 						st.setInt(2, data);
 						st.addBatch();
 					}
-					catch (Exception e)
-					{
-						LOGGER.log(Level.SEVERE, "Could not store collection favorite for playerId " + _player.getObjectId() + ": ", e);
-					}
-				});
-				st.executeBatch();
-				// No need to call con.commit() as HikariCP autocommit is true.
+					st.executeBatch();
+				}
+				
+				con.commit();
+			}
+			catch (Exception e)
+			{
+				con.rollback();
+				LOGGER.log(Level.SEVERE, "Could not store collection favorite for playerId " + _player.getObjectId() + ": ", e);
+			}
+			finally
+			{
+				con.setAutoCommit(oldAutoCommit);
 			}
 		}
 		catch (Exception e)

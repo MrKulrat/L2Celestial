@@ -202,8 +202,16 @@ public class AdminAdmin implements IAdminCommandHandler
 			}
 			
 			final Player target = activeChar.getTarget().isPlayer() ? activeChar.getTarget().asPlayer() : activeChar;
-			target.setHero(!target.isHero());
-			target.broadcastUserInfo();
+			if (target.isHero())
+			{
+				Hero.getInstance().removeHero(target);
+				activeChar.sendMessage(target.getName() + " is no longer a hero.");
+			}
+			else
+			{
+				Hero.getInstance().claimHero(target);
+				activeChar.sendMessage(target.getName() + " is now a hero.");
+			}
 		}
 		else if (command.startsWith("admin_settruehero"))
 		{

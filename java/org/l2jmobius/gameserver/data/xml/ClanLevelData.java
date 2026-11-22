@@ -38,7 +38,7 @@ public class ClanLevelData implements IXmlReader
 {
 	private static final Logger LOGGER = Logger.getLogger(ClanLevelData.class.getName());
 	
-	private static final int EXPECTED_CLAN_LEVEL_DATA = 12; // Level 0 included.
+	private static final int EXPECTED_CLAN_LEVEL_DATA = 16; // Level 0 included.
 	
 	private int[] CLAN_EXP;
 	private int MAX_CLAN_LEVEL = 0;
@@ -67,7 +67,7 @@ public class ClanLevelData implements IXmlReader
 		MAX_CLAN_EXP = 0;
 		
 		parseDatapackFile("data/ClanLevelData.xml");
-		LOGGER.info(getClass().getSimpleName() + ": Loaded " + (EXPECTED_CLAN_LEVEL_DATA - 1) /* level 0 excluded */ + " clan level data.");
+		LOGGER.info(getClass().getSimpleName() + ": Loaded " + MAX_CLAN_LEVEL + " clan level data.");
 	}
 	
 	/**
@@ -103,6 +103,13 @@ public class ClanLevelData implements IXmlReader
 							MAX_CLAN_EXP = exp;
 						}
 						
+						if (level >= CLAN_EXP.length)
+						{
+							final int[] newExp = new int[level + 1];
+							System.arraycopy(CLAN_EXP, 0, newExp, 0, CLAN_EXP.length);
+							CLAN_EXP = newExp;
+						}
+						
 						CLAN_EXP[level] = exp;
 					}
 				}
@@ -118,6 +125,10 @@ public class ClanLevelData implements IXmlReader
 	 */
 	public int getLevelExp(int clanLevel)
 	{
+		if ((clanLevel < 0) || (clanLevel >= CLAN_EXP.length))
+		{
+			return MAX_CLAN_EXP;
+		}
 		return CLAN_EXP[clanLevel];
 	}
 	

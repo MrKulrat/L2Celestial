@@ -1090,6 +1090,11 @@ public class Hero
 		if (hero == null)
 		{
 			hero = new StatSet();
+			hero.set("char_name", player.getName());
+			hero.set("class_id", player.getBaseClass());
+			hero.set("count", 1);
+			hero.set("legend_count", 0);
+			hero.set("played", 1);
 			HEROES.put(objectId, hero);
 		}
 		
@@ -1121,6 +1126,25 @@ public class Hero
 		}
 		
 		updateHeroes(false);
+	}
+	
+	public void removeHero(Player player)
+	{
+		HEROES.remove(player.getObjectId());
+		COMPLETE_HEROS.remove(player.getObjectId());
+		try (Connection con = DatabaseFactory.getConnection();
+			PreparedStatement ps = con.prepareStatement("DELETE FROM heroes WHERE charId = ?"))
+		{
+			ps.setInt(1, player.getObjectId());
+			ps.execute();
+		}
+		catch (SQLException e)
+		{
+			LOGGER.warning("Hero System: Could not remove Hero: " + e.getMessage());
+		}
+		
+		player.setHero(false);
+		player.broadcastUserInfo();
 	}
 	
 	/**

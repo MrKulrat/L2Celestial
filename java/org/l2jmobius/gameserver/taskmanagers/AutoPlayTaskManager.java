@@ -128,7 +128,7 @@ public class AutoPlayTaskManager
 			if ((target != null) && target.isCreature())
 			{
 				final Creature creature = target.asCreature();
-				if (creature.isAlikeDead() || !isTargetModeValid(targetMode, player, creature))
+				if (creature.isAlikeDead() || (!creature.isRaid() && !isTargetModeValid(targetMode, player, creature)))
 				{
 					// Logic for Spoil (254) and Spoil Festival (302) skills.
 					if (creature.isMonster() && creature.isDead() && (player.getAutoUseSettings().getAutoSkills().contains(254) || player.getAutoUseSettings().getAutoSkills().contains(302)))
@@ -210,7 +210,13 @@ public class AutoPlayTaskManager
 						}
 					}
 					
-					if ((creature.getTarget() == player) || (creature.getTarget() == null))
+					if (creature.isRaid()
+						|| !player.getAutoPlaySettings().isRespectfulHunting()
+						|| (creature.getTarget() == null)
+						|| (creature.getTarget() == player)
+						|| ((player.getPet() != null) && (creature.getTarget() == player.getPet()))
+						|| (player.hasServitors() && player.getServitors().containsKey(creature.getTarget().getObjectId()))
+						|| ((player.getParty() != null) && creature.getTarget().isPlayer() && player.getParty().containsPlayer(creature.getTarget().asPlayer())))
 					{
 						// We take granted that mage classes do not auto hit.
 						if (isMageCaster(player))
@@ -379,13 +385,13 @@ public class AutoPlayTaskManager
 					// Check creature target.
 					// Respectful hunting should only skip mobs that are engaged with another real player, not mobs holding a non-player target (monster-vs-monster aggro or a stale post-combat target).
 					final WorldObject nearbyTarget = nearby.getTarget();
-					if (playerAutoPlaySettings.isRespectfulHunting() && !nearby.isPlayable() && (nearbyTarget != null) && nearbyTarget.isPlayer() && (nearbyTarget != player) && !player.getServitors().containsKey(nearbyTarget.getObjectId()))
+					if (!nearby.isRaid() && playerAutoPlaySettings.isRespectfulHunting() && !nearby.isPlayable() && (nearbyTarget != null) && nearbyTarget.isPlayer() && (nearbyTarget != player) && !player.getServitors().containsKey(nearbyTarget.getObjectId()) && ((player.getPet() == null) || (nearbyTarget != player.getPet())) && ((player.getParty() == null) || !player.getParty().containsPlayer(nearbyTarget.asPlayer())))
 					{
 						return false;
 					}
 					
 					// Check next target mode.
-					if (!isTargetModeValid(targetMode, player, nearby))
+					if (!nearby.isRaid() && !isTargetModeValid(targetMode, player, nearby))
 					{
 						return false;
 					}
@@ -440,7 +446,7 @@ public class AutoPlayTaskManager
 			{
 				case 1: // Monster
 				{
-					return creature.isMonster() && !creature.isRaid() && creature.isAutoAttackable(player);
+					return creature.isMonster() && creature.isAutoAttackable(player);
 				}
 				case 2: // Characters
 				{

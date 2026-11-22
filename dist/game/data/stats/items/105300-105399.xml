@@ -3448,7 +3448,6 @@
 		<!-- A Japanese shield. Type: shield. An item for changing a shield's appearance. -->
 		<set name="icon" val="BranchSys3.Icon.g_japan_shield" />
 		<set name="default_action" val="EQUIP" />
-		<set name="weapon_type" val="FIST" />
 		<set name="bodypart" val="lhand" />
 		<set name="immediate_effect" val="true" />
 		<set name="crystal_type" val="B" />

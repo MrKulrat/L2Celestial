@@ -11707,7 +11707,7 @@ public class Player extends Playable
 	 */
 	public void setHero(boolean hero)
 	{
-		if (hero && (_baseClass == _activeClass))
+		if (hero && !isSubClassActive())
 		{
 			for (Skill skill : SkillTreeData.getInstance().getHeroSkillTree())
 			{
@@ -19314,7 +19314,7 @@ public class Player extends Playable
 			if (knownSkill != null)
 			{
 				shortcut.setAutoUse(true);
-				if (knownSkill.hasNegativeEffect())
+				if (AutoUseTaskManager.isAttackSkill(knownSkill))
 				{
 					AutoUseTaskManager.getInstance().addAutoSkill(this, shortcut.getId());
 				}

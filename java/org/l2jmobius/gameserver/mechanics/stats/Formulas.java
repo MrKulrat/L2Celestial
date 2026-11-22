@@ -138,7 +138,7 @@ public class Formulas
 		final double pvpPveMod = calculatePvpPveBonus(attacker, target, skill, true);
 		
 		// Initial damage
-		final double ssmod = ss ? (2 * attackerStat.getValue(Stat.SHOTS_BONUS)) - (targetStat.getValue(Stat.SPIRITSHOT_RESISTANCE, 0) / 100) : 1; // 2.04 for dual weapon?
+		final double ssmod = ss ? (2 * attackerStat.getValue(Stat.SHOTS_BONUS)) - (targetStat.getValue(Stat.SOULSHOT_RESISTANCE, 0) / 100) : 1; // 2.04 for dual weapon?
 		final double cdMult = criticalMod * (((criticalPositionMod - 1) / 2) + 1) * (((criticalVulnMod - 1) / 2) + 1);
 		final double cdPatk = (criticalAddMod + criticalAddVuln) * criticalSkillMod;
 		final Position position = Position.getPosition(attacker, target);
@@ -1638,7 +1638,7 @@ public class Formulas
 	 */
 	public static double calcWeaponTraitBonus(Creature attacker, Creature target)
 	{
-		return Math.max(0.22, 1.0 - target.getStat().getDefenceTrait(attacker.getAttackType().getTraitType()));
+		return Math.max(0.22, 1.0 - target.getStat().getDefenceTrait(attacker.getAttackTraitType()));
 	}
 	
 	/**

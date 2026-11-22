@@ -908,6 +908,9 @@
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="SoulShots" />
 		<set name="is_oly_restricted" val="true" />
+		<skills>
+			<skill id="8913" level="1" />
+		</skills>
 	</item>
 	<item id="29747" name="Mysterious Blessed B-grade Spiritshot" additionalName="Not Available" type="EtcItem">
 		<!-- The item is not available. Spiritshots increase a weapon's magic power. Used with B-grade weapons. Take it to the Game Assistant to exchange for a new Spiritshot. -->

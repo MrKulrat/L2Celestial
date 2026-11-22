@@ -1093,7 +1093,7 @@
 			<stat type="maxMp">34</stat>
 		</stats>
 		<skills>
-			<skill id="3559" level="14" /> <!-- Refined Zaken's Earring -->
+			<skill id="50442" level="3" /> <!-- Refined Zaken's Earring -->
 		</skills>
 	</item>
 	<item id="70774" name="Refined Baium's Ring" additionalName="15-day" type="Armor">
