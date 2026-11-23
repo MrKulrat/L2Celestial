@@ -1314,7 +1314,7 @@
 		</stats>
 		<skills>
 			<skill id="83223" level="3" type="ON_BLESSING" /> <!-- Blessing Effect: Boots -->
-			<skill id="83197" level="1" type="ON_BLESSING" type_value="6" /> <!-- Awoken A-grade Gloves - 6 Item Effect -->
+			<skill id="83209" level="1" type="ON_BLESSING" type_value="6" /> <!-- Awoken A-grade Boots - 6 Item Effect -->
 			<skill id="83210" level="1" type="ON_BLESSING" type_value="7" /> <!-- Awoken A-grade Boots - 7 Item Effect -->
 			<skill id="83211" level="1" type="ON_BLESSING" type_value="8" /> <!-- Awoken A-grade Boots - 8 Item Effect -->
 		</skills>

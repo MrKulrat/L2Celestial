@@ -685,7 +685,7 @@
 			<skill id="50543" level="10" type="ON_ENCHANT" type_value="9" /> <!-- +9 Helmet of Protection -->
 			<skill id="50543" level="11" type="ON_ENCHANT" type_value="10" /> <!-- +10 Helmet of Protection -->
 			<skill id="83215" level="4" type="ON_BLESSING" /> <!-- Blessing Effect: Helmet -->
-			<skill id="80009" level="1" type="ON_BLESSING" type_value="6" /> <!-- Celestial Armor - Blessing Effect: Enchanted Helmet -->
+			<skill id="83116" level="1" type="ON_BLESSING" type_value="6" /> <!-- Helmet of Protection - 6 Item Effect -->
 			<skill id="83117" level="1" type="ON_BLESSING" type_value="7" /> <!-- Helmet of Protection - 7 Item Effect -->
 			<skill id="83118" level="1" type="ON_BLESSING" type_value="8" /> <!-- Helmet of Protection - 8 Item Effect -->
 		</skills>
@@ -753,7 +753,7 @@
 			<skill id="50551" level="10" type="ON_ENCHANT" type_value="9" /> <!-- +9 Boots of Protection -->
 			<skill id="50551" level="11" type="ON_ENCHANT" type_value="10" /> <!-- +10 Boots of Protection -->
 			<skill id="83223" level="4" type="ON_BLESSING" /> <!-- Blessing Effect: Boots -->
-			<skill id="83200" level="1" type="ON_BLESSING" type_value="6" /> <!-- Gloves of Protection - 6 Item Effect -->
+			<skill id="83212" level="1" type="ON_BLESSING" type_value="6" /> <!-- Boots of Protection - 6 Item Effect -->
 			<skill id="83213" level="1" type="ON_BLESSING" type_value="7" /> <!-- Boots of Protection - 7 Item Effect -->
 			<skill id="83214" level="1" type="ON_BLESSING" type_value="8" /> <!-- Boots of Protection - 8 Item Effect -->
 		</skills>
@@ -791,7 +791,7 @@
 			<skill id="50543" level="10" type="ON_ENCHANT" type_value="9" /> <!-- +9 Helmet of Protection -->
 			<skill id="50543" level="11" type="ON_ENCHANT" type_value="10" /> <!-- +10 Helmet of Protection -->
 			<skill id="83215" level="4" type="ON_BLESSING" /> <!-- Blessing Effect: Helmet -->
-			<skill id="80009" level="1" type="ON_BLESSING" type_value="6" /> <!-- Celestial Armor - Blessing Effect: Enchanted Helmet -->
+			<skill id="83116" level="1" type="ON_BLESSING" type_value="6" /> <!-- Helmet of Protection - 6 Item Effect -->
 			<skill id="83117" level="1" type="ON_BLESSING" type_value="7" /> <!-- Helmet of Protection - 7 Item Effect -->
 			<skill id="83118" level="1" type="ON_BLESSING" type_value="8" /> <!-- Helmet of Protection - 8 Item Effect -->
 		</skills>
@@ -867,7 +867,7 @@
 			<skill id="50551" level="10" type="ON_ENCHANT" type_value="9" /> <!-- +9 Boots of Protection -->
 			<skill id="50551" level="11" type="ON_ENCHANT" type_value="10" /> <!-- +10 Boots of Protection -->
 			<skill id="83223" level="4" type="ON_BLESSING" /> <!-- Blessing Effect: Boots -->
-			<skill id="83200" level="1" type="ON_BLESSING" type_value="6" /> <!-- Gloves of Protection - 6 Item Effect -->
+			<skill id="83212" level="1" type="ON_BLESSING" type_value="6" /> <!-- Boots of Protection - 6 Item Effect -->
 			<skill id="83213" level="1" type="ON_BLESSING" type_value="7" /> <!-- Boots of Protection - 7 Item Effect -->
 			<skill id="83214" level="1" type="ON_BLESSING" type_value="8" /> <!-- Boots of Protection - 8 Item Effect -->
 		</skills>

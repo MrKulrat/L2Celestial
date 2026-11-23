@@ -1389,9 +1389,11 @@
 			<skill id="50692" level="10" type="ON_ENCHANT" type_value="9" /> <!-- +9 Red Flame Gauntlets -->
 			<skill id="50692" level="11" type="ON_ENCHANT" type_value="10" /> <!-- +10 Red Flame Gauntlets -->
 			<skill id="82171" level="1" type="ON_BLESSING" /> <!-- Blessing Effect: Red Flame Gauntlets -->
-			<skill id="52035" level="1" type="ON_BLESSING" type_value="6" /> <!-- Einhasad's Harmony - Quick Growth -->
-			<skill id="80019" level="1" type="ON_BLESSING" type_value="7" /> <!-- Celestial Armor - Blessing Effect: Enchanted Upper Armor -->
-			<skill id="82170" level="1" type="ON_BLESSING" type_value="8" /> <!-- Blessing Effect: Enchanted Wild Wind Helmet -->
+			<skill id="82172" level="1" type="ON_BLESSING" type_value="6" /> <!-- Blessing Effect: Enchanted Red Flame Gauntlets -->
+			<skill id="82173" level="1" type="ON_BLESSING" type_value="7" /> <!-- Blessing Effect: Enchanted Red Flame Gauntlets -->
+			<skill id="82174" level="1" type="ON_BLESSING" type_value="8" /> <!-- Blessing Effect: Enchanted Red Flame Gauntlets -->
+			<skill id="86173" level="1" type="ON_BLESSING" type_value="9" /> <!-- Blessing Effect: Enchanted Red Flame Gauntlets -->
+			<skill id="86174" level="1" type="ON_BLESSING" type_value="10" /> <!-- Blessing Effect: Enchanted Red Flame Gauntlets -->
 		</skills>
 	</item>
 	<item id="100781" name="Red Flame Gauntlets" additionalName="Sealed" type="Armor">
@@ -1425,9 +1427,11 @@
 			<skill id="50692" level="10" type="ON_ENCHANT" type_value="9" /> <!-- +9 Red Flame Gauntlets -->
 			<skill id="50692" level="11" type="ON_ENCHANT" type_value="10" /> <!-- +10 Red Flame Gauntlets -->
 			<skill id="82171" level="1" type="ON_BLESSING" /> <!-- Blessing Effect: Red Flame Gauntlets -->
-			<skill id="52035" level="1" type="ON_BLESSING" type_value="6" /> <!-- Einhasad's Harmony - Quick Growth -->
-			<skill id="80019" level="1" type="ON_BLESSING" type_value="7" /> <!-- Celestial Armor - Blessing Effect: Enchanted Upper Armor -->
-			<skill id="82170" level="1" type="ON_BLESSING" type_value="8" /> <!-- Blessing Effect: Enchanted Wild Wind Helmet -->
+			<skill id="82172" level="1" type="ON_BLESSING" type_value="6" /> <!-- Blessing Effect: Enchanted Red Flame Gauntlets -->
+			<skill id="82173" level="1" type="ON_BLESSING" type_value="7" /> <!-- Blessing Effect: Enchanted Red Flame Gauntlets -->
+			<skill id="82174" level="1" type="ON_BLESSING" type_value="8" /> <!-- Blessing Effect: Enchanted Red Flame Gauntlets -->
+			<skill id="86173" level="1" type="ON_BLESSING" type_value="9" /> <!-- Blessing Effect: Enchanted Red Flame Gauntlets -->
+			<skill id="86174" level="1" type="ON_BLESSING" type_value="10" /> <!-- Blessing Effect: Enchanted Red Flame Gauntlets -->
 		</skills>
 	</item>
 	<item id="100782" name="Package: Red Flame Gauntlets" additionalName="Sealed" type="EtcItem">

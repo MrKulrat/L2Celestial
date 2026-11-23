@@ -638,9 +638,11 @@
 			<skill id="50837" level="10" type="ON_ENCHANT" type_value="9" /> <!-- +9 Sea Boots -->
 			<skill id="50837" level="11" type="ON_ENCHANT" type_value="10" /> <!-- +10 Sea Boots -->
 			<skill id="86107" level="1" type="ON_BLESSING" /> <!-- Blessing Effect: Sea Boots -->
-			<skill id="52035" level="1" type="ON_BLESSING" type_value="6" /> <!-- Einhasad's Harmony - Quick Growth -->
-			<skill id="80019" level="1" type="ON_BLESSING" type_value="7" /> <!-- Celestial Armor - Blessing Effect: Enchanted Upper Armor -->
-			<skill id="82170" level="1" type="ON_BLESSING" type_value="8" /> <!-- Blessing Effect: Enchanted Wild Wind Helmet -->
+			<skill id="86108" level="1" type="ON_BLESSING" type_value="6" /> <!-- Blessing Effect: Enchanted Sea Boots -->
+			<skill id="86109" level="1" type="ON_BLESSING" type_value="7" /> <!-- Blessing Effect: Enchanted Sea Boots -->
+			<skill id="86110" level="1" type="ON_BLESSING" type_value="8" /> <!-- Blessing Effect: Enchanted Sea Boots -->
+			<skill id="86175" level="1" type="ON_BLESSING" type_value="9" /> <!-- Blessing Effect: Enchanted Sea Boots -->
+			<skill id="86176" level="1" type="ON_BLESSING" type_value="10" /> <!-- Blessing Effect: Enchanted Sea Boots -->
 		</skills>
 	</item>
 	<item id="103337" name="Package: Sea Boots" additionalName="Sealed" type="EtcItem">

@@ -151,9 +151,11 @@
 			<skill id="50277" level="10" type="ON_ENCHANT" type_value="9" /> <!-- +9 Wild Wind Helmet -->
 			<skill id="50277" level="11" type="ON_ENCHANT" type_value="10" /> <!-- +10 Wild Wind Helmet -->
 			<skill id="82167" level="1" type="ON_BLESSING" /> <!-- Blessing Effect: Wild Wind Helmet -->
-			<skill id="52035" level="1" type="ON_BLESSING" type_value="6" /> <!-- Einhasad's Harmony - Quick Growth -->
-			<skill id="80019" level="1" type="ON_BLESSING" type_value="7" /> <!-- Celestial Armor - Blessing Effect: Enchanted Upper Armor -->
+			<skill id="82168" level="1" type="ON_BLESSING" type_value="6" /> <!-- Blessing Effect: Enchanted Wild Wind Helmet -->
+			<skill id="82169" level="1" type="ON_BLESSING" type_value="7" /> <!-- Blessing Effect: Enchanted Wild Wind Helmet -->
 			<skill id="82170" level="1" type="ON_BLESSING" type_value="8" /> <!-- Blessing Effect: Enchanted Wild Wind Helmet -->
+			<skill id="86171" level="1" type="ON_BLESSING" type_value="9" /> <!-- Blessing Effect: Enchanted Wild Wind Helmet -->
+			<skill id="86172" level="1" type="ON_BLESSING" type_value="10" /> <!-- Blessing Effect: Enchanted Wild Wind Helmet -->
 		</skills>
 	</item>
 	<item id="100215" name="Wild Wind Helmet" additionalName="Sealed" type="Armor">
@@ -187,9 +189,11 @@
 			<skill id="50277" level="10" type="ON_ENCHANT" type_value="9" /> <!-- +9 Wild Wind Helmet -->
 			<skill id="50277" level="11" type="ON_ENCHANT" type_value="10" /> <!-- +10 Wild Wind Helmet -->
 			<skill id="82167" level="1" type="ON_BLESSING" /> <!-- Blessing Effect: Wild Wind Helmet -->
-			<skill id="52035" level="1" type="ON_BLESSING" type_value="6" /> <!-- Einhasad's Harmony - Quick Growth -->
-			<skill id="80019" level="1" type="ON_BLESSING" type_value="7" /> <!-- Celestial Armor - Blessing Effect: Enchanted Upper Armor -->
+			<skill id="82168" level="1" type="ON_BLESSING" type_value="6" /> <!-- Blessing Effect: Enchanted Wild Wind Helmet -->
+			<skill id="82169" level="1" type="ON_BLESSING" type_value="7" /> <!-- Blessing Effect: Enchanted Wild Wind Helmet -->
 			<skill id="82170" level="1" type="ON_BLESSING" type_value="8" /> <!-- Blessing Effect: Enchanted Wild Wind Helmet -->
+			<skill id="86171" level="1" type="ON_BLESSING" type_value="9" /> <!-- Blessing Effect: Enchanted Wild Wind Helmet -->
+			<skill id="86172" level="1" type="ON_BLESSING" type_value="10" /> <!-- Blessing Effect: Enchanted Wild Wind Helmet -->
 		</skills>
 	</item>
 	<item id="100216" name="Package: Wild Wind Helmet" additionalName="Sealed" type="EtcItem">
