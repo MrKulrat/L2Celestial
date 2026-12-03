@@ -58,7 +58,7 @@ public class ExUserViewInfoParameter extends ServerPacket
 		int index = 0;
 		
 		// Number of parameters.
-		buffer.writeInt(185);
+		buffer.writeInt(196);
 		
 		// Attack percentage.
 		buffer.writeShort(index++);
@@ -94,11 +94,11 @@ public class ExUserViewInfoParameter extends ServerPacket
 		
 		// Soulshot Damage - Misc.
 		buffer.writeShort(index++);
-		buffer.writeInt((int) ((stat.getValue(Stat.SHOTS_BONUS) - 1) * 10000));
+		buffer.writeInt((int) Math.round((stat.getValue(Stat.SOULSHOT_DAMAGE_BONUS, 100.0) - 100.0) * 100));
 		
 		// Spiritshot Damage - Misc.
 		buffer.writeShort(index++);
-		buffer.writeInt((int) ((stat.getValue(Stat.SHOTS_BONUS) - 1) * 10000));
+		buffer.writeInt((int) Math.round((stat.getValue(Stat.SPIRITSHOT_DAMAGE_BONUS, 100.0) - 100.0) * 100));
 		
 		// Basic PvP Damage
 		buffer.writeShort(index++);
@@ -114,11 +114,11 @@ public class ExUserViewInfoParameter extends ServerPacket
 		
 		// Inflicted PvP Damage
 		buffer.writeShort(index++);
-		buffer.writeInt(0);
+		buffer.writeInt((int) Math.round((stat.getMul(Stat.PVP_DAMAGE_BONUS) - 1.0) * 10000));
 		
 		// PvP Damage Decrease Ignore
 		buffer.writeShort(index++);
-		buffer.writeInt(0);
+		buffer.writeInt((int) stat.getValue(Stat.PVP_IGNORE_REDUCE_DAMAGE, 0));
 		
 		// Basic PvE Damage
 		buffer.writeShort(index++);
@@ -134,11 +134,11 @@ public class ExUserViewInfoParameter extends ServerPacket
 		
 		// PvE Damage
 		buffer.writeShort(index++);
-		buffer.writeInt((int) (stat.getValue(Stat.PVE_DAMAGE_TAKEN, 100) - 100) * 100);
+		buffer.writeInt((int) Math.round((stat.getMul(Stat.PVE_DAMAGE_BONUS) - 1.0) * 10000));
 		
 		// PvE Damage Decrease Ignore
 		buffer.writeShort(index++);
-		buffer.writeInt(0);
+		buffer.writeInt((int) stat.getValue(Stat.PVE_IGNORE_REDUCE_DAMAGE, 0));
 		
 		// Basic Power
 		buffer.writeShort(index++);
@@ -258,7 +258,7 @@ public class ExUserViewInfoParameter extends ServerPacket
 		
 		// PvP Damage Decrease
 		buffer.writeShort(index++);
-		buffer.writeInt(0);
+		buffer.writeInt((int) Math.round((stat.getMul(Stat.PVP_DAMAGE_DECREASE) - 1.0) * 10000));
 		
 		// Received basic PvE Damage
 		buffer.writeShort(index++);
@@ -278,19 +278,19 @@ public class ExUserViewInfoParameter extends ServerPacket
 		
 		// PvE Damage Decrease
 		buffer.writeShort(index++);
-		buffer.writeInt(0);
+		buffer.writeInt((int) Math.round((stat.getMul(Stat.PVE_DAMAGE_DECREASE) - 1.0) * 10000));
 		
 		// Received basic damage power
 		buffer.writeShort(index++);
-		buffer.writeInt(0);
+		buffer.writeInt((int) Math.round((stat.getMul(Stat.AUTO_ATTACK_DAMAGE_TAKEN) - 1.0) * 10000));
 		
 		// P. Skill Power when hit
 		buffer.writeShort(index++);
-		buffer.writeInt(0);
+		buffer.writeInt((int) Math.round((stat.getMul(Stat.PHYSICAL_SKILL_DAMAGE_TAKEN) - 1.0) * 10000));
 		
 		// M. Skill Power when hit
 		buffer.writeShort(index++);
-		buffer.writeInt(0);
+		buffer.writeInt((int) Math.round((stat.getMul(Stat.MAGICAL_SKILL_DAMAGE_TAKEN) - 1.0) * 10000));
 		
 		// Received AoE Skill Damage
 		buffer.writeShort(index++);

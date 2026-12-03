@@ -180,7 +180,7 @@
 		<instanceId>228</instanceId>
 	</zone>
 	<zone id="110" name="Transcendent Instance Zone">
-		<enterLocation>-8617,-113990,-10614</enterLocation>
+		<enterLocation>-86221,-113980,-10584</enterLocation>
 		<initialTime>3600</initialTime> <!-- 1 hour -->
 		<resetDelay>86400</resetDelay> <!-- 1 day -->
 		<maxAddedTime>0</maxAddedTime>

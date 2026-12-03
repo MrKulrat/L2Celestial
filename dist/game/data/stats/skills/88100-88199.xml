@@ -11,43 +11,36 @@
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>3</abnormalTime>
-		<abnormalType>TURN_FLEE</abnormalType>
-		<abnormalVisualEffect>TURN_FLEE</abnormalVisualEffect>
-		<activateRate>80</activateRate>
-		<affectLimit>
-			<value level="2">8-0</value>
-			<value level="1">5-0</value>
-		</affectLimit>
-		<affectObject>NOT_FRIEND_PC</affectObject>
+		<activateRate>100</activateRate>
+		<affectLimit>12-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
 		<affectRange>400</affectRange>
 		<affectScope>POINT_BLANK</affectScope>
-		<basicProperty>NONE</basicProperty>
-		<effectPoint>-760</effectPoint>
+		<basicProperty>MAGIC</basicProperty>
+		<effectPoint>-900</effectPoint>
 		<isDebuff>true</isDebuff>
-		<lvlBonusRate>3</lvlBonusRate>
-		<magicLevel>76</magicLevel>
+		<isTriggeredSkill>true</isTriggeredSkill>
 		<trait>FEAR</trait>
 		<pvpEffects>
 			<effect name="BlockControl" />
 			<effect name="Fear" />
-			<effect name="PhysicalDamage">
-				<power>
-					<value level="1">12000</value>
-					<value level="2">13500</value>
-				</power>
-				<criticalChance>15</criticalChance>
-				<ignoreShieldDefence>true</ignoreShieldDefence>
-				<pDefMod>0.9</pDefMod>
-			</effect>
-			<effect name="Hp">
-				<amount>-30</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="Mp">
-				<amount>-30</amount>
-				<mode>PER</mode>
+			<effect name="CallSkill">
+				<skillId>45440</skillId> <!-- Cacophony of War: Master -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+				</skillLevel>
 			</effect>
 		</pvpEffects>
+		<pveEffects>
+			<effect name="CallSkill">
+				<skillId>45441</skillId> <!-- Cacophony of War -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+				</skillLevel>
+			</effect>
+		</pveEffects>
 	</skill>
 	<skill id="88101" toLevel="3" name="Not used - Cacophony of War">
 		<!-- Immune to <font color="FF8000">marks</font>. -->
@@ -188,51 +181,37 @@
 		<targetType>ENEMY</targetType>
 		<affectLimit>5-0</affectLimit>
 		<affectObject>NOT_FRIEND</affectObject>
-		<affectRange>200</affectRange>
+		<affectRange>400</affectRange>
 		<affectScope>RANGE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>600</castRange>
-		<coolTime>400</coolTime>
+		<coolTime>300</coolTime>
 		<effectPoint>
 			<value level="1">-760</value>
 			<value level="2">-790</value>
 			<value level="3">-810</value>
 			<value level="4">-850</value>
 			<value level="5">-900</value>
-			<value level="6">-910</value>
-			<value level="7">-920</value>
-			<value level="8">-930</value>
-			<value level="9">-940</value>
-			<value level="10">-950</value>
+			<value level="6">-900</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="7">-900</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="8">-900</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="9">-900</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="10">-900</value> <!-- FIXME: AUTO GENERATED LEVEL -->
 		</effectPoint>
 		<effectRange>700</effectRange>
-		<hitTime>600</hitTime>
-		<isMagic>0</isMagic>
-		<itemConsumeCount>1</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
-		<magicLevel>
-			<value level="1">76</value>
-			<value level="2">79</value>
-			<value level="3">81</value>
-			<value level="4">85</value>
-			<value level="5">90</value>
-			<value level="6">91</value>
-			<value level="7">92</value>
-			<value level="8">93</value>
-			<value level="9">94</value>
-			<value level="10">95</value>
-		</magicLevel>
+		<hitTime>700</hitTime>
+		<magicCriticalRate>5</magicCriticalRate>
 		<mpConsume>
 			<value level="1">60</value>
 			<value level="2">65</value>
 			<value level="3">70</value>
 			<value level="4">75</value>
 			<value level="5">80</value>
-			<value level="6">82</value>
-			<value level="7">84</value>
-			<value level="8">88</value>
-			<value level="9">92</value>
-			<value level="10">95</value>
+			<value level="6">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="7">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="8">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="9">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="10">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
 		</mpConsume>
 		<reuseDelay>5000</reuseDelay>
 		<selfEffects>
@@ -244,20 +223,20 @@
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
-					<value level="1">6800</value>
-					<value level="2">7100</value>
-					<value level="3">7400</value>
-					<value level="4">7600</value>
-					<value level="5">7800</value>
-					<value level="6">8000</value>
-					<value level="7">8200</value>
-					<value level="8">8600</value>
-					<value level="9">9000</value>
-					<value level="10">9500</value>
+					<value level="1">4500</value>
+					<value level="2">4800</value>
+					<value level="3">5100</value>
+					<value level="4">5300</value>
+					<value level="5">5500</value>
+					<value level="6">5500</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="7">5500</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="8">5500</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="9">5500</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="10">5500</value> <!-- FIXME: AUTO GENERATED LEVEL -->
 				</power>
-				<criticalChance>15</criticalChance>
+				<pDefMod>0.85</pDefMod>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
-				<pDefMod>0.9</pDefMod>
+				<criticalChance>10</criticalChance>
 			</effect>
 			<effect name="CallSkill">
 				<skillId>88109</skillId> <!-- Jump Attack -->
@@ -265,58 +244,46 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="88109" toLevel="10" name="Jump Attack">
+	<skill id="88109" toLevel="5" name="Jump Attack">
 		<!-- Knocked down by a powerful blow. -->
 		<icon>icon.jump_dash</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
-		<abnormalLevel>1</abnormalLevel>
+		<abnormalLevel>2</abnormalLevel>
 		<abnormalTime>2</abnormalTime>
 		<abnormalType>KNOCKDOWN</abnormalType>
 		<abnormalVisualEffect>KNOCKDOWN</abnormalVisualEffect>
 		<activateRate>60</activateRate>
 		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>40</castRange>
 		<effectPoint>
 			<value level="1">-760</value>
 			<value level="2">-790</value>
-			<value level="3">-810</value>
-			<value level="4">-850</value>
-			<value level="5">-900</value>
-			<value level="6">-910</value>
-			<value level="7">-920</value>
-			<value level="8">-930</value>
-			<value level="9">-940</value>
-			<value level="10">-950</value>
+			<value level="3">-820</value>
+			<value level="4">-840</value>
+			<value level="5">-860</value>
 		</effectPoint>
+		<effectRange>400</effectRange>
 		<isDebuff>true</isDebuff>
-		<lvlBonusRate>3</lvlBonusRate>
+		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
-			<value level="1">76</value>
-			<value level="2">79</value>
-			<value level="3">81</value>
-			<value level="4">85</value>
-			<value level="5">90</value>
-			<value level="6">91</value>
-			<value level="7">92</value>
-			<value level="8">93</value>
-			<value level="9">94</value>
-			<value level="10">95</value>
+			<value level="1">77</value>
+			<value level="2">78</value>
+			<value level="3">79</value>
+			<value level="4">80</value>
+			<value level="5">81</value>
 		</magicLevel>
 		<trait>KNOCKBACK</trait>
 		<effects>
-			<effect name="KnockBack">
-				<distance>100</distance>
-				<speed>400</speed>
-				<knockDown>true</knockDown>
-			</effect>
 			<effect name="BlockActions">
-				<allowedSkills>461;35016;50196</allowedSkills> <!-- Break Duress, Core's Blessing, Opal - Special Property -->
+				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045;716;717</allowedSkills>
 			</effect>
 			<effect name="DefenceTrait">
+				<DERANGEMENT>100</DERANGEMENT>
+				<SLEEP>100</SLEEP>
+				<HOLD>100</HOLD>
 				<SHOCK>100</SHOCK>
-				<KNOCKDOWN>100</KNOCKDOWN>
-				<KNOCKBACK>100</KNOCKBACK>
 			</effect>
 		</effects>
 	</skill>
@@ -326,24 +293,22 @@
 		<operateType>DA3</operateType>
 		<targetType>ENEMY</targetType>
 		<affectScope>SINGLE</affectScope>
-		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>500</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>-760</effectPoint>
-		<effectRange>900</effectRange>
 		<hitTime>100</hitTime>
-		<isMagic>0</isMagic>
-		<itemConsumeCount>3</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
-		<magicLevel>76</magicLevel>
+		<magicCriticalRate>5</magicCriticalRate>
 		<mpConsume>65</mpConsume>
-		<reuseDelay>30000</reuseDelay>
+		<reuseDelay>40000</reuseDelay>
 		<reuseDelayGroup>88110</reuseDelayGroup>
 		<effects>
 			<effect name="CallSkill">
 				<skillId>88111</skillId> <!-- Rushing Retreat -->
 				<skillLevel>1</skillLevel>
-				<chance>80</chance>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>88112</skillId> <!-- Rushing Retreat -->
+				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
 	</skill>
@@ -353,13 +318,16 @@
 		<targetType>ENEMY</targetType>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>1</abnormalTime>
-		<activateRate>-1</activateRate>
-		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>700</castRange>
+		<coolTime>1000</coolTime>
 		<effectPoint>-900</effectPoint>
+		<effectRange>1100</effectRange>
+		<hitCancelTime>0</hitCancelTime>
+		<hitTime>500</hitTime>
 		<isDebuff>true</isDebuff>
-		<lvlBonusRate>3</lvlBonusRate>
-		<magicLevel>76</magicLevel>
 		<trait>PULL</trait>
 		<effects>
 			<effect name="PullBack">
@@ -367,13 +335,9 @@
 				<delay>600</delay>
 			</effect>
 			<effect name="BlockActions">
-				<allowedSkills>461;35016;50196</allowedSkills> <!-- Break Duress, Core's Blessing, Opal - Special Property -->
+				<allowedSkills>35016;716;717</allowedSkills>
 			</effect>
 			<effect name="GetAgro" />
-			<effect name="CallSkill">
-				<skillId>88112</skillId> <!-- Rushing Retreat -->
-				<skillLevel>1</skillLevel>
-			</effect>
 		</effects>
 	</skill>
 	<skill id="88112" toLevel="1" name="Rushing Retreat">
@@ -385,13 +349,15 @@
 		<abnormalTime>1</abnormalTime>
 		<abnormalType>ROOT_MAGICALLY</abnormalType>
 		<abnormalVisualEffect>ROOT</abnormalVisualEffect>
-		<activateRate>-1</activateRate>
+		<activateRate>100</activateRate>
 		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
+		<basicProperty>MAGIC</basicProperty>
 		<effectPoint>-900</effectPoint>
+		<effectRange>1200</effectRange>
 		<isDebuff>true</isDebuff>
-		<lvlBonusRate>3</lvlBonusRate>
-		<magicLevel>76</magicLevel>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>20</magicLevel>
 		<trait>ANOMALY</trait>
 		<effects>
 			<effect name="Root" />
@@ -401,10 +367,10 @@
 		</effects>
 	</skill>
 	<skill id="88113" toLevel="1" name="Final Secret: Grand Khavatari">
-		<!-- P. Atk. +100. P. Skill Critical Damage +1%. P. Skill Power +10%. PvE damage bonus +1%. Bow Resistance +60%. M. Damage Resistance +60%. Atk. Spd. +5% -->
-		<!-- Level 1 - SubLevel 1001: P. Atk. <font color="C270F6">+200</font>. P. Skill Critical Damage <font color="C270F6">+3%</font>. P. Skill Power +10%. PvE damage bonus <font color="C270F6">+2%</font>. Bow Resistance +60%. M. Damage Resistance +60%. Atk. Spd. <font color="C270F6">+6%</font>. <font color="C270F6"><Enchant effect>. Increases P. Atk./ P. Skill Critical Damage. Increases PvE damage bonus. Increases Atk. Spd. Increases duration.</font> -->
-		<!-- Level 1 - SubLevel 1002: P. Atk. <font color="C270F6">+300</font>. P. Skill Critical Damage <font color="C270F6">+5%</font>. P. Skill Power +10%. PvE damage bonus <font color="C270F6">+3%</font>. Bow Resistance +60%. M. Damage Resistance +60%. Atk. Spd. <font color="C270F6">+8%</font>. <font color="C270F6"><Enchant effect>. Increases P. Atk./ P. Skill Critical Damage. Increases PvE damage bonus. Increases Atk. Spd. Increases duration.</font> -->
-		<!-- Level 1 - SubLevel 1003: P. Atk. <font color="C270F6">+500</font>. P. Skill Critical Damage <font color="C270F6">+8%</font>. P. Skill Power +10%. PvE damage bonus <font color="C270F6">+5%</font>. Bow Resistance +60%. M. Damage Resistance +60%. Atk. Spd. <font color="C270F6">+10%</font>. <font color="C270F6"><Enchant effect>. Increases P. Atk./ P. Skill Critical Damage. Increases PvE damage bonus. Increases Atk. Spd. Increases duration.</font> -->
+		<!-- P. Atk. +100. P. Skill Critical Damage +1%. P. Skill Power +10%. PvE damage +1%. Bow Resistance +60%. M. Damage Resistance +60%. Atk. Spd. +5% -->
+		<!-- Level 1 - SubLevel 1001: P. Atk. <font color="C270F6">+200</font>. P. Skill Critical Damage <font color="C270F6">+3%</font>. P. Skill Power +10%. PvE damage <font color="C270F6">+2%</font>. Bow Resistance +60%. M. Damage Resistance +60%. Atk. Spd. <font color="C270F6">+6%</font>. <font color="C270F6"><Enchant effect>. Increases P. Atk./ P. Skill Critical Damage. Increases PvE damage. Increases Atk. Spd. Increases duration.</font> -->
+		<!-- Level 1 - SubLevel 1002: P. Atk. <font color="C270F6">+300</font>. P. Skill Critical Damage <font color="C270F6">+5%</font>. P. Skill Power +10%. PvE damage <font color="C270F6">+3%</font>. Bow Resistance +60%. M. Damage Resistance +60%. Atk. Spd. <font color="C270F6">+8%</font>. <font color="C270F6"><Enchant effect>. Increases P. Atk./ P. Skill Critical Damage. Increases PvE damage. Increases Atk. Spd. Increases duration. <Spirit Ore consumption added (5 pcs.)></font> -->
+		<!-- Level 1 - SubLevel 1003: P. Atk. <font color="C270F6">+500</font>. P. Skill Critical Damage <font color="C270F6">+8%</font>. P. Skill Power +10%. PvE damage <font color="C270F6">+5%</font>. Bow Resistance +60%. M. Damage Resistance +60%. Atk. Spd. <font color="C270F6">+10%</font>. <font color="C270F6"><Enchant effect>. Increases P. Atk./ P. Skill Critical Damage. Increases PvE damage. Increases Atk. Spd. Increases duration.</font> -->
 		<icon>icon.final_secret_khavatari</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -418,6 +384,7 @@
 		<abnormalType>FINAL_SECRET</abnormalType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
+		<hitCancelTime>0.5</hitCancelTime>
 		<hitTime>1500</hitTime>
 		<itemConsumeCount>
 			<value level="1">10</value>
@@ -425,7 +392,7 @@
 			<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">15</value>
 			<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
 		</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
 		<magicLevel>76</magicLevel>
 		<mpConsume>41</mpConsume>
 		<reuseDelay>150000</reuseDelay>
@@ -452,15 +419,6 @@
 				<amount>10</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">2</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">3</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
 			<effect name="PvePhysicalSkillDamageBonus">
 				<amount>
 					<value level="1">1</value>
@@ -479,6 +437,24 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">1</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">2</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">3</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">1</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">2</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">3</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
 			<effect name="PveRaidPhysicalAttackDamageBonus">
 				<amount>
 					<value level="1">1</value>
@@ -489,15 +465,6 @@
 				<mode>PER</mode>
 			</effect>
 			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">2</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">3</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
 				<amount>
 					<value level="1">1</value>
 					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">2</value>
@@ -529,23 +496,20 @@
 		<icon>icon.burning_assault</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
-		<abnormalLevel>2</abnormalLevel>
 		<abnormalTime>5</abnormalTime>
-		<abnormalType>PD_DOWN</abnormalType>
-		<activateRate>-1</activateRate>
 		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
+		<castRange>-1</castRange>
 		<effectPoint>-760</effectPoint>
+		<hitTime>0</hitTime>
 		<isDebuff>true</isDebuff>
-		<magicLevel>80</magicLevel>
+		<reuseDelay>0</reuseDelay>
 		<effects>
 			<effect name="PhysicalDefence">
 				<amount>-23</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="DefenceTrait">
-				<KNOCKBACK>-10</KNOCKBACK>
-				<KNOCKDOWN>-10</KNOCKDOWN>
+				<KNOCKBACK>50</KNOCKBACK>
 			</effect>
 		</effects>
 	</skill>
@@ -614,13 +578,24 @@
 		<icon>icon.s_new_burning_strike</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
-		<abnormalLevel>1</abnormalLevel>
-		<abnormalTime>1</abnormalTime>
+		<abnormalLevel>
+			<value level="1">1</value>
+			<value level="2">2</value>
+			<value level="3">3</value>
+			<value level="4">4</value>
+			<value level="5">5</value>
+			<value level="6">6</value>
+			<value level="7">7</value>
+			<value level="8">8</value>
+			<value level="9">9</value>
+			<value level="10">10</value>
+		</abnormalLevel>
+		<abnormalTime>3</abnormalTime>
 		<abnormalType>KNOCKDOWN</abnormalType>
-		<abnormalVisualEffect>KNOCKDOWN</abnormalVisualEffect>
-		<activateRate>80</activateRate>
+		<activateRate>60</activateRate>
 		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>40</castRange>
 		<effectPoint>
 			<value level="1">-800</value>
 			<value level="2">-820</value>
@@ -633,8 +608,11 @@
 			<value level="9">-940</value>
 			<value level="10">-950</value>
 		</effectPoint>
+		<effectPoint>-500</effectPoint>
+		<effectRange>400</effectRange>
 		<isDebuff>true</isDebuff>
-		<lvlBonusRate>3</lvlBonusRate>
+		<lvlBonusRate>20</lvlBonusRate>
+		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">81</value>
 			<value level="2">82</value>
@@ -647,18 +625,19 @@
 			<value level="9">90</value>
 			<value level="10">92</value>
 		</magicLevel>
-		<trait>KNOCKBACK</trait>
+		<trait>KNOCKDOWN</trait>
 		<effects>
 			<effect name="KnockBack">
 				<distance>100</distance>
-				<speed>400</speed>
+				<speed>300</speed>
 				<knockDown>true</knockDown>
 			</effect>
 			<effect name="BlockActions" />
 			<effect name="DefenceTrait">
+				<DERANGEMENT>100</DERANGEMENT>
+				<SLEEP>100</SLEEP>
+				<HOLD>100</HOLD>
 				<SHOCK>100</SHOCK>
-				<KNOCKDOWN>100</KNOCKDOWN>
-				<KNOCKBACK>100</KNOCKBACK>
 			</effect>
 		</effects>
 	</skill>
@@ -685,19 +664,18 @@
 		<passiveConditions>
 			<condition name="EquipWeapon">
 				<weaponType>
+					<item>SWORD</item>
+					<item>BLUNT</item>
+					<item>POLE</item>
+					<item>DUAL</item>
+					<item>FIST</item>
 					<item>DUALFIST</item>
+					<item>ANCIENTSWORD</item>
+					<item>RAPIER</item>
 				</weaponType>
 			</condition>
 		</passiveConditions>
 		<effects>
-			<effect name="PhysicalAttack" fromLevel="15" toLevel="17">
-				<amount>
-					<value level="15">5</value>
-					<value level="16">8</value>
-					<value level="17">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
 			<effect name="PhysicalAttack">
 				<amount>
 					<value level="1">387</value>
@@ -729,27 +707,35 @@
 				<mode>DIFF</mode>
 			</effect>
 			<effect name="AttackTrait">
-				<KNOCKDOWN>15</KNOCKDOWN>
 				<KNOCKBACK>15</KNOCKBACK>
 				<SUPPRESSION>15</SUPPRESSION>
 			</effect>
 			<effect name="TriggerSkillByDamageDealt">
 				<attackerType>Creature</attackerType>
-				<skillId>1612</skillId> <!-- Slowing Power -->
-				<skillLevel>1</skillLevel>
+				<minDamage>1</minDamage>
 				<chance>5</chance>
-				<allowWeapons>DUALFIST</allowWeapons>
 				<targetType>ENEMY</targetType>
 				<isCritical>false</isCritical>
+				<skillId>1612</skillId> <!-- Slowing Power -->
+				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="TriggerSkillByDamageDealt">
 				<attackerType>Creature</attackerType>
-				<skillId>1612</skillId> <!-- Slowing Power -->
-				<skillLevel>1</skillLevel>
-				<chance>15</chance>
-				<allowWeapons>DUALFIST</allowWeapons>
+				<minDamage>1</minDamage>
+				<chance>5</chance>
 				<targetType>ENEMY</targetType>
 				<isCritical>true</isCritical>
+				<skillId>1612</skillId> <!-- Slowing Power -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value fromLevel="1" toLevel="14">0</value>
+					<value level="15">5</value>
+					<value level="16">8</value>
+					<value level="17">10</value>
+				</amount>
+				<mode>PER</mode>
 			</effect>
 		</effects>
 	</skill>
@@ -774,18 +760,6 @@
 		<icon>icon.zealot_3</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="PhysicalAttack">
-				<amount>
-					<value fromLevel="1" toLevel="14">0</value>
-					<value level="15">1</value>
-					<value level="16">3</value>
-					<value level="17">5</value>
-				</amount>
-				<mode>PER</mode>
-				<armorType>
-					<item>LIGHT</item>
-				</armorType>
-			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">119</value>
@@ -823,7 +797,7 @@
 					<item>LIGHT</item>
 				</armorType>
 			</effect>
-			<effect name="PhysicalEvasion" fromLevel="1" toLevel="14">
+			<effect name="PhysicalEvasion">
 				<amount>
 					<value fromLevel="1" toLevel="9">12</value>
 					<value level="10">13</value>
@@ -831,22 +805,22 @@
 					<value level="12">14</value>
 					<value level="13">14</value>
 					<value level="14">15</value>
+					<value level="15">0</value>
+					<value level="16">0</value>
+					<value level="17">0</value>
 				</amount>
 				<mode>DIFF</mode>
 				<armorType>
 					<item>LIGHT</item>
 				</armorType>
 			</effect>
-			<effect name="SkillEvasion" fromLevel="15" toLevel="17">
-				<magicType>0</magicType>
-				<amount>15</amount>
-				<mode>PER</mode>
-				<armorType>
-					<item>LIGHT</item>
-				</armorType>
-			</effect>
-			<effect name="DefenceCriticalRate" fromLevel="1" toLevel="14">
-				<amount>35</amount>
+			<effect name="DefenceCriticalRate">
+				<amount>
+					<value fromLevel="1" toLevel="14">-35</value>
+					<value level="15">0</value>
+					<value level="16">0</value>
+					<value level="17">0</value>
+				</amount>
 				<mode>PER</mode>
 				<armorType>
 					<item>LIGHT</item>
@@ -854,6 +828,17 @@
 			</effect>
 			<effect name="MpRegen">
 				<amount>10</amount>
+				<mode>PER</mode>
+				<armorType>
+					<item>LIGHT</item>
+				</armorType>
+			</effect>
+			<effect name="SkillEvasion">
+				<magicType>0</magicType>
+				<amount>
+					<value fromLevel="1" toLevel="14">0</value>
+					<value fromLevel="15" toLevel="17">15</value>
+				</amount>
 				<mode>PER</mode>
 				<armorType>
 					<item>LIGHT</item>
@@ -873,6 +858,18 @@
 					<value level="17">10</value>
 				</SUPPRESSION>
 			</effect>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value fromLevel="1" toLevel="14">0</value>
+					<value level="15">1</value>
+					<value level="16">3</value>
+					<value level="17">5</value>
+				</amount>
+				<mode>PER</mode>
+				<armorType>
+					<item>LIGHT</item>
+				</armorType>
+			</effect>
 		</effects>
 	</skill>
 	<skill id="88120" toLevel="1" name="Rushing Retreat">
@@ -881,24 +878,22 @@
 		<operateType>DA3</operateType>
 		<targetType>ENEMY</targetType>
 		<affectScope>SINGLE</affectScope>
-		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>600</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>-760</effectPoint>
-		<effectRange>900</effectRange>
 		<hitTime>100</hitTime>
-		<isMagic>0</isMagic>
-		<itemConsumeCount>3</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
-		<magicLevel>76</magicLevel>
+		<magicCriticalRate>5</magicCriticalRate>
 		<mpConsume>65</mpConsume>
-		<reuseDelay>30000</reuseDelay>
+		<reuseDelay>40000</reuseDelay>
 		<reuseDelayGroup>88110</reuseDelayGroup>
 		<effects>
 			<effect name="CallSkill">
 				<skillId>88111</skillId> <!-- Rushing Retreat -->
 				<skillLevel>1</skillLevel>
-				<chance>80</chance>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>88112</skillId> <!-- Rushing Retreat -->
+				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
 	</skill>
@@ -915,56 +910,35 @@
 		<!-- Level 10: Attacks the target and nearby enemies. Power 7865. For 5 sec., the target's P. Def. -23%. Knockback/ Knockdown Resistance -10%. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
 		<icon>icon.burning_assault</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>5-12</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>300</affectRange>
+		<affectScope>RANGE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
-		<isMagic>0</isMagic>
 		<castRange>600</castRange>
-		<effectRange>900</effectRange>
-		<hitTime>1500</hitTime>
-		<reuseDelay>1000</reuseDelay> <!-- <reuseDelay>10000</reuseDelay> -->
 		<effectPoint>
 			<value level="1">-800</value>
 			<value level="2">-820</value>
 			<value level="3">-850</value>
 			<value level="4">-870</value>
 			<value level="5">-900</value>
-			<value level="6">-900</value>
-			<value level="7">-900</value>
-			<value level="8">-900</value>
-			<value level="9">-900</value>
-			<value level="10">-900</value>
 		</effectPoint>
+		<effectRange>900</effectRange>
+		<hitTime>1500</hitTime>
+		<isMagic>0</isMagic>
 		<mpConsume>
 			<value level="1">64</value>
 			<value level="2">66</value>
 			<value level="3">68</value>
 			<value level="4">70</value>
 			<value level="5">72</value>
-			<value level="6">74</value>
-			<value level="7">76</value>
-			<value level="8">78</value>
-			<value level="9">80</value>
-			<value level="10">82</value>
 		</mpConsume>
-		<magicLevel>
-			<value level="1">76</value>
-			<value level="2">82</value>
-			<value level="3">85</value>
-			<value level="4">87</value>
-			<value level="5">90</value>
-			<value level="6">91</value>
-			<value level="7">92</value>
-			<value level="8">93</value>
-			<value level="9">94</value>
-			<value level="10">95</value>
-		</magicLevel>
-		<affectRange>300</affectRange>
-		<affectLimit>5-12</affectLimit>
-		<targetType>ENEMY</targetType>
-		<affectScope>RANGE</affectScope>
-		<affectObject>NOT_FRIEND</affectObject>
+		<reuseDelay>1000</reuseDelay>
 		<conditions>
 			<condition name="EquipWeapon">
 				<weaponType>
+					<item>FIST</item>
 					<item>DUALFIST</item>
 				</weaponType>
 			</condition>
@@ -972,20 +946,15 @@
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
-					<value level="1">6243</value>
-					<value level="2">6359</value>
-					<value level="3">6531</value>
-					<value level="4">6647</value>
-					<value level="5">6821</value>
-					<value level="6">7013</value>
-					<value level="7">7214</value>
-					<value level="8">7422</value>
-					<value level="9">7639</value>
-					<value level="10">7865</value>
+					<value level="1">4243</value>
+					<value level="2">4359</value>
+					<value level="3">4531</value>
+					<value level="4">4647</value>
+					<value level="5">4821</value>
 				</power>
-				<criticalChance>15</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.9</pDefMod>
+				<criticalChance>15</criticalChance>
 			</effect>
 			<effect name="CallSkill">
 				<skillId>88114</skillId> <!-- Burning Assault -->
@@ -999,6 +968,10 @@
 		<targetType>SELF</targetType>
 		<abnormalTime>5</abnormalTime>
 		<affectScope>SINGLE</affectScope>
+		<castRange>-1</castRange>
+		<effectPoint>-800</effectPoint>
+		<hitTime>0</hitTime>
+		<reuseDelay>0</reuseDelay>
 		<effects>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>88110</existingSkillId> <!-- Rushing Retreat -->
@@ -1007,22 +980,10 @@
 		</effects>
 	</skill>
 	<skill id="88123" toLevel="1" name="Enhanced Hurricane">
-		<!-- Increases the hurricane's power. P. Skill Critical Rate +15%. Atk. Spd. +100. PvE damage bonus +12%. <Special property>. <font color="FFBB00">Hurricane Assault</font> → <font color="FFBB00">Double Hurricane Assault</font>. - 1 attack → 2 attacks. - Increases power. -->
+		<!-- Increases the hurricane's power. P. Skill Critical Rate +15%. Atk. Spd. +100. PvE damage +12%. <Special property>. <font color="FFBB00">Hurricane Assault</font> â†’ <font color="FFBB00">Double Hurricane Assault</font>. - 1 attack â†’ 2 attacks. - Increases power. -->
 		<icon>icon.s_dethrone_fire_combat_1</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="PhysicalSkillCriticalRate">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PhysicalAttackSpeed">
-				<amount>100</amount>
-				<mode>DIFF</mode>
-			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>12</amount>
-				<mode>PER</mode>
-			</effect>
 			<effect name="PvePhysicalSkillDamageBonus">
 				<amount>12</amount>
 				<mode>PER</mode>
@@ -1031,15 +992,19 @@
 				<amount>12</amount>
 				<mode>PER</mode>
 			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>12</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidMagicalSkillDamageBonus">
+				<amount>12</amount>
+				<mode>PER</mode>
+			</effect>
 			<effect name="PveRaidPhysicalAttackDamageBonus">
 				<amount>12</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>12</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
 				<amount>12</amount>
 				<mode>PER</mode>
 			</effect>
@@ -1404,15 +1369,17 @@
 		<!-- Level 65: Attacks the target twice. Power 8415. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
 		<icon>icon.double_hurricane_assualt</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>5-12</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>300</affectRange>
+		<affectScope>RANGE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
-		<isMagic>0</isMagic>
 		<castRange>
 			<value fromLevel="1" toLevel="45">120</value>
 			<value fromLevel="46" toLevel="65">200</value>
 		</castRange>
-		<hitTime>1800</hitTime>
 		<coolTime>400</coolTime>
-		<reuseDelay>1000</reuseDelay>
 		<effectPoint>
 			<value level="1">-175</value>
 			<value level="2">-180</value>
@@ -1480,6 +1447,8 @@
 			<value level="64">-490</value>
 			<value level="65">-495</value>
 		</effectPoint>
+		<hitTime>1800</hitTime>
+		<isMagic>0</isMagic>
 		<mpConsume>
 			<value level="1">26</value>
 			<value level="2">27</value>
@@ -1547,84 +1516,80 @@
 			<value level="64">75</value>
 			<value level="65">76</value>
 		</mpConsume>
-		<affectRange>300</affectRange>
-		<affectLimit>5-12</affectLimit>
-		<targetType>ENEMY</targetType>
-		<affectScope>RANGE</affectScope>
-		<affectObject>NOT_FRIEND</affectObject>
+		<reuseDelay>1000</reuseDelay>
 		<effects>
 			<effect name="PhysicalDamage">
+				<repeatCount>2</repeatCount>
 				<power>
-					<value level="1">599</value>
-					<value level="2">614</value>
-					<value level="3">631</value>
-					<value level="4">647</value>
-					<value level="5">663</value>
-					<value level="6">940</value>
-					<value level="7">1037</value>
-					<value level="8">1134</value>
-					<value level="9">1232</value>
-					<value level="10">1330</value>
-					<value level="11">1428</value>
-					<value level="12">1528</value>
-					<value level="13">1627</value>
-					<value level="14">1725</value>
-					<value level="15">1826</value>
-					<value level="16">1927</value>
-					<value level="17">2026</value>
-					<value level="18">2128</value>
-					<value level="19">2230</value>
-					<value level="20">2332</value>
-					<value level="21">2433</value>
-					<value level="22">2536</value>
-					<value level="23">2640</value>
-					<value level="24">2743</value>
-					<value level="25">2845</value>
-					<value level="26">2950</value>
-					<value level="27">3054</value>
-					<value level="28">3159</value>
-					<value level="29">3263</value>
-					<value level="30">3368</value>
-					<value level="31">3474</value>
-					<value level="32">3580</value>
-					<value level="33">3685</value>
-					<value level="34">3790</value>
-					<value level="35">3898</value>
-					<value level="36">4005</value>
-					<value level="37">4112</value>
-					<value level="38">4219</value>
-					<value level="39">4326</value>
-					<value level="40">4435</value>
-					<value level="41">4542</value>
-					<value level="42">4651</value>
-					<value level="43">4760</value>
-					<value level="44">4869</value>
-					<value level="45">4977</value>
-					<value level="46">6050</value>
-					<value level="47">6135</value>
-					<value level="48">6221</value>
-					<value level="49">6308</value>
-					<value level="50">6393</value>
-					<value level="51">6480</value>
-					<value level="52">6567</value>
-					<value level="53">6654</value>
-					<value level="54">6741</value>
-					<value level="55">6827</value>
-					<value level="56">6914</value>
-					<value level="57">7001</value>
-					<value level="58">7088</value>
-					<value level="59">7176</value>
-					<value level="60">7262</value>
-					<value level="61">7479</value>
-					<value level="62">7703</value>
-					<value level="63">7933</value>
-					<value level="64">8170</value>
-					<value level="65">8415</value>
+					<value level="1">464</value>
+					<value level="2">476</value>
+					<value level="3">489</value>
+					<value level="4">501</value>
+					<value level="5">514</value>
+					<value level="6">728</value>
+					<value level="7">803</value>
+					<value level="8">878</value>
+					<value level="9">954</value>
+					<value level="10">1030</value>
+					<value level="11">1106</value>
+					<value level="12">1183</value>
+					<value level="13">1260</value>
+					<value level="14">1336</value>
+					<value level="15">1414</value>
+					<value level="16">1492</value>
+					<value level="17">1569</value>
+					<value level="18">1648</value>
+					<value level="19">1727</value>
+					<value level="20">1806</value>
+					<value level="21">1884</value>
+					<value level="22">1964</value>
+					<value level="23">2044</value>
+					<value level="24">2124</value>
+					<value level="25">2203</value>
+					<value level="26">2284</value>
+					<value level="27">2365</value>
+					<value level="28">2446</value>
+					<value level="29">2527</value>
+					<value level="30">2608</value>
+					<value level="31">2690</value>
+					<value level="32">2772</value>
+					<value level="33">2853</value>
+					<value level="34">2935</value>
+					<value level="35">3018</value>
+					<value level="36">3101</value>
+					<value level="37">3184</value>
+					<value level="38">3267</value>
+					<value level="39">3350</value>
+					<value level="40">3434</value>
+					<value level="41">3517</value>
+					<value level="42">3601</value>
+					<value level="43">3686</value>
+					<value level="44">3770</value>
+					<value level="45">3854</value>
+					<value level="46">4684</value>
+					<value level="47">4750</value>
+					<value level="48">4817</value>
+					<value level="49">4884</value>
+					<value level="50">4950</value>
+					<value level="51">5017</value>
+					<value level="52">5085</value>
+					<value level="53">5152</value>
+					<value level="54">5219</value>
+					<value level="55">5286</value>
+					<value level="56">5353</value>
+					<value level="57">5421</value>
+					<value level="58">5488</value>
+					<value level="59">5556</value>
+					<value level="60">5623</value>
+					<value level="61">5791</value>
+					<value level="62">5964</value>
+					<value level="63">6142</value>
+					<value level="64">6326</value>
+					<value level="65">6515</value>
 				</power>
-				<criticalChance>15</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.9</pDefMod>
-				<repeatCount>2</repeatCount>
+				<criticalChance>10</criticalChance>
 			</effect>
 		</effects>
 	</skill>
@@ -1718,3 +1683,4 @@
 		</effects>
 	</skill>
 </list>
+

@@ -465,19 +465,54 @@
 		<operateType>A1</operateType>
 	</skill>
 	<skill id="89312" toLevel="2" name="Sword Strike">
-		<!-- Level 1: Paralysis Resistance -30% -->
-		<!-- Level 2: Paralysis Resistance -40% -->
+		<!-- Level 1: Paralysis Resistance -30%, P./M. Def. -10% -->
+		<!-- Level 2: Paralysis Resistance -40%, P./M. Def. -20% -->
 		<icon>icon.s_lightning_spark</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
 		<abnormalTime>10</abnormalTime>
 		<effectPoint>-990</effectPoint>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic><effects>
+		<isMagic>1</isMagic>
+		<pvpEffects>
 			<effect name="DefenceTrait">
-				<PARALYZE>-30</PARALYZE>
+				<PARALYZE>
+					<value level="1">-30</value>
+					<value level="2">-40</value>
+				</PARALYZE>
 			</effect>
-		</effects>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">-10</value>
+					<value level="2">-20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">-10</value>
+					<value level="2">-20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+		</pvpEffects>
+		<pveEffects>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">-10</value>
+					<value level="2">-20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">-10</value>
+					<value level="2">-20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+		</pveEffects>
 	</skill>
 	<skill id="89313" toLevel="2" name="Not used - Light Soul's Physical Attack: Inquisitor">
 		<icon>icon.s_shine_soul_p_attack_hound</icon>

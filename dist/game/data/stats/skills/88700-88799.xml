@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
-	<skill id="88701" toLevel="20" name="Lethal Blow">
+	<skill id="88701" toLevel="20" name="Lethal Blow - Reversed Pull Effect">
 		<!-- Level 1: <font color="FFFF00">Reversed Pull effect</font>. Increases vital point attack power. Increases number of attacks. Strikes the target at a vital point. Attacks the target at their vital point twice dealing P. damage. Power 8124. -->
 		<!-- Level 2: <font color="FFFF00">Reversed Pull effect</font>. Increases vital point attack power. Increases number of attacks. Strikes the target at a vital point. Attacks the target at their vital point twice dealing P. damage. Power 8253. -->
 		<!-- Level 3: <font color="FFFF00">Reversed Pull effect</font>. Increases vital point attack power. Increases number of attacks. Strikes the target at a vital point. Attacks the target at their vital point twice dealing P. damage. Power 8383. -->
@@ -23,8 +23,16 @@
 		<!-- Level 20: <font color="FFFF00">Reversed Pull effect</font>. Increases vital point attack power. Increases number of attacks. Strikes the target at a vital point. Attacks the target at their vital point twice dealing P. damage. Power 11,542. -->
 		<icon>icon.skill0344</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>40</castRange>
 		<coolTime>500</coolTime>
+		<reuseDelay>1000</reuseDelay>
+		<reuseDelayGroup>344</reuseDelayGroup>
+		<effectRange>400</effectRange>
+		<hitTime>1500</hitTime>
+		<isMagic>0</isMagic>
 		<effectPoint>
 			<value level="1">-400</value>
 			<value level="2">-405</value>
@@ -47,7 +55,6 @@
 			<value level="19">-490</value>
 			<value level="20">-495</value>
 		</effectPoint>
-		<hitTime>1500</hitTime>
 		<mpConsume>
 			<value level="1">60</value>
 			<value level="2">60</value>
@@ -70,7 +77,62 @@
 			<value level="19">75</value>
 			<value level="20">76</value>
 		</mpConsume>
-		<reuseDelay>1000</reuseDelay>
+		<magicLevel>
+			<value level="1">76</value>
+			<value level="2">77</value>
+			<value level="3">78</value>
+			<value level="4">79</value>
+			<value level="5">80</value>
+			<value level="6">81</value>
+			<value level="7">82</value>
+			<value level="8">83</value>
+			<value level="9">84</value>
+			<value level="10">85</value>
+			<value level="11">86</value>
+			<value level="12">87</value>
+			<value level="13">88</value>
+			<value level="14">89</value>
+			<value level="15">90</value>
+			<value level="16">91</value>
+			<value level="17">92</value>
+			<value level="18">93</value>
+			<value level="19">94</value>
+			<value level="20">95</value>
+		</magicLevel>
+		<conditions>
+			<condition name="EquipWeapon">
+				<weaponType>
+					<item>DAGGER</item>
+				</weaponType>
+			</condition>
+		</conditions>
+		<effects>
+			<effect name="FatalBlow">
+				<power>
+					<value level="1">8124</value>
+					<value level="2">8253</value>
+					<value level="3">8383</value>
+					<value level="4">8511</value>
+					<value level="5">8641</value>
+					<value level="6">8771</value>
+					<value level="7">8901</value>
+					<value level="8">9032</value>
+					<value level="9">9163</value>
+					<value level="10">9294</value>
+					<value level="11">9427</value>
+					<value level="12">9560</value>
+					<value level="13">9692</value>
+					<value level="14">9825</value>
+					<value level="15">9959</value>
+					<value level="16">10257</value>
+					<value level="17">10564</value>
+					<value level="18">10880</value>
+					<value level="19">11206</value>
+					<value level="20">11542</value>
+				</power>
+				<chanceBoost>1000</chanceBoost>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88702" toLevel="20" name="Lethal Blow">
 		<!-- Level 1: <font color="FFFF00">Synchro Freedom effect</font>. Increases vital point attack power. Increases number of attacks. Strikes the target at a vital point. Attacks the target at their vital point twice dealing P. damage. Power 8124. -->
@@ -96,7 +158,9 @@
 		<icon>icon.skill0344</icon>
 		<operateType>A1</operateType>
 		<castRange>40</castRange>
+		<hitTime>1500</hitTime>
 		<coolTime>500</coolTime>
+		<reuseDelay>1000</reuseDelay>
 		<effectPoint>
 			<value level="1">-400</value>
 			<value level="2">-405</value>
@@ -119,7 +183,6 @@
 			<value level="19">-490</value>
 			<value level="20">-495</value>
 		</effectPoint>
-		<hitTime>1500</hitTime>
 		<mpConsume>
 			<value level="1">60</value>
 			<value level="2">60</value>
@@ -142,7 +205,6 @@
 			<value level="19">75</value>
 			<value level="20">76</value>
 		</mpConsume>
-		<reuseDelay>1000</reuseDelay>
 	</skill>
 	<skill id="88703" toLevel="20" name="Lethal Blow">
 		<!-- Level 1: <font color="FFFF00">Ethereal Blood effect</font>. Increases vital point attack power. Increases number of attacks. Strikes the target at a vital point. Attacks the target at their vital point twice dealing P. damage. Power 8124. -->
@@ -168,7 +230,9 @@
 		<icon>icon.skill0344</icon>
 		<operateType>A1</operateType>
 		<castRange>40</castRange>
+		<hitTime>1500</hitTime>
 		<coolTime>500</coolTime>
+		<reuseDelay>1000</reuseDelay>
 		<effectPoint>
 			<value level="1">-400</value>
 			<value level="2">-405</value>
@@ -191,7 +255,6 @@
 			<value level="19">-490</value>
 			<value level="20">-495</value>
 		</effectPoint>
-		<hitTime>1500</hitTime>
 		<mpConsume>
 			<value level="1">60</value>
 			<value level="2">60</value>
@@ -214,7 +277,6 @@
 			<value level="19">75</value>
 			<value level="20">76</value>
 		</mpConsume>
-		<reuseDelay>1000</reuseDelay>
 	</skill>
 	<skill id="88704" toLevel="2" name="Exciting Adventure">
 		<!-- Level 1: <font color="FFFF00">Veil of Darkness: Master effect</font>. Increases Max Speed. Increases Debuff/ Anomaly Resistance. Increases P./ M. Def. Max Speed +10. Speed +30. P. Evasion +15. Vital Point Attack Rate +20%. P. Skill Evasion +60%. Buff Cancel Resistance +90%. Debuff/ Anomaly Resistance +5%. P. Def. +1000. M. Def. +1000. Can be used with Ultimate Evasion. -->
@@ -222,11 +284,11 @@
 		<icon>icon.skill0768</icon>
 		<operateType>A1</operateType>
 		<hitTime>1000</hitTime>
+		<reuseDelay>900000</reuseDelay>
 		<mpConsume>
 			<value level="1">36</value>
 			<value level="2">38</value>
 		</mpConsume>
-		<reuseDelay>900000</reuseDelay>
 	</skill>
 	<skill id="88705" toLevel="2" name="Wind Riding">
 		<!-- Level 1: <font color="FFFF00">Veil of Wind: Master effect</font>. Increases Max Speed. Increases Debuff/ Anomaly Resistance. Increases P./ M. Def. Max Speed +10. Speed +30. P. Evasion +15. Vital Point Attack Rate +20%. P. Skill Evasion +60%. Buff Cancel Resistance +90%. Debuff/ Anomaly Resistance +5%. P. Def. +1000. M. Def. +1000. Can be used with Ultimate Evasion. -->
@@ -234,11 +296,11 @@
 		<icon>icon.skill0769</icon>
 		<operateType>A1</operateType>
 		<hitTime>1000</hitTime>
+		<reuseDelay>900000</reuseDelay>
 		<mpConsume>
 			<value level="1">36</value>
 			<value level="2">38</value>
 		</mpConsume>
-		<reuseDelay>900000</reuseDelay>
 	</skill>
 	<skill id="88706" toLevel="2" name="Ghost Walking">
 		<!-- Level 1: <font color="FFFF00">Veil of Phantom: Master effect</font>. Increases Max Speed. Increases Debuff/ Anomaly Resistance. Increases P./ M. Def. Max Speed +10. Speed +30. P. Evasion +15. Vital Point Attack Rate +20%. P. Skill Evasion +60%. Buff Cancel Resistance +90%. Debuff/ Anomaly Resistance +5%. P. Def. +1000. M. Def. +1000. Can be used with Ultimate Evasion. -->
@@ -246,59 +308,101 @@
 		<icon>icon.skill0770</icon>
 		<operateType>A1</operateType>
 		<hitTime>1000</hitTime>
+		<reuseDelay>900000</reuseDelay>
 		<mpConsume>
 			<value level="1">36</value>
 			<value level="2">38</value>
 		</mpConsume>
-		<reuseDelay>900000</reuseDelay>
 	</skill>
 	<skill id="88707" toLevel="1" name="Critical Assault">
-		<!-- <font color="FFFF00">Veil of Darkness: Master effect</font>. Increases vital point attack power. Enhances Critical Blade's debuff. Performs a series of dagger attacks. Makes 4 quick vital point strikes at the target and nearby enemies. Power 13,500. Successful attack rate: <font color="FF8000">100%</font>. Applies <font color="FF8000">Critical Blade</font> on the attacked target. Triggers <font color="FF8000">Recovery Decrease</font> with a certain chance. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. <font color="FF8000">Critical Blade</font>. Duration: 10 sec. Debuff: Received Vital Point Critical Damage +70%. <font color="FF8000">Recovery Decrease</font>. Duration: 3 sec. Debuff: HP Recovery -90% on attack. -->
+		<!-- <font color="FFFF00">Veil of Darkness: Master effect</font>. Increases vital point attack power. Enhances Critical Blade's debuff. Performs a series of dagger attacks. Makes 4 quick vital point strikes at the target and surrounding enemies. Power 13,500. Successful attack rate <font color="FF8000">100%</font>. Applies <font color="FF8000">Critical Blade</font> to the attacked target. Triggers <font color="FF8000">Recovery Decrease</font> with a certain chance. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. <font color="FF8000">Critical Blade</font>. Duration: 10 sec. Debuff: received Vital Point Critical Damage +70%. <font color="FF8000">Recovery Decrease</font>. Duration: 3 sec. Debuff: HP Recovery -90% on attack. -->
 		<icon>icon.skill10508</icon>
 		<operateType>A1</operateType>
 		<castRange>40</castRange>
-		<coolTime>500</coolTime>
-		<effectPoint>-2000</effectPoint>
 		<hitTime>1000</hitTime>
-		<mpConsume>100</mpConsume>
+		<coolTime>500</coolTime>
 		<reuseDelay>20000</reuseDelay>
+		<effectPoint>-2000</effectPoint>
+		<mpConsume>100</mpConsume>
 	</skill>
 	<skill id="88708" toLevel="1" name="Fury Blade">
-		<!-- <font color="FFFF00">Veil of Wind: Master</font>. Increases vital point attack power. Your strikes are so quick that the dagger becomes almost invisible. Makes 4 quick vital point strikes at the target and nearby enemies. Power 13,500. Successful attack rate: <font color="FF8000">100%</font>. Applies <font color="FF8000">Blade Edge</font> on the attacked target. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. <font color="FF8000">Blade Edge</font>. Duration: 5 sec. Debuff: With a 70% chance, interrupts the target's spellcasting. -->
+		<!-- <font color="FFFF00">Veil of Wind: Master</font>. Increases vital point attack power. Your strikes are so quick that the dagger becomes almost invisible. Makes 4 quick vital point strikes at the target and surrounding enemies. Power 13,500. Successful attack rate <font color="FF8000">100%</font>. Applies <font color="FF8000">Blade Edge</font> to the attacked target. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. <font color="FF8000">Blade Edge</font>. Duration: 5 sec. Debuff: With a 70% chance, interrupts the target's spellcasting. -->
 		<icon>icon.s_fury_blade</icon>
 		<operateType>A1</operateType>
 		<castRange>40</castRange>
-		<coolTime>500</coolTime>
-		<effectPoint>-2000</effectPoint>
 		<hitTime>1000</hitTime>
-		<mpConsume>100</mpConsume>
+		<coolTime>500</coolTime>
 		<reuseDelay>20000</reuseDelay>
+		<effectPoint>-2000</effectPoint>
+		<mpConsume>100</mpConsume>
 	</skill>
 	<skill id="88709" toLevel="1" name="Mortal Piercing">
-		<!-- <font color="FFFF00">Veil of Phantom: Master</font>. Increases vital point attack power. Increases the chance of removing barriers and cancelling effects that limit received damage. Strikes with a dagger ignoring the target's barriers. Makes 4 quick vital point strikes at the target and nearby enemies. Power 13,500. Hit rate <font color="FF8000">100%</font>. Ignores the target's <font color="00FF00">barriers</font> on attack. With a 70% chance, cancels the target's <font color="00FF00">barriers</font> and removes <font color="00FF00">received damage limit</font>. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- <font color="FFFF00">Veil of Phantom: Master</font>. Increases vital point attack power. Increases the chance of removing protective barriers and cancelling effects that limit received damage. Strikes with a dagger ignoring the target's defensive barrier. Makes 4 quick vital point strikes at the target and surrounding enemies. Power 13,500. Successful attack rate <font color="FF8000">100%</font>. Ignores the target's <font color="00FF00">protective barrier</font> on attack. With a 70% chances cancels the target's <font color="00FF00">protective barrier</font> and removes the <font color="00FF00">received damage limit</font>. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
 		<icon>icon.skill0321</icon>
 		<operateType>A1</operateType>
 		<castRange>40</castRange>
-		<coolTime>500</coolTime>
-		<effectPoint>-2000</effectPoint>
 		<hitTime>1000</hitTime>
-		<mpConsume>100</mpConsume>
+		<coolTime>500</coolTime>
 		<reuseDelay>20000</reuseDelay>
+		<effectPoint>-2000</effectPoint>
+		<mpConsume>100</mpConsume>
 	</skill>
 	<skill id="88710" toLevel="1" name="Veil of Darkness: Master">
 		<!-- Max HP +5000. Skill Power +10%. Fear Resistance +30%. <Skill upgrade>. <font color="FFBB00">Backstab</font>. Increases vital point attack power. Increases the skill's range. <font color="FFBB00">Exciting Adventure</font>. Increases P./M. Def. Increases Debuff/ Anomaly Resistance. Increases Max Speed and skill range. Increases P. Atk. (at Lv. 2 and higher). <font color="FFBB00">Critical Assault</font>. Increases vital point attack power. Enhances Critical Blade's debuff. -->
 		<icon>icon.skill31328_1</icon>
-		<operateType>A2</operateType>
+		<operateType>P</operateType>
+		<magicLevel>85</magicLevel>
+		<effects>
+			<effect name="MaxHp">
+				<amount>5000</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceTrait">
+				<FEAR>30</FEAR>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88711" toLevel="1" name="Veil of Wind: Master">
 		<!-- Max HP +5000. Skill Power +10%. Fear Resistance +30%. <Skill upgrade>. <font color="FFBB00">Backstab</font>. Increases vital point attack power. Increases the skill's range. <font color="FFBB00">Wind Riding</font>. Increases P./M. Def. Increases Debuff/ Anomaly Resistance. Increases Max Speed and skill range. Increases P. Atk. (at Lv. 2 and higher). <font color="FFBB00">Fury Blade</font>. Increases vital point attack power. -->
 		<icon>icon.skill30928</icon>
-		<operateType>A2</operateType>
+		<operateType>P</operateType>
+		<magicLevel>85</magicLevel>
+		<effects>
+			<effect name="MaxHp">
+				<amount>5000</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceTrait">
+				<FEAR>30</FEAR>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88712" toLevel="1" name="Veil of Phantom: Master">
-		<!-- Max HP +5000. Skill Power +10%. Fear Resistance +30%. <Skill upgrade>. <font color="FFBB00">Backstab</font>. Increases vital point attack power. Increases the skill's range. <font color="FFBB00">Ghost Walking</font>. Increases P./ M. Def. Increases Debuff/ Anomaly Resistance. Increases Max Speed and skill range. Increases P. Atk. (at Lv. 2+). <font color="FFBB00">Mortal Piercing</font>. Increases vital point attack power. Increases the chance of removing barriers and cancelling effects that limit received damage. -->
+		<!-- Max HP +5000. Skill Power +10%. Fear Resistance +30%. <Skill upgrade>. <font color="FFBB00">Backstab</font>. Increases vital point attack power. Increases the skill's range. <font color="FFBB00">Ghost Walking</font>. Increases P./M. Def. Increases Debuff/ Anomaly Resistance. Increases Max Speed and skill range. Increases P. Atk. (at Lv. 2 and higher). <font color="FFBB00">Mortal Piercing</font>. Increases vital point attack power. Increases the chance of removing protective barriers and cancelling effects that limit received damage. -->
 		<icon>icon.skill11029</icon>
-		<operateType>A2</operateType>
+		<operateType>P</operateType>
+		<magicLevel>85</magicLevel>
+		<effects>
+			<effect name="MaxHp">
+				<amount>5000</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceTrait">
+				<FEAR>30</FEAR>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88713" toLevel="12" name="Backstab">
 		<!-- Level 1: <font color="FFFF00">Veil of Darkness: Master effect</font>. Increases distance. Increases vital point attack power. <<font color="FF8000">Gap-closing skill</font>>. Rushes to the target and attacks them. Strikes at a vital point ignoring the target's CP. Power 3360. -->
@@ -316,7 +420,9 @@
 		<icon>icon.skill0030</icon>
 		<operateType>A1</operateType>
 		<castRange>300</castRange>
+		<hitTime>1000</hitTime>
 		<coolTime>500</coolTime>
+		<reuseDelay>8000</reuseDelay>
 		<effectPoint>
 			<value level="1">-400</value>
 			<value level="2">-500</value>
@@ -331,7 +437,6 @@
 			<value level="11">-880</value>
 			<value level="12">-900</value>
 		</effectPoint>
-		<hitTime>1000</hitTime>
 		<mpConsume>
 			<value level="1">35</value>
 			<value level="2">40</value>
@@ -346,7 +451,6 @@
 			<value level="11">75</value>
 			<value level="12">80</value>
 		</mpConsume>
-		<reuseDelay>8000</reuseDelay>
 	</skill>
 	<skill id="88714" toLevel="12" name="Backstab">
 		<!-- Level 1: <font color="FFFF00">Veil of Wind: Master effect</font>. Increases distance. Increases vital point attack power. <<font color="FF8000">Gap-closing skill</font>>. Rushes to the target and attacks them. Strikes at a vital point ignoring the target's CP. Power 3360. -->
@@ -364,7 +468,9 @@
 		<icon>icon.skill0030</icon>
 		<operateType>A1</operateType>
 		<castRange>300</castRange>
+		<hitTime>1000</hitTime>
 		<coolTime>500</coolTime>
+		<reuseDelay>8000</reuseDelay>
 		<effectPoint>
 			<value level="1">-400</value>
 			<value level="2">-500</value>
@@ -379,7 +485,6 @@
 			<value level="11">-880</value>
 			<value level="12">-900</value>
 		</effectPoint>
-		<hitTime>1000</hitTime>
 		<mpConsume>
 			<value level="1">35</value>
 			<value level="2">40</value>
@@ -394,7 +499,6 @@
 			<value level="11">75</value>
 			<value level="12">80</value>
 		</mpConsume>
-		<reuseDelay>8000</reuseDelay>
 	</skill>
 	<skill id="88715" toLevel="12" name="Backstab">
 		<!-- Level 1: <font color="FFFF00">Veil of Phantom: Master effect</font>. Increases distance. Increases vital point attack power. <<font color="FF8000">Gap-closing skill</font>>. Rushes to the target and attacks them. Strikes at a vital point ignoring the target's CP. Power 3360. -->
@@ -412,7 +516,9 @@
 		<icon>icon.skill0030</icon>
 		<operateType>A1</operateType>
 		<castRange>300</castRange>
+		<hitTime>1000</hitTime>
 		<coolTime>500</coolTime>
+		<reuseDelay>8000</reuseDelay>
 		<effectPoint>
 			<value level="1">-400</value>
 			<value level="2">-500</value>
@@ -427,7 +533,6 @@
 			<value level="11">-880</value>
 			<value level="12">-900</value>
 		</effectPoint>
-		<hitTime>1000</hitTime>
 		<mpConsume>
 			<value level="1">35</value>
 			<value level="2">40</value>
@@ -442,7 +547,6 @@
 			<value level="11">75</value>
 			<value level="12">80</value>
 		</mpConsume>
-		<reuseDelay>8000</reuseDelay>
 	</skill>
 	<skill id="88716" toLevel="1" name="Hyper Rush">
 		<icon>icon.titan_hyper_rush</icon>
@@ -452,64 +556,24 @@
 	<skill id="88717" toLevel="1" name="Titan's Weapon">
 		<!-- Your weapon is growing bigger weakening the enemy. If a two-handed sword is equipped, knocks the enemy down with a certain chance when hit. (Duration: 1 sec., trigger cooldown: 1 sec.) -->
 		<icon>icon.wepon_of_titan</icon>
-		<operateType>A2</operateType>
-		<targetType>SELF</targetType>
-		<abnormalTime>10</abnormalTime>
-		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
+		<operateType>A1</operateType>
 		<effectPoint>1000</effectPoint>
-		<effects>
-			<effect name="TriggerSkillByDamageDealt">
-				<attackerType>Creature</attackerType>
-				<skillId>88718</skillId> <!-- Titan's Weapon - Knockdown -->
-				<skillLevel>1</skillLevel>
-				<chance>20</chance>
-				<targetType>ENEMY</targetType>
-				<isCritical>true</isCritical>
-				<allowSkillAttack>true</allowSkillAttack>
-			</effect>
-			<effect name="TriggerSkillByDamageDealt">
-				<attackerType>Creature</attackerType>
-				<skillId>88718</skillId> <!-- Titan's Weapon - Knockdown -->
-				<skillLevel>1</skillLevel>
-				<chance>10</chance>
-				<targetType>ENEMY</targetType>
-				<isCritical>false</isCritical>
-				<allowSkillAttack>true</allowSkillAttack>
-			</effect>
-		</effects>
 	</skill>
 	<skill id="88718" toLevel="1" name="Titan's Weapon - Knockdown">
 		<!-- Knocked down by a powerful blow. -->
 		<icon>icon.wepon_of_titan</icon>
-		<operateType>A2</operateType>
-		<targetType>ENEMY</targetType>
-		<abnormalLevel>1</abnormalLevel>
-		<abnormalTime>1</abnormalTime>
-		<abnormalType>KNOCKDOWN</abnormalType>
-		<abnormalVisualEffect>KNOCKDOWN</abnormalVisualEffect>
-		<activateRate>80</activateRate>
-		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
-		<effectPoint>-500</effectPoint>
+		<operateType>A1</operateType>
 		<isDebuff>true</isDebuff>
-		<lvlBonusRate>3</lvlBonusRate>
-		<magicLevel>76</magicLevel>
-		<trait>KNOCKBACK</trait>
-		<effects>
-			<effect name="KnockBack">
-				<distance>100</distance>
-				<speed>400</speed>
-				<knockDown>true</knockDown>
-			</effect>
-			<effect name="BlockActions" />
-		</effects>
+		<reuseDelay>1000</reuseDelay>
+		<effectPoint>-500</effectPoint>
 	</skill>
 	<skill id="88719" toLevel="9" name="Not Used - Titanic Break">
 		<icon>icon.s_gigantic_crush</icon>
 		<operateType>A1</operateType>
 		<castRange>220</castRange>
+		<hitTime>1000</hitTime>
 		<coolTime>500</coolTime>
+		<reuseDelay>7000</reuseDelay>
 		<effectPoint>
 			<value level="1">-1800</value>
 			<value level="2">-1820</value>
@@ -521,7 +585,6 @@
 			<value level="8">-1940</value>
 			<value level="9">-1960</value>
 		</effectPoint>
-		<hitTime>1000</hitTime>
 		<mpConsume>
 			<value level="1">64</value>
 			<value level="2">66</value>
@@ -533,52 +596,37 @@
 			<value level="8">76</value>
 			<value level="9">78</value>
 		</mpConsume>
-		<reuseDelay>7000</reuseDelay>
 	</skill>
 	<skill id="88720" toLevel="1" name="Defense Break">
 		<!-- P. Def. -35% -->
 		<icon>icon.champion_of_titan_legend</icon>
-		<operateType>A2</operateType>
-		<targetType>ENEMY</targetType>
-		<abnormalLevel>3</abnormalLevel>
-		<abnormalTime>5</abnormalTime>
-		<abnormalType>PD_DOWN</abnormalType>
-		<activateRate>80</activateRate>
-		<affectScope>SINGLE</affectScope>
-		<effectPoint>-1000</effectPoint>
+		<operateType>A1</operateType>
 		<isDebuff>true</isDebuff>
-		<lvlBonusRate>3</lvlBonusRate>
-		<magicLevel>76</magicLevel>
 		<reuseDelay>5000</reuseDelay>
-		<trait>ANOMALY</trait>
-		<effects>
-			<effect name="PhysicalDefence">
-				<amount>-35</amount>
-				<mode>PER</mode>
-			</effect>
-		</effects>
+		<effectPoint>-1000</effectPoint>
 	</skill>
 	<skill id="88721" toLevel="1" name="Hyper Rush">
 		<!-- <<font color="FF8000">Rush skill</font>>. Charges at the target. Attacks the target and nearby enemies. Power 9570. With a certain chance, Knockback/ Knockdown Resistance -10% for 3 sec. Ignores Shield Defense. Ignores 10% of the target's defense. PvP: Attacks up to 3 targets. PvE: Attacks up to 3 targets. -->
 		<icon>icon.titan_hyper_rush</icon>
 		<operateType>DA1</operateType>
 		<targetType>ENEMY</targetType>
-		<affectLimit>3-0</affectLimit>
-		<affectObject>NOT_FRIEND</affectObject>
-		<affectRange>150</affectRange>
 		<affectScope>RANGE</affectScope>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectLimit>3-3</affectLimit>
 		<basicProperty>PHYSICAL</basicProperty>
-		<castRange>700</castRange>
-		<coolTime>200</coolTime>
-		<effectPoint>-400</effectPoint>
-		<effectRange>900</effectRange>
-		<hitTime>800</hitTime>
 		<isMagic>0</isMagic>
-		<itemConsumeCount>1</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
 		<magicLevel>80</magicLevel>
-		<mpConsume>50</mpConsume>
+		<castRange>700</castRange>
+		<effectRange>1200</effectRange>
+		<hitTime>800</hitTime>
+		<coolTime>200</coolTime>
 		<reuseDelay>3000</reuseDelay>
+		<effectPoint>-400</effectPoint>
+		<mpConsume>50</mpConsume>
+		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeCount>1</itemConsumeCount>
+		<nextAction>ATTACK</nextAction>
 		<conditions>
 			<condition name="Op2hWeapon">
 				<weaponType>
@@ -589,14 +637,13 @@
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>9570</power>
-				<criticalChance>15</criticalChance>
-				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.9</pDefMod>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<criticalChance>15</criticalChance>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>88722</skillId> <!-- Hyper Rush -->
+				<skillId>88722</skillId>
 				<skillLevel>1</skillLevel>
-				<chance>33</chance>
 			</effect>
 		</effects>
 	</skill>
@@ -605,14 +652,14 @@
 		<icon>icon.titan_hyper_rush</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>3</abnormalTime>
 		<activateRate>80</activateRate>
-		<affectScope>SINGLE</affectScope>
+		<lvlBonusRate>1</lvlBonusRate>
 		<basicProperty>NONE</basicProperty>
 		<effectPoint>-7600</effectPoint>
 		<isDebuff>true</isDebuff>
-		<lvlBonusRate>3</lvlBonusRate>
 		<magicLevel>80</magicLevel>
 		<trait>ANOMALY</trait>
 		<effects>
@@ -625,42 +672,9 @@
 	<skill id="88724" toLevel="1" name="Champion's Final Secret: Titan">
 		<!-- P. Skill Power +10%. Bow Resistance +60%. M. Damage Resistance +60%. Applies Titan's Weapon. <font color="FF8000">Titan's Weapon (duration: 10 sec.)</font>. Your two-handed sword is growing bigger and more powerful. Effect: With a certain chance, <font color="00FF00">Rush</font>, <font color="00FF00">Hyper Rush</font>, <font color="00FF00">Demolition Formula</font>, and basic attacks knock the target down for 1 sec. (Trigger cooldown: 1 sec.) -->
 		<icon>icon.skill1917</icon>
-		<operateType>A2</operateType>
-		<targetType>SELF</targetType>
-		<abnormalLevel>2</abnormalLevel>
-		<abnormalTime>30</abnormalTime>
-		<abnormalType>FINAL_SECRET</abnormalType>
-		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
+		<operateType>A1</operateType>
 		<hitTime>1500</hitTime>
-		<itemConsumeCount>3</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
-		<magicLevel>76</magicLevel>
-		<mpConsume>41</mpConsume>
 		<reuseDelay>150000</reuseDelay>
-		<conditions>
-			<condition name="Op2hWeapon">
-				<weaponType>
-					<item>SWORD</item>
-				</weaponType>
-			</condition>
-		</conditions>
-		<effects>
-			<effect name="PhysicalSkillPower">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="DefenceTrait">
-				<BOW>60</BOW>
-			</effect>
-			<effect name="MagicalSuccessResistance">
-				<amount>60</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>88717</skillId> <!-- Titan's Weapon -->
-				<skillLevel>1</skillLevel>
-			</effect>
-		</effects>
+		<mpConsume>41</mpConsume>
 	</skill>
 </list>

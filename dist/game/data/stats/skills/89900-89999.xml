@@ -416,16 +416,9 @@
 			</effect>
 			<effect name="AttackTrait">
 				<ANCIENTSWORD>10</ANCIENTSWORD>
+				<SWORD_TWO_HANDED>10</SWORD_TWO_HANDED>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>

@@ -885,7 +885,9 @@
 		<!-- Level 4: <font color="FFFFFF">Manual use</font>. Steps back from the target and applies <font color="7D7DFA">Relocation</font> on yourself. <font color="FFFFFF">Auto-use</font>. After using a Rush skill, steps back from the target and applies <font color="7D7DFA">Relocation</font> on yourself. <font color="7D7DFA">Relocation</font>. Trigger rate: 50%, duration: 3 sec. Skill range +80. PvP damage bonus +4% -->
 		<!-- Level 5: <font color="FFFFFF">Manual use</font>. Steps back from the target and applies <font color="7D7DFA">Relocation</font> on yourself. <font color="FFFFFF">Auto-use</font>. After using a Rush skill, steps back from the target and applies <font color="7D7DFA">Relocation</font> on yourself. <font color="7D7DFA">Relocation</font>. Trigger rate: 50%, duration: 3 sec. Skill range +100. PvP damage bonus +5% -->
 		<icon>icon.s_deception</icon>
-		<operateType>A1</operateType>
+		<operateType>DA3</operateType>
+		<targetType>TARGET_OR_SELF</targetType>
+		<affectScope>SINGLE</affectScope>
 		<castRange>700</castRange>
 		<hitTime>1000</hitTime>
 		<reuseDelay>45000</reuseDelay>
@@ -899,6 +901,7 @@
 					<value level="4">4</value>
 					<value level="5">5</value>
 				</skillLevel>
+				<chance>50</chance>
 			</effect>
 		</selfEffects>
 	</skill>
@@ -986,7 +989,7 @@
 			<value level="5">203</value>
 		</mpConsume>
 		<reuseDelay>20000</reuseDelay>
-		<effects>
+		<pveEffects>
 			<effect name="PhysicalDamage">
 				<power>
 					<value level="1">5124</value>
@@ -997,7 +1000,19 @@
 				</power>
 				<pDefMod>0.9</pDefMod>
 			</effect>
-		</effects>
+		</pveEffects>
+		<pvpEffects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">5124</value>
+					<value level="2">6406</value>
+					<value level="3">8008</value>
+					<value level="4">10010</value>
+					<value level="5">12513</value>
+				</power>
+				<pDefMod>0.9</pDefMod>
+			</effect>
+		</pvpEffects>
 	</skill>
 	<skill id="1145015" toLevel="5" name="Cunning Arrow: Sense">
 		<!-- Level 1: Attacks the target and nearby enemies. Power 5124. Triggers Arrow Fall. Ignores 15% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. <font color="7D7DFA">Arrow Fall</font> (trigger rate: 25%). Makes 2 additional attacks to the target and nearby enemies. Power 7500. Ignores 15% of the target's defense. PvP: Attacks up to 16 targets. PvE: Attacks up to 16 targets. -->
@@ -1123,7 +1138,18 @@
 		<hitTime>2500</hitTime>
 		<mpConsume>150</mpConsume>
 		<reuseDelay>36000</reuseDelay>
-		<effects>
+		<pveEffects>
+			<effect name="PhysicalDamage">
+				<power>13764</power>
+				<pDefMod>0.8</pDefMod>
+				<repeatCount>3</repeatCount>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>1145020</skillId> <!-- Cunning Method -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</pveEffects>
+		<pvpEffects>
 			<effect name="PhysicalDamage">
 				<power>13764</power>
 				<pDefMod>0.8</pDefMod>
@@ -1133,7 +1159,7 @@
 				<skillId>1145019</skillId> <!-- Cunning Method -->
 				<skillLevel>1</skillLevel>
 			</effect>
-		</effects>
+		</pvpEffects>
 	</skill>
 	<skill id="1145019" toLevel="4" name="Cunning Method">
 		<!-- Level 1: <font color="FFFFFF">If the target is a character/ guardian/ servitor:</font>. When the debuff expires, attacks the enemies. Power 6000. With a certain chance, applies one of the following effects. - <font color="FFFFFF">Pull</font> (trigger rate: 40%). Pulls enemies. - <font color="FFFFFF">Hold</font> (trigger rate: 40%, duration: 3 sec.). Immobilizes the enemies. - <font color="FFFFFF">Pull and Hold</font> (trigger rate: 20%, duration: 3 sec.). Pulls and immobilizes the enemies. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. <font color="FFFFFF">If the target is an NPC/ monster:</font>. The anomaly is not applied; triggers an explosion that deals damage to the enemies. Power 6000. -->
@@ -1145,25 +1171,11 @@
 		<targetType>ENEMY</targetType>
 		<effectPoint>-1</effectPoint>
 		<isDebuff>true</isDebuff>
+		<abnormalTime>6</abnormalTime>
 		<effects>
-			<effect name="PhysicalDamage">
-				<power>6000</power>
-				<pDefMod>0.8</pDefMod>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>1145027</skillId> <!-- Cunning Method - Pull -->
+			<effect name="CallSkillOnExit">
+				<skillId>1145033</skillId> <!-- Cunning Method -->
 				<skillLevel>1</skillLevel>
-				<chance>40</chance>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>1145026</skillId> <!-- Cunning Method - Hold -->
-				<skillLevel>1</skillLevel>
-				<chance>40</chance>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>1145028</skillId> <!-- Cunning Method - Pull and Hold -->
-				<skillLevel>1</skillLevel>
-				<chance>20</chance>
 			</effect>
 		</effects>
 	</skill>
@@ -1171,6 +1183,10 @@
 		<icon>icon.s_trickal_method</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
+		<affectLimit>20-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
 		<effectPoint>-495</effectPoint>
 		<effects>
 			<effect name="PhysicalDamage">
@@ -1249,6 +1265,7 @@
 		<effectPoint>-495</effectPoint>
 		<isDebuff>true</isDebuff>
 		<trait>HOLD</trait>
+		<abnormalTime>3</abnormalTime>
 		<effects>
 			<effect name="BlockMove" />
 		</effects>
@@ -1266,6 +1283,7 @@
 		<effectPoint>-495</effectPoint>
 		<isDebuff>true</isDebuff>
 		<trait>PULL</trait>
+		<abnormalTime>1</abnormalTime>
 		<effects>
 			<effect name="PullBack">
 				<speed>90</speed>
@@ -1278,16 +1296,21 @@
 		<icon>icon.s_trickal_method</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
+		<affectLimit>20-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
 		<castRange>700</castRange>
 		<effectPoint>-495</effectPoint>
 		<isDebuff>true</isDebuff>
 		<trait>HOLD</trait>
+		<abnormalTime>3</abnormalTime>
 		<effects>
-			<effect name="BlockMove" />
 			<effect name="CallSkill">
-				<skillId>1145029</skillId> <!-- Cunning Method - Pull and Hold -->
+				<skillId>1145029</skillId>
 				<skillLevel>1</skillLevel>
 			</effect>
+			<effect name="BlockMove" />
 		</effects>
 	</skill>
 	<skill id="1145029" toLevel="4" name="Cunning Method - Pull and Hold">
@@ -1303,6 +1326,7 @@
 		<effectPoint>-495</effectPoint>
 		<isDebuff>true</isDebuff>
 		<trait>PULL</trait>
+		<abnormalTime>1</abnormalTime>
 		<effects>
 			<effect name="PullBack">
 				<speed>90</speed>
@@ -1355,6 +1379,9 @@
 			<effect name="PhysicalDamage">
 				<power>6000</power>
 				<pDefMod>0.8</pDefMod>
+			</effect>
+			<effect name="CallRandomSkill">
+				<skills>1145027,1;1145027,1;1145026,1;1145026,1;1145028,1</skills>
 			</effect>
 		</effects>
 	</skill>
@@ -1454,21 +1481,7 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">2</value>
-					<value level="2">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">2</value>
-					<value level="2">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>
 					<value level="1">2</value>
 					<value level="2">5</value>

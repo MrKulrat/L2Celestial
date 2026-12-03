@@ -257,6 +257,14 @@ public class RequestItemEnsoul extends ClientPacket
 			final Item gemStones = player.getInventory().getItemByItemId(fee.getId());
 			if ((gemStones == null) || (gemStones.getCount() < fee.getCount()))
 			{
+				if (fee.getId() == 57)
+				{
+					player.sendPacket(SystemMessageId.NOT_ENOUGH_ADENA);
+				}
+				else
+				{
+					player.sendPacket(SystemMessageId.YOU_DO_NOT_HAVE_ENOUGH_REQUIRED_ITEMS);
+				}
 				continue;
 			}
 			

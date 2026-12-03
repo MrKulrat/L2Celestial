@@ -76,12 +76,20 @@
 		<icon>icon.skill1605</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
-		<abnormalLevel>1</abnormalLevel>
+		<abnormalLevel>
+			<value level="1">1</value>
+			<value level="2">2</value>
+			<value level="3">3</value>
+			<value level="4">4</value>
+			<value level="5">5</value>
+		</abnormalLevel>
 		<abnormalTime>30</abnormalTime>
 		<abnormalType>AVOID_SKILL</abnormalType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
+		<effectPoint>0</effectPoint>
 		<hitTime>1000</hitTime>
+		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">41</value>
 			<value level="2">54</value>
@@ -108,39 +116,39 @@
 			<effect name="SkillEvasion">
 				<magicType>0</magicType>
 				<amount>
-					<value level="1">15</value>
-					<value level="2">20</value>
-					<value level="3">25</value>
-					<value level="4">30</value>
-					<value level="5">30</value>
+					<value level="1">30</value>
+					<value level="2">35</value>
+					<value level="3">40</value>
+					<value level="4">40</value>
+					<value level="5">40</value>
 				</amount>
 			</effect>
 			<effect name="SkillEvasion">
 				<magicType>1</magicType>
 				<amount>
-					<value level="1">15</value>
-					<value level="2">20</value>
-					<value level="3">25</value>
-					<value level="4">25</value>
-					<value level="5">30</value>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">0</value>
+					<value level="4">10</value>
+					<value level="5">20</value>
 				</amount>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="1606" toLevel="13" name="Quick Spear">
-		<!-- Level 1: <Shock skill>. Attacks the target and nearby enemies. Power 801. Stuns for 3 sec. Ignores Shield Defense. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 2: <Shock skill>. Attacks the target and nearby enemies. Power 1002. Stuns for 3 sec. Ignores Shield Defense. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 3: <Shock skill>. Attacks the target and nearby enemies. Power 1234. Stuns for 3 sec. Ignores Shield Defense. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 4: <Shock skill>. Attacks the target and nearby enemies. Power 1497. Stuns for 3 sec. Ignores Shield Defense. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 5: <Shock skill>. Attacks the target and nearby enemies. Power 1788. Stuns for 3 sec. Ignores Shield Defense. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 6: <Shock skill>. Attacks the target and nearby enemies. Power 2104. Stuns for 3 sec. Ignores Shield Defense. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 7: <Shock skill>. Attacks the target and nearby enemies. Power 2437. Stuns for 3 sec. Ignores Shield Defense. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 8: <Shock skill>. Attacks the target and nearby enemies. Power 2726. Stuns for 3 sec. Ignores Shield Defense. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 9: <Shock skill>. Attacks the target and nearby enemies. Power 3123. Stuns for 3 sec. Ignores Shield Defense. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 10: <Shock skill>. Attacks the target and nearby enemies. Power 3435. Stuns for 3 sec. Ignores Shield Defense. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 11: <Shock skill>. Attacks the target and nearby enemies. Power 3846. Stuns for 3 sec. Ignores Shield Defense. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 12: <Shock skill>. Attacks the target and nearby enemies. Power 4280. Stuns for 3 sec. Ignores Shield Defense. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 13: <Shock skill>. Attacks the target and nearby enemies. Power 4737. Stuns for 3 sec. Ignores Shield Defense. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
+		<!-- Level 1: <Shock skill>. Attacks the target and nearby enemies. Power 801. Stuns for 3 sec. Ignores Shield Defense. -->
+		<!-- Level 2: <Shock skill>. Attacks the target and nearby enemies. Power 1002. Stuns for 3 sec. Ignores Shield Defense. -->
+		<!-- Level 3: <Shock skill>. Attacks the target and nearby enemies. Power 1234. Stuns for 3 sec. Ignores Shield Defense. -->
+		<!-- Level 4: <Shock skill>. Attacks the target and nearby enemies. Power 1497. Stuns for 3 sec. Ignores Shield Defense. -->
+		<!-- Level 5: <Shock skill>. Attacks the target and nearby enemies. Power 1788. Stuns for 3 sec. Ignores Shield Defense. -->
+		<!-- Level 6: <Shock skill>. Attacks the target and nearby enemies. Power 2104. Stuns for 3 sec. Ignores Shield Defense. -->
+		<!-- Level 7: <Shock skill>. Attacks the target and nearby enemies. Power 2437. Stuns for 3 sec. Ignores Shield Defense. -->
+		<!-- Level 8: <Shock skill>. Attacks the target and nearby enemies. Power 2726. Stuns for 3 sec. Ignores Shield Defense. -->
+		<!-- Level 9: <Shock skill>. Attacks the target and nearby enemies. Power 3123. Stuns for 3 sec. Ignores Shield Defense. -->
+		<!-- Level 10: <Shock skill>. Attacks the target and nearby enemies. Power 3435. Stuns for 3 sec. Ignores Shield Defense. -->
+		<!-- Level 11: <Shock skill>. Attacks the target and nearby enemies. Power 3846. Stuns for 3 sec. Ignores Shield Defense. -->
+		<!-- Level 12: <Shock skill>. Attacks the target and nearby enemies. Power 4280. Stuns for 3 sec. Ignores Shield Defense. -->
+		<!-- Level 13: <Shock skill>. Attacks the target and nearby enemies. Power 4737. Stuns for 3 sec. Ignores Shield Defense. -->
 		<icon>icon.skill1606</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -248,59 +256,59 @@
 		</effects>
 	</skill>
 	<skill id="1607" toLevel="45" name="Excruciating Strike">
-		<!-- Level 1: Attacks nearby targets. Power 465. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 2: Attacks nearby targets. Power 494. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 3: Attacks nearby targets. Power 525. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 4: Attacks nearby targets. Power 557. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 5: Attacks nearby targets. Power 590. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 6: Attacks nearby targets. Power 625. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 7: Attacks nearby targets. Power 662. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 8: Attacks nearby targets. Power 699. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 9: Attacks nearby targets. Power 738. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 10: Attacks nearby targets. Power 779. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 11: Attacks nearby targets. Power 821. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 12: Attacks nearby targets. Power 864. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 13: Attacks nearby targets. Power 909. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 14: Attacks nearby targets. Power 956. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 15: Attacks nearby targets. Power 1004. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 16: Attacks nearby targets. Power 1052. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 17: Attacks nearby targets. Power 1103. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 18: Attacks nearby targets. Power 1155. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 19: Attacks nearby targets. Power 1208. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 20: Attacks nearby targets. Power 1262. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 21: Attacks nearby targets. Power 1318. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 22: Attacks nearby targets. Power 1374. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 23: Attacks nearby targets. Power 1432. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 24: Attacks nearby targets. Power 1490. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 25: Attacks nearby targets. Power 1550. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 26: Attacks nearby targets. Power 1610. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 27: Attacks nearby targets. Power 1671. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 28: Attacks nearby targets. Power 1733. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 29: Attacks nearby targets. Power 1796. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 30: Attacks nearby targets. Power 1859. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 31: Attacks nearby targets. Power 1922. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 32: Attacks nearby targets. Power 1985. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 33: Attacks nearby targets. Power 2049. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 34: Attacks nearby targets. Power 2112. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 35: Attacks nearby targets. Power 2175. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 36: Attacks nearby targets. Power 2239. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 37: Attacks nearby targets. Power 2301. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 38: Attacks nearby targets. Power 2361. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 39: Attacks nearby targets. Power 2420. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 40: Attacks nearby targets. Power 2478. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 41: Attacks nearby targets. Power 2592. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 42: Attacks nearby targets. Power 2649. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 43: Attacks nearby targets. Power 2706. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 44: Attacks nearby targets. Power 2763. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<!-- Level 45: Attacks nearby targets. Power 2820. Ignores Shield Defense. Ignores 30% of the target's defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
-		<icon>icon.skill1607</icon>
+		<!-- Level 1: Attacks nearby targets. Power 465. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 2: Attacks nearby targets. Power 494. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 3: Attacks nearby targets. Power 525. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 4: Attacks nearby targets. Power 557. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 5: Attacks nearby targets. Power 590. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 6: Attacks nearby targets. Power 625. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 7: Attacks nearby targets. Power 662. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 8: Attacks nearby targets. Power 699. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 9: Attacks nearby targets. Power 738. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 10: Attacks nearby targets. Power 779. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 11: Attacks nearby targets. Power 821. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 12: Attacks nearby targets. Power 864. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 13: Attacks nearby targets. Power 909. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 14: Attacks nearby targets. Power 956. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 15: Attacks nearby targets. Power 1004. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 16: Attacks nearby targets. Power 1052. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 17: Attacks nearby targets. Power 1103. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 18: Attacks nearby targets. Power 1155. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 19: Attacks nearby targets. Power 1208. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 20: Attacks nearby targets. Power 1262. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 21: Attacks nearby targets. Power 1318. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 22: Attacks nearby targets. Power 1374. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 23: Attacks nearby targets. Power 1432. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 24: Attacks nearby targets. Power 1490. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 25: Attacks nearby targets. Power 1550. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 26: Attacks nearby targets. Power 1610. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 27: Attacks nearby targets. Power 1671. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 28: Attacks nearby targets. Power 1733. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 29: Attacks nearby targets. Power 1796. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 30: Attacks nearby targets. Power 1859. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 31: Attacks nearby targets. Power 1922. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 32: Attacks nearby targets. Power 1985. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 33: Attacks nearby targets. Power 2049. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 34: Attacks nearby targets. Power 2112. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 35: Attacks nearby targets. Power 2175. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 36: Attacks nearby targets. Power 2239. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 37: Attacks nearby targets. Power 2301. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 38: Attacks nearby targets. Power 2361. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 39: Attacks nearby targets. Power 2420. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 40: Attacks nearby targets. Power 2478. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 41: Attacks nearby targets. Power 2592. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 42: Attacks nearby targets. Power 2649. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 43: Attacks nearby targets. Power 2706. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 44: Attacks nearby targets. Power 2763. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<!-- Level 45: Attacks nearby targets. Power 2820. Ignores Shield Defense. Ignores 30% of the targets' defense. No critical. -->
+		<icon>icon.skill11513</icon>
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
-		<affectLimit>5-12</affectLimit>
+		<affectLimit>6-12</affectLimit>
 		<affectObject>NOT_FRIEND</affectObject>
-		<affectRange>150</affectRange>
+		<affectRange>200</affectRange>
 		<affectScope>POINT_BLANK</affectScope>
-		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>40</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>
 			<value level="1">-590</value>
@@ -349,8 +357,9 @@
 			<value level="44">-1265</value>
 			<value level="45">-1280</value>
 		</effectPoint>
+		<effectRange>400</effectRange>
 		<hitTime>1900</hitTime>
-		<isMagic>0</isMagic>
+		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">40</value>
 			<value level="2">40</value>
@@ -391,7 +400,7 @@
 			<value level="37">74</value>
 			<value level="38">76</value>
 			<value level="39">77</value>
-			<value level="40">80</value>
+			<value level="40">78</value>
 			<value level="41">80</value>
 			<value level="42">81</value>
 			<value level="43">82</value>
@@ -450,6 +459,7 @@
 			<condition name="EquipWeapon">
 				<weaponType>
 					<item>SWORD</item>
+					<item>BLUNT</item>
 				</weaponType>
 			</condition>
 		</conditions>
@@ -502,8 +512,8 @@
 					<value level="44">2763</value>
 					<value level="45">2820</value>
 				</power>
-				<criticalChance>0</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<overHit>true</overHit>
 				<pDefMod>0.7</pDefMod>
 			</effect>
 		</effects>
@@ -545,6 +555,8 @@
 		<!-- Level 4: <font color="00FF00">When using a two-handed sword:</font>. Atk. Spd. +80. P. Atk. +90. P. Accuracy +5 -->
 		<icon>icon.skill1609</icon>
 		<operateType>P</operateType>
+		<targetType>NONE</targetType>
+		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">46</value>
 			<value level="2">58</value>
@@ -830,18 +842,23 @@
 		<!-- Speed -20% -->
 		<icon>icon.skill0210</icon>
 		<operateType>A2</operateType>
-		<targetType>ENEMY</targetType>
+		<targetType>ENEMY_ONLY</targetType>
 		<abnormalLevel>1</abnormalLevel>
-		<abnormalTime>10</abnormalTime>
-		<activateRate>-1</activateRate>
+		<abnormalTime>15</abnormalTime>
+		<activateRate>80</activateRate>
 		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>400</castRange>
 		<effectPoint>-204</effectPoint>
+		<effectRange>900</effectRange>
+		<hitTime>1000</hitTime>
 		<isDebuff>true</isDebuff>
 		<isMagic>0</isMagic>
-		<lvlBonusRate>3</lvlBonusRate>
-		<magicLevel>76</magicLevel>
-		<trait>ANOMALY</trait>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<lvlBonusRate>20</lvlBonusRate>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>-1</magicLevel>
+		<reuseDelay>1000</reuseDelay>
 		<effects>
 			<effect name="Speed">
 				<amount>-20</amount>
@@ -1071,7 +1088,6 @@
 		<isDebuff>true</isDebuff>
 		<isTriggeredSkill>true</isTriggeredSkill>
 		<reuseDelay>15000</reuseDelay>
-		<trait>BOSS</trait>
 		<effects>
 			<effect name="MagicalAttackSpeed">
 				<amount>
@@ -1227,9 +1243,9 @@
 		<!-- Level 3: <Skill with fixed cooldown>. Phoenix protects your party members. P. Def. +17%. M. Def. +22%. Received Healing +24%. If the caster is far, the skill is cancelled. -->
 		<!-- Level 4: <Skill with fixed cooldown>. Phoenix protects your party members. P. Def. +18%. M. Def. +23%. Received Healing +26%. If the caster is far, the skill is cancelled. -->
 		<!-- Level 5: <Skill with fixed cooldown>. Phoenix protects your party members. P. Def. +20%. M. Def. +25%. Received Healing +30%. If the caster is far, the skill is cancelled. -->
-		<icon>icon.skill19201</icon>
-		<operateType>A2</operateType>
-		<targetType>SELF</targetType>
+		<icon>icon.skill1621</icon>
+		<operateType>A4</operateType>
+		<targetType>MY_PARTY</targetType>
 		<abnormalLevel>
 			<value level="1">1</value>
 			<value level="2">2</value>
@@ -1238,7 +1254,6 @@
 			<value level="5">5</value>
 		</abnormalLevel>
 		<abnormalTime>300</abnormalTime>
-		<affectLimit>5-0</affectLimit>
 		<affectObject>FRIEND</affectObject>
 		<affectRange>900</affectRange>
 		<affectScope>PARTY</affectScope>
@@ -1246,6 +1261,7 @@
 		<hitTime>2000</hitTime>
 		<itemConsumeCount>10</itemConsumeCount>
 		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">80</value>
 			<value level="2">81</value>
@@ -1261,7 +1277,6 @@
 			<value level="5">66</value>
 		</mpConsume>
 		<reuseDelay>450000</reuseDelay>
-		<staticReuse>true</staticReuse>
 		<conditions>
 			<condition name="EquipShield" />
 		</conditions>
@@ -1296,6 +1311,7 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
+			<effect name="DeactivateOnDistance" />
 		</effects>
 	</skill>
 	<skill id="1622" toLevel="5" name="Not used - Blood of Sacrifice">
@@ -1416,12 +1432,14 @@
 		<!-- Level 6: <Imprisonment skill>. Attacks the target. Power 1581. With a certain chance, inflicts Imprisonment on the target for 5 sec. Imprisoned targets cannot move, attack, teleport, use skills, recover HP/ MP/ CP. When Imprisonment expires, P. Def. -10% for 5 sec. -->
 		<!-- Level 7: <Imprisonment skill>. Attacks the target. Power 1688. With a certain chance, inflicts Imprisonment on the target for 5 sec. Imprisoned targets cannot move, attack, teleport, use skills, recover HP/ MP/ CP. When Imprisonment expires, P. Def. -10% for 5 sec. -->
 		<icon>icon.skill1624</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
 		<targetType>ENEMY_ONLY</targetType>
+		<abnormalVisualEffect>WA_UNBREAKABLE_SONIC_AVE</abnormalVisualEffect>		
+		<activateRate>80</activateRate>		
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>600</castRange>
-		<coolTime>500</coolTime>
+		<coolTime>300</coolTime>
 		<effectPoint>
 			<value level="1">-1560</value>
 			<value level="2">-1600</value>
@@ -1431,11 +1449,9 @@
 			<value level="6">-1760</value>
 			<value level="7">-1800</value>
 		</effectPoint>
-		<effectRange>900</effectRange>
 		<hitTime>2500</hitTime>
 		<isMagic>0</isMagic>
-		<itemConsumeCount>1</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<lvlBonusRate>20</lvlBonusRate>
 		<magicLevel>
 			<value level="1">78</value>
 			<value level="2">80</value>
@@ -1455,7 +1471,6 @@
 			<value level="7">69</value>
 		</mpConsume>
 		<reuseDelay>60000</reuseDelay>
-		<trait>DEPORT</trait>
 		<conditions>
 			<condition name="EquipWeapon">
 				<weaponType>
@@ -1476,7 +1491,7 @@
 				</power>
 				<criticalChance>15</criticalChance>
 			</effect>
-			<effect name="CallSkill">
+			<effect name="TriggerSkill">
 				<skillId>45500</skillId> <!-- Indestructible Seal -->
 				<skillLevel>
 					<value level="1">1</value>
@@ -1487,8 +1502,10 @@
 					<value level="6">6</value>
 					<value level="7">7</value>
 				</skillLevel>
+				<chance>80</chance>
+				<targetType>ENEMY</targetType>
 			</effect>
-		</effects>
+		</effects>	
 	</skill>
 	<skill id="1625" toLevel="4" name="Throwing Spear">
 		<!-- Level 1: <Hold skill>. Attacks the target. Power 801. Holds for 5 sec. Ignores Shield Defense. No critical. -->
@@ -1561,7 +1578,7 @@
 		</effects>
 	</skill>
 	<skill id="1626" toLevel="1" name="Spear Howl">
-		<!-- Attacks nearby targets. Power 2911. Removes the Wind Walk buff from the target. Ignores Shield Defense. No critical. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->
+		<!-- Attacks nearby enemies. Power 2911. Removes the Wind Walk buff from the target. Ignores Shield Defense. No critical. -->
 		<icon>icon.skill1626</icon>
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
@@ -1600,33 +1617,38 @@
 	</skill>
 	<skill id="1627" toLevel="1" name="Destroyer's Roar">
 		<!-- Attacks the target and nearby enemies. Power 4725. Ignores Shield Defense. Ignores 10% of the target's defense. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
-		<icon>icon.skill1627</icon>
+		<icon>icon.skill1481</icon>
 		<operateType>A1</operateType>
-		<targetType>SELF</targetType>
-		<affectLimit>6-0</affectLimit>
+		<targetType>ENEMY</targetType>
+		<affectScope>RANGE</affectScope>
 		<affectObject>NOT_FRIEND</affectObject>
-		<affectRange>250</affectRange>
-		<affectScope>POINT_BLANK</affectScope>
+		<affectRange>200</affectRange>
+		<affectLimit>6-6</affectLimit>
 		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>40</castRange>
+		<effectRange>400</effectRange>
 		<coolTime>500</coolTime>
-		<effectPoint>-137</effectPoint>
 		<hitTime>1000</hitTime>
 		<isMagic>0</isMagic>
+		<magicLevel>77</magicLevel>
 		<mpConsume>57</mpConsume>
 		<reuseDelay>10000</reuseDelay>
+		<effectPoint>-137</effectPoint>
+		<nextAction>ATTACK</nextAction>
 		<conditions>
-			<condition name="Op2hWeapon">
+			<condition name="EquipWeapon">
 				<weaponType>
 					<item>SWORD</item>
+					<item>BLUNT</item>
 				</weaponType>
 			</condition>
 		</conditions>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>4725</power>
-				<criticalChance>15</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.9</pDefMod>
+				<criticalChance>15</criticalChance>
 			</effect>
 		</effects>
 	</skill>
@@ -1643,22 +1665,15 @@
 			<value level="3">80</value>
 			<value level="4">82</value>
 		</magicLevel>
-		<passiveConditions>
-			<condition name="Op2hWeapon">
-				<weaponType>
-					<item>SWORD</item>
-				</weaponType>
-			</condition>
-		</passiveConditions>
 		<effects>
-			<effect name="PhysicalAttackRange">
-				<amount>
+			<effect name="TwoHandedSwordBonus">
+				<PhysicalAttackRange>
 					<value level="1">50</value>
 					<value level="2">65</value>
 					<value level="3">80</value>
 					<value level="4">100</value>
-				</amount>
-				<mode>DIFF</mode>
+				</PhysicalAttackRange>
+				<PhysicalAttackRangeMode>DIFF</PhysicalAttackRangeMode>
 			</effect>
 		</effects>
 	</skill>
@@ -1685,7 +1700,6 @@
 		<mpConsume>60</mpConsume>
 		<nextAction>ATTACK</nextAction>
 		<reuseDelay>20000</reuseDelay>
-		<trait>BOSS</trait>
 		<conditions>
 			<condition name="EquipWeapon">
 				<weaponType>
@@ -1729,7 +1743,6 @@
 		<mpConsume>60</mpConsume>
 		<nextAction>ATTACK</nextAction>
 		<reuseDelay>20000</reuseDelay>
-		<trait>BOSS</trait>
 		<conditions>
 			<condition name="EquipWeapon">
 				<weaponType>
@@ -1803,9 +1816,15 @@
 			<effect name="ReuseSkillById">
 				<skillId>47339</skillId> <!-- Seclusion -->
 			</effect>
+			<effect name="ReuseSkillById">
+				<skillId>47340</skillId> <!-- Shadow Step: Assault -->
+			</effect>
+			<effect name="ReuseSkillById">
+				<skillId>47359</skillId> <!-- Seclusion (Immune version) -->
+			</effect>
 		</effects>
 	</skill>
-	<skill id="1632" toLevel="15" name="Deadly Rhythm">
+	<skill id="1632" toLevel="15" name="Deadly Strike">
 		<!-- Level 1: Attacks the target. Power 4615. For 10 sec., P. Def. -23%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
 		<!-- Level 2: Attacks the target. Power 4680. For 10 sec., P. Def. -23%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
 		<!-- Level 3: Attacks the target. Power 4743. For 10 sec., P. Def. -23%. Ignores Shield Defense. Ignores 10% of the target's defense. -->

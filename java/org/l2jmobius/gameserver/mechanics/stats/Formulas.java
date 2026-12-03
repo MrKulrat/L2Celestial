@@ -1938,8 +1938,8 @@ public class Formulas
 		// PvP bonus
 		if (attacker.isPlayable() && target.isPlayable())
 		{
-			final double pvpAttack;
-			final double pvpDefense;
+			double pvpAttack;
+			double pvpDefense;
 			if (skill != null)
 			{
 				if (skill.isMagic())
@@ -1962,14 +1962,34 @@ public class Formulas
 				pvpDefense = target.getStat().getMul(Stat.PVP_PHYSICAL_ATTACK_DEFENCE, 1) * ClassBalanceConfig.PVP_PHYSICAL_ATTACK_DEFENCE_MULTIPLIERS[targetPlayer.getPlayerClass().getId()];
 			}
 			
+			pvpAttack *= attacker.getStat().getMul(Stat.PVP_DAMAGE_BONUS, 1);
+			pvpAttack *= target.getStat().getMul(Stat.PVP_DAMAGE_TAKEN, 1);
+			pvpDefense *= target.getStat().getMul(Stat.PVP_DAMAGE_DECREASE, 1);
+			
+			if (skill != null)
+			{
+				if (skill.isMagic())
+				{
+					pvpAttack *= target.getStat().getMul(Stat.MAGICAL_SKILL_DAMAGE_TAKEN, 1);
+				}
+				else
+				{
+					pvpAttack *= target.getStat().getMul(Stat.PHYSICAL_SKILL_DAMAGE_TAKEN, 1);
+				}
+			}
+			else
+			{
+				pvpAttack *= target.getStat().getMul(Stat.AUTO_ATTACK_DAMAGE_TAKEN, 1);
+			}
+			
 			return Math.max(0.05, 1 + (pvpAttack - pvpDefense)); // Bonus should not be negative.
 		}
 		
 		// PvE Bonus
 		if (target.isAttackable() || attacker.isAttackable())
 		{
-			final double pveAttack;
-			final double pveDefense;
+			double pveAttack;
+			double pveDefense;
 			final double pveRaidAttack;
 			final double pveRaidDefense;
 			final CreatureStat attackerStat = attacker.getStat();
@@ -2017,7 +2037,41 @@ public class Formulas
 				pveRaidDefense = attackerPveIsRaid ? attackerStat.getMul(Stat.PVE_RAID_PHYSICAL_ATTACK_DEFENCE, 1) : 1;
 			}
 			
-			return Math.max(0.05, (1 + ((pveAttack * pveRaidAttack) - (pveDefense * pveRaidDefense))) * pvePenalty); // Bonus should not be negative.
+			pveAttack *= attackerStat.getMul(Stat.PVE_DAMAGE_BONUS, 1);
+			pveAttack *= target.getStat().getMul(Stat.PVE_DAMAGE_TAKEN, 1);
+			pveDefense *= target.getStat().getMul(Stat.PVE_DAMAGE_DECREASE, 1);
+			if (target.isMonster())
+			{
+				pveAttack *= target.getStat().getMul(Stat.PVE_DAMAGE_TAKEN_MONSTER, 1);
+			}
+			else if (target.isRaid())
+			{
+				pveAttack *= target.getStat().getMul(Stat.PVE_DAMAGE_TAKEN_RAID, 1);
+			}
+			
+			double dragonBossBonus = 1;
+			if (target.isRaid() && target.isDragon())
+			{
+				dragonBossBonus = attacker.getStat().getMul(Stat.DRAGON_BOSS_DAMAGE_BONUS, 1);
+			}
+			
+			if (skill != null)
+			{
+				if (skill.isMagic())
+				{
+					pveAttack *= target.getStat().getMul(Stat.MAGICAL_SKILL_DAMAGE_TAKEN, 1);
+				}
+				else
+				{
+					pveAttack *= target.getStat().getMul(Stat.PHYSICAL_SKILL_DAMAGE_TAKEN, 1);
+				}
+			}
+			else
+			{
+				pveAttack *= target.getStat().getMul(Stat.AUTO_ATTACK_DAMAGE_TAKEN, 1);
+			}
+			
+			return Math.max(0.05, (1 + (((pveAttack * pveRaidAttack * dragonBossBonus)) - (pveDefense * pveRaidDefense))) * pvePenalty); // Bonus should not be negative.
 		}
 		
 		return 1;

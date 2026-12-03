@@ -146,7 +146,7 @@
 		</conditions>
 		<effects>
 			<effect name="BlockActions">
-				<allowedSkills>35016;35045;18103</allowedSkills>
+				<allowedSkills>35016;35045;18103;716;717</allowedSkills>
 			</effect>
 			<effect name="DamageBlock">
 				<type>BLOCK_HP</type>
@@ -790,7 +790,7 @@
 				<max>3</max>
 			</effect>
 			<effect name="BlockActions">
-				<allowedSkills>35016;35045;18103</allowedSkills>
+				<allowedSkills>35016;35045;18103;716;717</allowedSkills>
 			</effect>
 		</effects>
 	</skill>
@@ -1073,7 +1073,7 @@
 				</power>
 			</effect>
 			<effect name="BlockActions">
-				<allowedSkills>35016;35045;18103</allowedSkills>
+				<allowedSkills>35016;35045;18103;716;717</allowedSkills>
 			</effect>
 		</effects>
 	</skill>
@@ -1277,7 +1277,7 @@
 		<trait>SHOCK</trait>
 		<effects>
 			<effect name="BlockActions">
-				<allowedSkills>461;35016</allowedSkills>
+				<allowedSkills>461;35016;716;717</allowedSkills>
 			</effect>
 		</effects>
 	</skill>
@@ -1309,7 +1309,7 @@
 		<trait>ANOMALY</trait>
 		<effects>
 			<effect name="BlockActions">
-				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045</allowedSkills>
+				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045;716;717</allowedSkills>
 			</effect>
 		</effects>
 	</skill>
@@ -1635,7 +1635,7 @@
 		<trait>SHOCK</trait>
 		<effects>
 			<effect name="BlockActions">
-				<allowedSkills>35016;35045;18103</allowedSkills>
+				<allowedSkills>35016;35045;18103;716;717</allowedSkills>
 			</effect>
 		</effects>
 	</skill>
@@ -2103,7 +2103,7 @@
 		<trait>SLEEP</trait>
 		<effects>
 			<effect name="BlockActions">
-				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045</allowedSkills>
+				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045;716;717</allowedSkills>
 			</effect>
 			<effect name="DefenceTrait">
 				<SLEEP>100</SLEEP>
@@ -2598,7 +2598,7 @@
 		<trait>IMPRISON</trait>
 		<effects>
 			<effect name="BlockActions">
-				<allowedSkills>35016;35045;18103</allowedSkills>
+				<allowedSkills>35016;35045;18103;716;717</allowedSkills>
 			</effect>
 			<effect name="Root" />
 			<effect name="DefenceTrait">
@@ -2742,7 +2742,7 @@
 	</skill>
 	<skill id="47258" toLevel="7" name="Shield Throwing">
 		<!-- P. Def. -25% -->
-		<icon>icon.skill0000</icon>
+		<icon>icon.skill19167</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
 		<abnormalLevel>2</abnormalLevel>
@@ -2772,7 +2772,7 @@
 		</magicLevel>
 		<effects>
 			<effect name="PhysicalDefence">
-				<amount>-23</amount>
+				<amount>-25</amount>
 				<mode>PER</mode>
 			</effect>
 		</effects>
@@ -2837,12 +2837,12 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-		</effects>
+		</effects>		
 	</skill>
 	<skill id="47261" toLevel="3" name="Divine Recovery">
-		<!-- Level 1: Consumes the target's soul and recovers MP. Recovers 45 MP on killing monsters. Recovers 1000 MP on killing in PvP. Trigger cooldown: 15 sec. PvE damage bonus +3% -->
-		<!-- Level 2: Consumes the target's soul and recovers MP. Recovers 55 MP on killing monsters. Recovers 1200 MP on killing in PvP. Trigger cooldown: 15 sec. PvE damage bonus +6% -->
-		<!-- Level 3: Consumes the target's soul and recovers MP. Recovers 70 MP on killing monsters. Recovers 1500 MP on killing in PvP. Trigger cooldown: 15 sec. PvE damage bonus +10% -->
+		<!-- Level 1: Consumes the target's soul and recovers MP. Recovers 45 MP on killing monsters. Recovers 1000 MP on killing in PvP. Trigger cooldown: 15 sec. PvE damage +3% -->
+		<!-- Level 2: Consumes the target's soul and recovers MP. Recovers 55 MP on killing monsters. Recovers 1200 MP on killing in PvP. Trigger cooldown: 15 sec. PvE damage +6% -->
+		<!-- Level 3: Consumes the target's soul and recovers MP. Recovers 70 MP on killing monsters. Recovers 1500 MP on killing in PvP. Trigger cooldown: 15 sec. PvE damage +10% -->
 		<icon>icon.s_saint_recovery</icon>
 		<operateType>P</operateType>
 		<magicLevel>
@@ -2943,6 +2943,9 @@
 	</skill>
 	<skill id="47263" toLevel="1" name="Sacred Power">
 		<!-- M. Def. +200. The effect is determined by M. Def. <M. Def. is less than 1500>. - M. Atk. +75. <M. Def.: 1500 - 3999>. - M. Atk. +180. <M. Def.: 4000 - 7999>. - M. Atk. +420. <M. Def.: 8000 and higher>. - M. Atk. +800 -->
+		<!-- Level 1 - SubLevel 1001: M. Def. +200. <font color="C270F6">P. Def. +100</font>. The effect is determined by M. Def. <M. Def. is less than 1500>. - M. Atk. <font color="C270F6">+110</font>. <M. Def. 1500 - 3999>. - M. Atk. <font color="C270F6">+270</font>. <M. Def. 4000 - 7999>. - M. Atk. <font color="C270F6">+580</font>. <M. Def. 8000+>. - M. Atk. <font color="C270F6">+1000. <Enchant effect>. Increases the effect according to M. Def.</font> -->
+		<!-- Level 1 - SubLevel 1002: M. Def. +200. <font color="C270F6">P. Def. +200</font>. The effect is determined by M. Def. <M. Def. is less than 1500>. - M. Atk. <font color="C270F6">+145</font>. <M. Def. 1500 - 3999>. - M. Atk. <font color="C270F6">+360</font>. <M. Def. 4000 - 7999>. - M. Atk. <font color="C270F6">+740</font>. <M. Def. 8000+>. - M. Atk. <font color="C270F6">+1250. <Enchant effect>. Increases the effect according to M. Def.</font> -->
+		<!-- Level 1 - SubLevel 1003: M. Def. +200. <font color="C270F6">P. Def. +300</font>. The effect is determined by M. Def. <M. Def. is less than 1500>. - M. Atk. <font color="C270F6">+180</font>. <M. Def. 1500 - 3999>. - M. Atk. <font color="C270F6">+450</font>. <M. Def. 4000 - 7999>. - M. Atk. <font color="C270F6">+900</font>. <M. Def. 8000+>. - M. Atk. <font color="C270F6">+1500. <Enchant effect>. Increases the effect according to M. Def.</font> -->
 		<icon>icon.s_sacred_power</icon>
 		<operateType>P</operateType>
 		<magicLevel>76</magicLevel>
@@ -3172,10 +3175,9 @@
 			<value level="4">74</value> <!-- FIXME: AUTO GENERATED LEVEL -->
 		</magicLevel>
 		<mpConsume>
-			<value level="1">50</value>
-			<value level="2">55</value>
-			<value level="3">60</value>
-			<value level="4">60</value>
+			<value level="1">40</value>
+			<value level="2">45</value>
+			<value level="3">50</value>
 		</mpConsume>
 		<mpInitialConsume>10</mpInitialConsume>
 		<reuseDelay>300000</reuseDelay>
@@ -3309,6 +3311,7 @@
 				<mode>DIFF</mode>
 				<armorType>
 					<item>MAGIC</item>
+					<item>LIGHT</item>
 				</armorType>
 			</effect>
 			<effect name="MagicalDefence">
@@ -3334,6 +3337,7 @@
 				<mode>DIFF</mode>
 				<armorType>
 					<item>MAGIC</item>
+					<item>LIGHT</item>
 				</armorType>
 			</effect>
 			<effect name="DefenceCriticalDamage">
@@ -3345,12 +3349,13 @@
 					<value level="13">3</value>
 					<value level="14">3</value>
 					<value level="15">4</value>
-					<value level="16">4</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="17">4</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="16">5</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="17">6</value> <!-- FIXME: AUTO GENERATED LEVEL -->
 				</amount>
 				<mode>PER</mode>
 				<armorType>
 					<item>MAGIC</item>
+					<item>LIGHT</item>
 				</armorType>
 			</effect>
 			<effect name="PhysicalDefence">
@@ -3382,6 +3387,7 @@
 				<amount>25</amount>
 				<mode>PER</mode>
 				<armorType>
+					<item>MAGIC</item>
 					<item>LIGHT</item>
 				</armorType>
 			</effect>
@@ -3396,6 +3402,7 @@
 				</amount>
 				<mode>PER</mode>
 				<armorType>
+					<item>MAGIC</item>
 					<item>LIGHT</item>
 				</armorType>
 			</effect>
@@ -3403,6 +3410,7 @@
 				<amount>20</amount>
 				<mode>PER</mode>
 				<armorType>
+					<item>MAGIC</item>
 					<item>LIGHT</item>
 				</armorType>
 			</effect>
@@ -3747,7 +3755,7 @@
 		<trait>PARALYZE</trait>
 		<effects>
 			<effect name="BlockActions">
-				<allowedSkills>461;35016;50196</allowedSkills> <!-- Break Duress, Core's Blessing, Opal - Special Property -->
+				<allowedSkills>461;35016;50196;716;717</allowedSkills> <!-- Break Duress, Core's Blessing, Opal - Special Property -->
 			</effect>
 		</effects>
 	</skill>
@@ -3759,32 +3767,26 @@
 		<!-- Level 5: Throws a shield at the target. Deals P. damage to the target and nearby enemies. Power 8596. PvP effect. Duration: 10 sec. P. Skill Critical Rate -5%. P. Skill Critical Damage -5%. PvE effect. Duration: 10 sec. P. Def. -25%. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
 		<!-- Level 6: Throws a shield at the target. Deals P. damage to the target and nearby enemies. Power 8809. PvP effect. Duration: 10 sec. P. Skill Critical Rate -5%. P. Skill Critical Damage -5%. PvE effect. Duration: 10 sec. P. Def. -25%. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
 		<!-- Level 7: Throws a shield at the target. Deals P. damage to the target and nearby enemies. Power 9021. PvP effect. Duration: 10 sec. P. Skill Critical Rate -5%. P. Skill Critical Damage -5%. PvE effect. Duration: 10 sec. P. Def. -25%. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
-		<icon>icon.shield_throwing</icon>
+		<icon>icon.s_shield_throwing</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
-		<affectLimit>6-0</affectLimit>
-		<affectObject>NOT_FRIEND</affectObject>
-		<affectRange>200</affectRange>
-		<affectScope>RANGE</affectScope>
-		<basicProperty>PHYSICAL</basicProperty>
+		<affectScope>SINGLE</affectScope>
 		<castRange>600</castRange>
 		<coolTime>200</coolTime>
 		<effectPoint>
-			<value level="1">-1540</value>
-			<value level="2">-1580</value>
-			<value level="3">-1620</value>
-			<value level="4">-1660</value>
-			<value level="5">-1700</value>
-			<value level="6">-1740</value>
-			<value level="7">-1780</value>
+			<value level="1">-240</value>
+			<value level="2">-290</value>
+			<value level="3">-340</value>
+			<value level="4">-390</value>
+			<value level="5">-440</value>
+			<value level="6">-490</value>
+			<value level="7">-540</value>
 		</effectPoint>
-		<effectRange>900</effectRange>
-		<hitTime>800</hitTime>
-		<isMagic>0</isMagic>
-		<itemConsumeCount>1</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<effectRange>1400</effectRange>
+		<hitTime>1000</hitTime>
+		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
-			<value level="1">77</value>
+			<value level="1">76</value>
 			<value level="2">79</value>
 			<value level="3">81</value>
 			<value level="4">83</value>
@@ -3805,21 +3807,6 @@
 		<conditions>
 			<condition name="EquipShield" />
 		</conditions>
-		<pveEffects>
-			<effect name="CallSkill">
-				<skillId>47258</skillId> <!-- Shield Throwing -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
-					<value level="4">4</value>
-					<value level="5">5</value>
-					<value level="6">6</value>
-					<value level="7">7</value>
-					<value level="8">8</value>
-				</skillLevel>
-			</effect>
-		</pveEffects>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
@@ -3831,15 +3818,13 @@
 					<value level="6">8809</value>
 					<value level="7">9021</value>
 				</power>
-				<criticalChance>15</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.8</pDefMod>
+				<criticalChance>15</criticalChance>
 			</effect>
-		</effects>
-		<pvpEffects>
-			<effect name="CallSkill">
-				<skillId>47232</skillId> <!-- Shield Throwing -->
-				<skillLevel>
+			<effect name="CallSkillPvP">
+				<pvpSkillId>47232</pvpSkillId> <!-- Shield Throwing PvP Debuff -->
+				<pvpSkillLevel>
 					<value level="1">1</value>
 					<value level="2">2</value>
 					<value level="3">3</value>
@@ -3847,10 +3832,19 @@
 					<value level="5">5</value>
 					<value level="6">6</value>
 					<value level="7">7</value>
-					<value level="8">8</value>
-				</skillLevel>
+				</pvpSkillLevel>
+				<pveSkillId>47258</pveSkillId> <!-- Shillien's Power - Burst PvE Debuff -->
+				<pveSkillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+				</pveSkillLevel>
 			</effect>
-		</pvpEffects>
+		</effects>
 	</skill>
 	<skill id="47274" toLevel="4" name="Power of Life">
 		<!-- Level 1: Fills your body with power and energy. Max HP +12%. Max HP +1200. P. Def. +300. Shield Defense +200 -->
@@ -4019,20 +4013,19 @@
 		</effects>
 	</skill>
 	<skill id="47277" toLevel="6" name="Battle Will">
-		<!-- Level 1: Increases combat abilities. <Base effect>. P. Atk. +500. P. Def. +250. <Special effect>. <font color="FFFF00">Chain Strike</font> → <font color="FFFF00">Chain Strike: Shock</font>. - Increases Pull Atk. Rate. - Adds Stun. - Decreases cooldown. <font color="FFFF00">Powerful Charge</font>. - Increases attack power. - Increases number of targets. - Increases range. - Adds class effects. -->
-		<!-- Level 2: Increases combat abilities. <Base effect>. P. Atk. +600. P. Def. +300. <Special effect>. <font color="FFFF00">Chain Strike</font> → <font color="FFFF00">Chain Strike: Shock</font>. - Increases Pull Atk. Rate. - Adds Stun. - Decreases cooldown. <font color="FFFF00">Powerful Charge</font>. - Increases attack power. - Increases number of targets. - Increases range. - Adds class effects. -->
-		<!-- Level 3: Increases combat abilities. <Base effect>. P. Atk. +700. P. Def. +350. <Special effect>. <font color="FFFF00">Chain Strike</font> → <font color="FFFF00">Chain Strike: Shock</font>. - Increases Pull Atk. Rate. - Adds Stun. - Decreases cooldown. <font color="FFFF00">Powerful Charge</font>. - Increases attack power. - Increases number of targets. - Increases range. - Adds class effects. -->
-		<!-- Level 4: Increases combat abilities. <Base effect>. P. Atk. +800. P. Def. +400. <Special effect>. <font color="FFFF00">Chain Strike</font> → <font color="FFFF00">Chain Strike: Shock</font>. - Increases Pull Atk. Rate. - Adds Stun. - Decreases cooldown. <font color="FFFF00">Powerful Charge</font>. - Increases attack power. - Increases number of targets. - Increases range. - Adds class effects. -->
-		<!-- Level 5: Increases combat abilities. <Base effect>. P. Atk. +900. P. Def. +450. <Special effect>. <font color="FFFF00">Chain Strike</font> → <font color="FFFF00">Chain Strike: Shock</font>. - Increases Pull Atk. Rate. - Adds Stun. - Decreases cooldown. <font color="FFFF00">Powerful Charge</font>. - Increases attack power. - Increases number of targets. - Increases range. - Adds class effects. -->
-		<!-- Level 6: Increases combat abilities. <Base effect>. P. Atk. +1000. P. Def. +500. <Special effect>. <font color="FFFF00">Chain Strike</font> → <font color="FFFF00">Chain Strike: Shock</font>. - Increases Pull Atk. Rate. - Adds Stun. - Decreases cooldown. <font color="FFFF00">Powerful Charge</font>. - Increases attack power. - Increases number of targets. - Increases range. - Adds class effects. -->
+		<!-- Level 1: Increases combat abilities. <Base effect>. P. Atk. +500. P. Def. +250. <Special effect>. <font color="FFFF00">Chain Strike</font> â†’ <font color="FFFF00">Chain Strike: Shock</font>. - Increases Pull Atk. Rate. - Adds the Stun effect. - Decreases cooldown. <font color="FFFF00">Powerful Charge</font>. - Increases attack power. - Increases number of targets. - Increases range. - Adds Spirit Ore consumption. - Adds class effects. -->
+		<!-- Level 2: Increases combat abilities. <Base effect>. P. Atk. +600. P. Def. +300. <Special effect>. <font color="FFFF00">Chain Strike</font> â†’ <font color="FFFF00">Chain Strike: Shock</font>. - Increases Pull Atk. Rate. - Adds the Stun effect. - Decreases cooldown. <font color="FFFF00">Powerful Charge</font>. - Increases attack power. - Increases number of targets. - Increases range. - Adds Spirit Ore consumption. - Adds class effects. -->
+		<!-- Level 3: Increases combat abilities. <Base effect>. P. Atk. +700. P. Def. +350. <Special effect>. <font color="FFFF00">Chain Strike</font> â†’ <font color="FFFF00">Chain Strike: Shock</font>. - Increases Pull Atk. Rate. - Adds the Stun effect. - Decreases cooldown. <font color="FFFF00">Powerful Charge</font>. - Increases attack power. - Increases number of targets. - Increases range. - Adds Spirit Ore consumption. - Adds class effects. -->
+		<!-- Level 4: Increases combat abilities. <Base effect>. P. Atk. +800. P. Def. +400. <Special effect>. <font color="FFFF00">Chain Strike</font> â†’ <font color="FFFF00">Chain Strike: Shock</font>. - Increases Pull Atk. Rate. - Adds the Stun effect. - Decreases cooldown. <font color="FFFF00">Powerful Charge</font>. - Increases attack power. - Increases number of targets. - Increases range. - Adds Spirit Ore consumption. - Adds class effects. -->
+		<!-- Level 5: Increases combat abilities. <Base effect>. P. Atk. +900. P. Def. +450. <Special effect>. <font color="FFFF00">Chain Strike</font> â†’ <font color="FFFF00">Chain Strike: Shock</font>. - Increases Pull Atk. Rate. - Adds the Stun effect. - Decreases cooldown. <font color="FFFF00">Powerful Charge</font>. - Increases attack power. - Increases number of targets. - Increases range. - Adds Spirit Ore consumption. - Adds class effects. -->
+		<!-- Level 6: Increases combat abilities. <Base effect>. P. Atk. +1000. P. Def. +500. <Special effect>. <font color="FFFF00">Chain Strike</font> â†’ <font color="FFFF00">Chain Strike: Shock</font>. - Increases Pull Atk. Rate. - Adds the Stun effect. - Decreases cooldown. <font color="FFFF00">Powerful Charge</font>. - Increases attack power. - Increases number of targets. - Increases range. - Adds Spirit Ore consumption. - Adds class effects. -->
+		<icon>icon.chain_shock</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>1200</abnormalTime>
-		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
-		<hitTime>1000</hitTime>
-		<itemConsumeCount>50</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<coolTime>1000</coolTime>
+		<hitTime>500</hitTime>
 		<magicLevel>
 			<value level="1">76</value>
 			<value level="2">82</value>
@@ -4041,13 +4034,17 @@
 			<value level="5">88</value>
 			<value level="6">90</value>
 		</magicLevel>
-		<mpConsume>120</mpConsume>
-		<reuseDelay>10000</reuseDelay>
-		<conditions>
-			<condition name="EquipShield" />
-		</conditions>
+		<mpConsume>
+			<value level="1">55</value>
+			<value level="2">58</value>
+			<value level="3">62</value>
+			<value level="4">65</value>
+			<value level="5">68</value>
+			<value level="6">71</value>
+		</mpConsume>
+		<reuseDelay>1000</reuseDelay>
 		<effects>
-			<effect name="PhysicalDefence">
+			<effect name="PhysicalAttack">
 				<amount>
 					<value level="1">500</value>
 					<value level="2">600</value>
@@ -4070,37 +4067,37 @@
 				<mode>DIFF</mode>
 			</effect>
 			<effect name="ReplaceSkillBySkill">
-				<existingSkillId>10015</existingSkillId> <!-- Chain Strike -->
-				<replacementSkillId>10016</replacementSkillId> <!-- Chain Strike (Shock) -->
+				<existingSkillId>10015</existingSkillId> <!-- Chaion Strike -->
+				<replacementSkillId>10016</replacementSkillId> <!-- Chain strike: Shock -->
+			</effect>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>760</existingSkillId> <!-- Powerful Charge -->
+				<replacementSkillId>710</replacementSkillId> <!-- Powerful Charge: Darkness -->
 			</effect>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>764</existingSkillId> <!-- Powerful Charge -->
-				<replacementSkillId>714</replacementSkillId> <!-- Powerful Charge -->
+				<replacementSkillId>714</replacementSkillId> <!-- Powerful Charge: Phoenix -->
 			</effect>
 		</effects>
 	</skill>
 	<skill id="47278" toLevel="6" name="Chain Strike (Shock)">
 		<!-- You are stunned and immobilized. -->
-		<icon>icon.skill10016</icon>
+		<icon>icon.chain_shock</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
-		<abnormalLevel>1</abnormalLevel>
+		<abnormalLevel>2</abnormalLevel>
 		<abnormalTime>3</abnormalTime>
 		<abnormalType>STUN</abnormalType>
 		<abnormalVisualEffect>STUN</abnormalVisualEffect>
-		<activateRate>80</activateRate>
+		<activateRate>100</activateRate>
 		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
-		<effectPoint>
-			<value level="1">-1520</value>
-			<value level="2">-1640</value>
-			<value level="3">-1680</value>
-			<value level="4">-1720</value>
-			<value level="5">-1760</value>
-			<value level="6">-1800</value>
-		</effectPoint>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>40</castRange>
+		<effectPoint>-210</effectPoint>
+		<effectRange>1200</effectRange>
 		<isDebuff>true</isDebuff>
-		<lvlBonusRate>3</lvlBonusRate>
+		<lvlBonusRate>30</lvlBonusRate>
+		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">76</value>
 			<value level="2">82</value>
@@ -4110,9 +4107,10 @@
 			<value level="6">90</value>
 		</magicLevel>
 		<trait>SHOCK</trait>
+		
 		<effects>
 			<effect name="BlockActions">
-				<allowedSkills>461;35016;50196</allowedSkills> <!-- Break Duress, Core's Blessing, Opal - Special Property -->
+				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045;716;717</allowedSkills>
 			</effect>
 		</effects>
 	</skill>
@@ -4130,7 +4128,7 @@
 		<!-- Level 11: Makes a powerful strike at the target. Attacks the target. Power 6436. Ignores Shield Defense. Ignores 10% of the target's defense. -->
 		<!-- Level 12: Makes a powerful strike at the target. Attacks the target. Power 6629. Ignores Shield Defense. Ignores 10% of the target's defense. -->
 		<!-- Level 13: Makes a powerful strike at the target. Attacks the target. Power 6827. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<icon>icon.knight_assault</icon>
+		<icon>icon.s_knight_assault</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
 		<affectScope>SINGLE</affectScope>
@@ -4171,19 +4169,19 @@
 			<value level="13">95</value>
 		</magicLevel>
 		<mpConsume>
-			<value level="1">63</value>
-			<value level="2">64</value>
-			<value level="3">66</value>
-			<value level="4">67</value>
-			<value level="5">69</value>
-			<value level="6">70</value>
-			<value level="7">72</value>
-			<value level="8">73</value>
-			<value level="9">75</value>
-			<value level="10">76</value>
-			<value level="11">77</value>
+			<value level="1">60</value>
+			<value level="2">61</value>
+			<value level="3">63</value>
+			<value level="4">64</value>
+			<value level="5">66</value>
+			<value level="6">67</value>
+			<value level="7">69</value>
+			<value level="8">70</value>
+			<value level="9">72</value>
+			<value level="10">74</value>
+			<value level="11">76</value>
 			<value level="12">78</value>
-			<value level="13">79</value>
+			<value level="13">80</value>
 		</mpConsume>
 		<reuseDelay>1000</reuseDelay>
 		<conditions>
@@ -4211,9 +4209,9 @@
 					<value level="12">6629</value>
 					<value level="13">6827</value>
 				</power>
-				<criticalChance>15</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.9</pDefMod>
+				<criticalChance>15</criticalChance>
 			</effect>
 		</effects>
 	</skill>
@@ -4230,130 +4228,149 @@
 			<value level="2">89</value>
 		</magicLevel>
 		<effects>
-			<effect name="PhysicalAttack">
-				<amount>
-					<value level="2">3</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">5</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">8</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PhysicalSkillCriticalRate">
-				<amount>
-					<value level="2">5</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">8</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">13</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">20</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PhysicalSkillCriticalDamage">
-				<amount>
-					<value level="2">5</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">10</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">18</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">30</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PhysicalSkillCriticalDamage">
-				<amount>
-					<value level="2">100</value>
-				</amount>
-				<mode>DIFF</mode>
-			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">500</value>
 					<value level="2">1500</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">2000</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">2500</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">3000</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1001" toSubLevel="1001">2000</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1002" toSubLevel="1002">2500</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1003" toSubLevel="1003">3000</value>
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
 			<effect name="MagicalDefence">
 				<amount>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">800</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">1200</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">2000</value>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1001" toSubLevel="1001">800</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1002" toSubLevel="1002">1200</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1003" toSubLevel="1003">2000</value>
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="TriggerSkillByStat">
-				<stat>PHYSICAL_DEFENCE</stat>
-				<skillId>47303</skillId> <!-- Knight's Power Lv. 4 -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-				</skillLevel>
-				<skillSubLevel>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">1001</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">1002</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">1003</value>
-				</skillSubLevel>
-				<min>25000</min>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">3</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1001" toSubLevel="1001">5</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1002" toSubLevel="1002">8</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1003" toSubLevel="1003">15</value>
+				</amount>
+				<mode>PER</mode>
 			</effect>
-			<effect name="TriggerSkillByStat">
-				<stat>PHYSICAL_DEFENCE</stat>
-				<skillId>47302</skillId> <!-- Knight's Power Lv. 3 -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-				</skillLevel>
-				<skillSubLevel>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">1001</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">1002</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">1003</value>
-				</skillSubLevel>
-				<min>15000</min>
-				<max>24999</max>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">5</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1001" toSubLevel="1001">8</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1002" toSubLevel="1002">13</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1003" toSubLevel="1003">20</value>
+				</amount>
+				<mode>PER</mode>
 			</effect>
-			<effect name="TriggerSkillByStat">
-				<stat>PHYSICAL_DEFENCE</stat>
-				<skillId>47301</skillId> <!-- Knight's Power Lv. 2 -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-				</skillLevel>
-				<skillSubLevel>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">1001</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">1002</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">1003</value>
-				</skillSubLevel>
-				<min>5000</min>
-				<max>14999</max>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">5</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1001" toSubLevel="1001">10</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1002" toSubLevel="1002">18</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1003" toSubLevel="1003">30</value>
+				</amount>
+				<mode>PER</mode>
 			</effect>
-			<effect name="TriggerSkillByStat">
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">100</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="TriggerEnchantSkill">
 				<stat>PHYSICAL_DEFENCE</stat>
-				<skillId>47300</skillId> <!-- Knight's Power Lv. 1 -->
-				<skillLevel>
+				<skillId>
+					<value level="1">47300</value>
+					<value level="2">47300</value>
+				</skillId>
+				<min>
 					<value level="1">1</value>
-					<value level="2">2</value>
-				</skillLevel>
-				<skillSubLevel>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">1001</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">1002</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">1003</value>
-				</skillSubLevel>
-				<max>4999</max>
+					<value level="2">1</value>
+				</min>
+				<max>
+					<value level="1">4999</value>
+					<value level="2">4999</value>
+				</max>
+			</effect>
+			<effect name="TriggerEnchantSkill">
+				<stat>PHYSICAL_DEFENCE</stat>
+				<skillId>
+					<value level="1">47301</value>
+					<value level="2">47301</value>
+				</skillId>
+				<min>
+					<value level="1">5000</value>
+					<value level="2">5000</value>
+				</min>
+				<max>
+					<value level="1">14999</value>
+					<value level="2">14999</value>
+				</max>
+			</effect>
+			<effect name="TriggerEnchantSkill">
+				<stat>PHYSICAL_DEFENCE</stat>
+				<skillId>
+					<value level="1">47302</value>
+					<value level="2">47302</value>
+				</skillId>
+				<min>
+					<value level="1">15000</value>
+					<value level="2">15000</value>
+				</min>
+				<max>
+					<value level="1">24999</value>
+					<value level="2">24999</value>
+				</max>
+			</effect>
+			<effect name="TriggerEnchantSkill">
+				<stat>PHYSICAL_DEFENCE</stat>
+				<skillId>
+					<value level="1">47303</value>
+					<value level="2">47303</value>
+				</skillId>
+				<min>
+					<value level="1">25000</value>
+					<value level="2">25000</value>
+				</min>
+				<max>
+					<value level="1">9999999</value>
+					<value level="2">9999999</value>
+				</max>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="47281" toLevel="2" name="Masterpiece Shield">
 		<!-- Level 1: Makes you use your shield more efficiently. P. Skill Critical Rate +1%. P. Skill Critical Damage +3%. Shield Defense Ignore Removal 3%. All received Critical Damage -2% -->
-		<!-- Level 2: Taking care of your armor increases its defensive capabilities. P. Skill Critical Rate +3%. P. Skill Critical Damage +8%. Shield Defense Ignore Removal 8%. All received Critical Damage -4%. PvE damage bonus +10% -->
+		<!-- Level 2: Taking care of your armor increases its defensive capabilities. P. Skill Critical Rate +3%. P. Skill Critical Damage +8%. Shield Defense Ignore Removal 8%. All received Critical Damage -4%. PvE damage +10% -->
 		<icon>icon.skill0475</icon>
 		<operateType>P</operateType>
 		<magicLevel>
 			<value level="1">78</value>
 			<value level="2">84</value>
 		</magicLevel>
-		<passiveConditions>
-			<condition name="EquipShield" />
-		</passiveConditions>
 		<effects>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">3</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>
+					<value level="1">3</value>
+					<value level="2">8</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
 			<effect name="ShieldDefenceIgnoreRemoval">
 				<amount>
 					<value level="1">3</value>
@@ -4382,6 +4399,48 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
 		</effects>
 	</skill>
 	<skill id="47282" toLevel="10" name="Shield Stun">
@@ -4397,10 +4456,13 @@
 		<!-- Level 10: <Shock skill>. Strikes with a shield. Attacks the target. Power 3429. Stuns for 3 sec. No critical. -->
 		<icon>icon.skill0092</icon>
 		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<targetType>ENEMY_ONLY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
-		<castRange>50</castRange>
+		<castRange>
+			<value fromLevel="1" toLevel="2">40</value>
+			<value fromLevel="3" toLevel="10">50</value>
+		</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>
 			<value level="1">-1100</value>
@@ -4414,9 +4476,9 @@
 			<value level="9">-1150</value>
 			<value level="10">-1150</value>
 		</effectPoint>
-		<effectRange>200</effectRange>
+		<effectRange>500</effectRange>
 		<hitTime>1200</hitTime>
-		<isMagic>0</isMagic>
+		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">20</value>
 			<value level="2">60</value>
@@ -4459,7 +4521,7 @@
 					<value level="9">3350</value>
 					<value level="10">3429</value>
 				</power>
-				<criticalChance>-100</criticalChance>
+				<isCritical>false</isCritical>
 			</effect>
 			<effect name="CallSkill">
 				<skillId>47283</skillId> <!-- Shield Stun -->
@@ -4489,7 +4551,8 @@
 		<abnormalVisualEffect>STUN</abnormalVisualEffect>
 		<activateRate>80</activateRate>
 		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>40</castRange>
 		<effectPoint>
 			<value level="1">-1100</value>
 			<value level="2">-1150</value>
@@ -4502,24 +4565,13 @@
 			<value level="9">-1150</value>
 			<value level="10">-1150</value>
 		</effectPoint>
+		<effectRange>400</effectRange>
 		<isDebuff>true</isDebuff>
-		<lvlBonusRate>3</lvlBonusRate>
-		<magicLevel>
-			<value level="1">20</value>
-			<value level="2">60</value>
-			<value level="3">76</value>
-			<value level="4">78</value>
-			<value level="5">80</value>
-			<value level="6">82</value>
-			<value level="7">84</value>
-			<value level="8">86</value>
-			<value level="9">88</value>
-			<value level="10">90</value>
-		</magicLevel>
-		<trait>SHOCK</trait>
+		<magicCriticalRate>5</magicCriticalRate>
+		<trait>ANOMALY</trait>
 		<effects>
 			<effect name="BlockActions">
-				<allowedSkills>461;35016;50196</allowedSkills> <!-- Break Duress, Core's Blessing, Opal - Special Property -->
+				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045;716;717</allowedSkills>
 			</effect>
 		</effects>
 	</skill>
@@ -4889,7 +4941,7 @@
 					<value level="9">9</value>
 				</skillLevel>
 				<chance>50</chance>
-				<allowedSkills>true</allowedSkills>
+				<allowedSkills>true;716;717</allowedSkills>
 			</effect>
 		</effects>
 	</skill>
@@ -5292,18 +5344,18 @@
 		</effects>
 	</skill>
 	<skill id="47297" toLevel="12" name="Knight's Armor Mastery">
-		<!-- Level 1: <font color="00FF00">When using heavy armor:</font>. P. Def. +60. Received Basic Critical Damage -25%. With a certain chance, triggers <font color="FFFF00">Power Stance</font> when hit. <font color="FFFF00">Power Stance</font>. Buff: Increases P. Atk./ Atk. Spd. Duration: 20 sec. Trigger cooldown: 10 sec. -->
-		<!-- Level 2: <font color="00FF00">When using heavy armor:</font>. P. Def. +90. Received Basic Critical Damage -25%. With a certain chance, triggers <font color="FFFF00">Power Stance</font> when hit. <font color="FFFF00">Power Stance</font>. Buff: Increases P. Atk./ Atk. Spd. Duration: 20 sec. Trigger cooldown: 10 sec. -->
-		<!-- Level 3: <font color="00FF00">When using heavy armor:</font>. P. Def. +120. Received Basic Critical Damage -35%. With a certain chance, triggers <font color="FFFF00">Power Stance</font> when hit. <font color="FFFF00">Power Stance</font>. Buff: Increases P. Atk./ Atk. Spd. Duration: 20 sec. Trigger cooldown: 10 sec. -->
-		<!-- Level 4: <font color="00FF00">When using heavy armor:</font>. P. Def. +160. Received Basic Critical Damage -35%. With a certain chance, triggers <font color="FFFF00">Power Stance</font> when hit. <font color="FFFF00">Power Stance</font>. Buff: Increases P. Atk./ Atk. Spd. Duration: 20 sec. Trigger cooldown: 10 sec. -->
-		<!-- Level 5: <font color="00FF00">When using heavy armor:</font>. P. Def. +190. Shield Defense +5%. Received Basic Critical Damage -35%. Bow Resistance +5%. Firearms Resistance +5%. With a certain chance, triggers <font color="FFFF00">Power Stance</font> when hit. <font color="FFFF00">Power Stance</font>. Buff: Increases P. Atk./ Atk. Spd. Duration: 20 sec. Trigger cooldown: 10 sec. -->
-		<!-- Level 6: <font color="00FF00">When using heavy armor:</font>. P. Def. +280. Shield Defense +10%. Received Basic Critical Damage -35%. Bow Resistance +10%. Firearms Resistance +10%. With a certain chance, triggers <font color="FFFF00">Power Stance</font> when hit. <font color="FFFF00">Power Stance</font>. Buff: Increases P. Atk./ Atk. Spd. Duration: 20 sec. Trigger cooldown: 10 sec. -->
-		<!-- Level 7: <font color="00FF00">When using heavy armor:</font>. P. Def. +300. Shield Defense +11%. Received Basic Critical Damage -35%. Bow Resistance +10%. Firearms Resistance +10%. With a certain chance, triggers <font color="FFFF00">Power Stance</font> when hit. <font color="FFFF00">Power Stance</font>. Buff: Increases P. Atk./ Atk. Spd. Duration: 20 sec. Trigger cooldown: 10 sec. -->
-		<!-- Level 8: <font color="00FF00">When using heavy armor:</font>. P. Def. +330. Shield Defense +12%. Received Basic Critical Damage -35%. Bow Resistance +10%. Firearms Resistance +10%. With a certain chance, triggers <font color="FFFF00">Power Stance</font> when hit. <font color="FFFF00">Power Stance</font>. Buff: Increases P. Atk./ Atk. Spd. Duration: 20 sec. Trigger cooldown: 10 sec. -->
-		<!-- Level 9: <font color="00FF00">When using heavy armor:</font>. P. Def. +360. Shield Defense +14%. Received Basic Critical Damage -35%. Bow Resistance +10%. Firearms Resistance +10%. With a certain chance, triggers <font color="FFFF00">Power Stance</font> when hit. <font color="FFFF00">Power Stance</font>. Buff: Increases P. Atk./ Atk. Spd. Duration: 20 sec. Trigger cooldown: 10 sec. -->
-		<!-- Level 10: <font color="00FF00">When using heavy armor:</font>. P. Def. +390. Shield Defense +16%. Received Basic Critical Damage -35%. Bow Resistance +10%. Firearms Resistance +10%. With a certain chance, triggers <font color="FFFF00">Power Stance</font> when hit. <font color="FFFF00">Power Stance</font>. Buff: Increases P. Atk./ Atk. Spd. Duration: 20 sec. Trigger cooldown: 10 sec. -->
-		<!-- Level 11: <font color="00FF00">When using heavy armor:</font>. P. Def. +430. Shield Defense +18%. Received Basic Critical Damage -35%. Bow Resistance +10%. Firearms Resistance +10%. With a certain chance, triggers <font color="FFFF00">Power Stance</font> when hit. <font color="FFFF00">Power Stance</font>. Buff: Increases P. Atk./ Atk. Spd. Duration: 20 sec. Trigger cooldown: 10 sec. -->
-		<!-- Level 12: <font color="00FF00">When using heavy armor:</font>. P. Def. +500. Shield Defense +20%. Received Basic Critical Damage -35%. Bow Resistance +10%. Firearms Resistance +10%. With a certain chance, triggers <font color="FFFF00">Power Stance</font> when hit. <font color="FFFF00">Power Stance</font>. Buff: Increases P. Atk./ Atk. Spd. Duration: 20 sec. Trigger cooldown: 10 sec. -->
+		<!-- Level 1: <font color="00FF00">When using heavy armor:</font>. P. Def. +60. Received Basic Critical Damage -25%. With a certain chance, triggers Power Stance when hit. (Trigger cooldown: 10 sec.). <Power Stance>. Increases P. Atk. Increases Atk. Spd. -->
+		<!-- Level 2: <font color="00FF00">When using heavy armor:</font>. P. Def. +90. Received Basic Critical Damage -25%. With a certain chance, triggers Power Stance when hit. (Trigger cooldown: 10 sec.). <Power Stance>. Increases P. Atk. Increases Atk. Spd. -->
+		<!-- Level 3: <font color="00FF00">When using heavy armor:</font>. P. Def. +120. Received Basic Critical Damage -35%. With a certain chance, triggers Power Stance when hit. (Trigger cooldown: 10 sec.). <Power Stance>. Increases P. Atk. Increases Atk. Spd. -->
+		<!-- Level 4: <font color="00FF00">When using heavy armor:</font>. P. Def. +160. Received Basic Critical Damage -35%. With a certain chance, triggers Power Stance when hit. (Trigger cooldown: 10 sec.). <Power Stance>. Increases P. Atk. Increases Atk. Spd. -->
+		<!-- Level 5: <font color="00FF00">When using heavy armor:</font>. P. Def. +190. Shield Defense +5%. Received Basic Critical Damage -35%. Bow Resistance +5%. Firearms Resistance +5%. With a certain chance, triggers Power Stance when hit. (Trigger cooldown: 10 sec.). <Power Stance>. Increases P. Atk. Increases Atk. Spd. -->
+		<!-- Level 6: <font color="00FF00">When using heavy armor:</font>. P. Def. +280. Shield Defense +10%. Received Basic Critical Damage -35%. Bow Resistance +10%. Firearms Resistance +10%. With a certain chance, triggers Power Stance when hit. (Trigger cooldown: 10 sec.). <Power Stance>. Increases P. Atk. Increases Atk. Spd. -->
+		<!-- Level 7: <font color="00FF00">When using heavy armor:</font>. P. Def. +300. Shield Defense +11%. Received Basic Critical Damage -35%. Bow Resistance +10%. Firearms Resistance +10%. With a certain chance, triggers Power Stance when hit. (Trigger cooldown: 10 sec.). <Power Stance>. Increases P. Atk. Increases Atk. Spd. -->
+		<!-- Level 8: <font color="00FF00">When using heavy armor:</font>. P. Def. +330. Shield Defense +12%. Received Basic Critical Damage -35%. Bow Resistance +10%. Firearms Resistance +10%. With a certain chance, triggers Power Stance when hit. (Trigger cooldown: 10 sec.). <Power Stance>. Increases P. Atk. Increases Atk. Spd. -->
+		<!-- Level 9: <font color="00FF00">When using heavy armor:</font>. P. Def. +360. Shield Defense +14%. Received Basic Critical Damage -35%. Bow Resistance +10%. Firearms Resistance +10%. With a certain chance, triggers Power Stance when hit. (Trigger cooldown: 10 sec.). <Power Stance>. Increases P. Atk. Increases Atk. Spd. -->
+		<!-- Level 10: <font color="00FF00">When using heavy armor:</font>. P. Def. +390. Shield Defense +16%. Received Basic Critical Damage -35%. Bow Resistance +10%. Firearms Resistance +10%. With a certain chance, triggers Power Stance when hit. (Trigger cooldown: 10 sec.). <Power Stance>. Increases P. Atk. Increases Atk. Spd. -->
+		<!-- Level 11: <font color="00FF00">When using heavy armor:</font>. P. Def. +430. Shield Defense +18%. Received Basic Critical Damage -35%. Bow Resistance +10%. Firearms Resistance +10%. With a certain chance, triggers Power Stance when hit. (Trigger cooldown: 10 sec.). <Power Stance>. Increases P. Atk. Increases Atk. Spd. -->
+		<!-- Level 12: <font color="00FF00">When using heavy armor:</font>. P. Def. +500. Shield Defense +20%. Received Basic Critical Damage -35%. Bow Resistance +10%. Firearms Resistance +10%. With a certain chance, triggers Power Stance when hit. (Trigger cooldown: 10 sec.). <Power Stance>. Increases P. Atk. Increases Atk. Spd. -->
 		<icon>icon.knight_armor_mastery</icon>
 		<operateType>P</operateType>
 		<magicLevel>
@@ -5408,6 +5460,29 @@
 				<chance>30</chance>
 				<targetType>SELF</targetType>
 				<minDamage>1</minDamage>
+				<isCritical>true</isCritical>
+				<skillId>53007</skillId> <!-- Power Stance -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">1</value>
+					<value level="3">1</value>
+					<value level="4">2</value>
+					<value level="5">2</value>
+					<value level="6">2</value>
+					<value level="7">3</value>
+					<value level="8">3</value>
+					<value level="9">3</value>
+					<value level="10">4</value>
+					<value level="11">4</value>
+					<value level="12">4</value>
+				</skillLevel>
+			</effect>
+			<effect name="TriggerSkillByDamageReceived">
+				<attackerType>Creature</attackerType>
+				<chance>30</chance>
+				<targetType>SELF</targetType>
+				<minDamage>1</minDamage>
+				<isCritical>false</isCritical>
 				<skillId>53007</skillId> <!-- Power Stance -->
 				<skillLevel>
 					<value level="1">1</value>

@@ -439,6 +439,7 @@
 		<magicLevel>95</magicLevel>
 		<mpConsume>10</mpConsume>
 		<reuseDelay>5000</reuseDelay>
+		<trait>SHOCK</trait>
 	</skill>
 	<skill id="15232" toLevel="1" name="Speed Up">
 		<!-- Doubles your movement speed. -->
@@ -532,9 +533,9 @@
 		<hitTime>1000</hitTime>
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>96</magicLevel>
-		<mpConsume>10</mpConsume>
+		<mpConsume>60</mpConsume>
 		<reuseDelay>10000</reuseDelay>
-		<trait>KNOCKBACK</trait>
+		<trait>KNOCKDOWN</trait>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>180000</power>
@@ -573,7 +574,7 @@
 		<hitTime>2000</hitTime>
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>96</magicLevel>
-		<mpConsume>10</mpConsume>
+		<mpConsume>60</mpConsume>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>200000</power>
@@ -598,7 +599,7 @@
 		<isMagic>1</isMagic> <!-- Magic Skill -->
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>96</magicLevel>
-		<mpConsume>10</mpConsume>
+		<mpConsume>72</mpConsume>
 		<reuseDelay>3000</reuseDelay>
 		<effects>
 			<effect name="PhysicalDamage">
@@ -740,7 +741,7 @@
 		<reuseDelay>5000</reuseDelay>
 	</skill>
 	<skill id="15249" toLevel="1" name="Nurka Fireball">
-		<!-- Deals massive M. damage. -->
+		<!-- Inflicts powerful magical damage on the target. -->
 		<icon>icon.skill0003</icon>
 		<operateType>A1</operateType>
 		<targetType>TARGET</targetType>
@@ -781,6 +782,20 @@
 		<mpConsume>10</mpConsume>
 		<reuseDelay>5000</reuseDelay>
 		<trait>AIRBIND</trait>
+		<effects>
+			<effect name="BlockActions">
+				<allowedSkills>35016;716;717</allowedSkills>
+			</effect>
+			<effect name="DefenceTrait">
+				<HOLD>100</HOLD>
+				<SLEEP>100</SLEEP>
+				<FEAR>100</FEAR>
+				<SILENCE>100</SILENCE>
+				<CHANGEBODY>100</CHANGEBODY>
+				<SHOCK>100</SHOCK>
+				<AIRBIND>100</AIRBIND>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="15251" toLevel="1" name="Invincible Nurka">
 		<!-- Nurka won't attack. -->
@@ -1030,7 +1045,6 @@
 		<isMagic>1</isMagic>
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>99</magicLevel>
-		<trait>AIRBIND</trait>
 	</skill>
 	<skill id="15271" toLevel="1" name="Body Slam">
 		<!-- Lindvior's stun -->
@@ -1046,7 +1060,6 @@
 		<isDebuff>true</isDebuff>
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>99</magicLevel>
-		<trait>SHOCK</trait>
 	</skill>
 	<skill id="15273" toLevel="1" name="Tail Swipe">
 		<!-- Lindvior's Landing Range -->
@@ -1089,7 +1102,6 @@
 		<isDebuff>true</isDebuff>
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>99</magicLevel>
-		<trait>INFECTION</trait>
 	</skill>
 	<skill id="15278" toLevel="1" name="Hold">
 		<!-- Lindvior's aerial yoke -->
@@ -1174,7 +1186,7 @@
 		<reuseDelay>5000</reuseDelay>
 	</skill>
 	<skill id="15287" toLevel="1" name="Twister">
-		<!-- Deals M. damage to all characters around the target immobilizing them. -->
+		<!-- Inflicts magical damage on PCs near the target and immobilizes them. -->
 		<icon>icon.skill0100</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>

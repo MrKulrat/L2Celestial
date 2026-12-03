@@ -541,6 +541,15 @@
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>90</magicLevel>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">4</value>
+					<value level="2">6</value>
+					<value level="3">10</value>
+					<value level="4">16</value>
+					<value level="5">24</value>
+				</amount>
+			</effect>
 			<effect name="TriggerSkillByDamageDealt">
 				<attackerType>Creature</attackerType>
 				<minDamage>1</minDamage>
@@ -656,6 +665,15 @@
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>90</magicLevel>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">4</value>
+					<value level="2">6</value>
+					<value level="3">10</value>
+					<value level="4">16</value>
+					<value level="5">24</value>
+				</amount>
+			</effect>
 			<effect name="TriggerSkillByDamageDealt">
 				<attackerType>Creature</attackerType>
 				<minDamage>1</minDamage>
@@ -763,6 +781,15 @@
 		<icon>icon.aden_rune_am_i05</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">8</value>
+					<value level="4">14</value>
+					<value level="5">22</value>
+				</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">600</value>
@@ -813,6 +840,15 @@
 		<icon>icon.aden_rune_am_i05</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">8</value>
+					<value level="4">14</value>
+					<value level="5">22</value>
+				</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">600</value>
@@ -863,6 +899,15 @@
 		<icon>icon.aden_rune_am_i05</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">8</value>
+					<value level="4">14</value>
+					<value level="5">22</value>
+				</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">600</value>
@@ -913,6 +958,15 @@
 		<icon>icon.aden_rune_am_i05</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">8</value>
+					<value level="4">14</value>
+					<value level="5">22</value>
+				</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">600</value>
@@ -963,6 +1017,15 @@
 		<icon>icon.aden_rune_am_i05</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">8</value>
+					<value level="4">14</value>
+					<value level="5">22</value>
+				</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">600</value>
@@ -1013,6 +1076,15 @@
 		<icon>icon.aden_rune_am_i05</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">8</value>
+					<value level="4">14</value>
+					<value level="5">22</value>
+				</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">600</value>
@@ -1063,6 +1135,15 @@
 		<icon>icon.aden_rune_am_i05</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">8</value>
+					<value level="4">14</value>
+					<value level="5">22</value>
+				</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">600</value>
@@ -1113,6 +1194,15 @@
 		<icon>icon.aden_rune_am_i05</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">8</value>
+					<value level="4">14</value>
+					<value level="5">22</value>
+				</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">600</value>
@@ -1163,6 +1253,15 @@
 		<icon>icon.aden_rune_am_i05</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">8</value>
+					<value level="4">14</value>
+					<value level="5">22</value>
+				</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">600</value>
@@ -1213,6 +1312,15 @@
 		<icon>icon.aden_rune_am_i05</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">8</value>
+					<value level="4">14</value>
+					<value level="5">22</value>
+				</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">600</value>
@@ -1263,6 +1371,15 @@
 		<icon>icon.aden_rune_am_i05</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">8</value>
+					<value level="4">14</value>
+					<value level="5">22</value>
+				</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">600</value>
@@ -1313,6 +1430,15 @@
 		<icon>icon.aden_rune_am_i05</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">8</value>
+					<value level="4">14</value>
+					<value level="5">22</value>
+				</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">600</value>
@@ -1363,6 +1489,15 @@
 		<icon>icon.aden_rune_am_i05</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">8</value>
+					<value level="4">14</value>
+					<value level="5">22</value>
+				</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">600</value>
@@ -1413,6 +1548,15 @@
 		<icon>icon.aden_rune_am_i05</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">8</value>
+					<value level="4">14</value>
+					<value level="5">22</value>
+				</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">600</value>
@@ -1463,6 +1607,15 @@
 		<icon>icon.aden_rune_am_i05</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">8</value>
+					<value level="4">14</value>
+					<value level="5">22</value>
+				</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">600</value>
@@ -1513,6 +1666,15 @@
 		<icon>icon.aden_rune_am_i05</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">8</value>
+					<value level="4">14</value>
+					<value level="5">22</value>
+				</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">1080</value>
@@ -1563,6 +1725,15 @@
 		<icon>icon.aden_rune_am_i05</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">8</value>
+					<value level="4">14</value>
+					<value level="5">22</value>
+				</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">1080</value>
@@ -1613,6 +1784,15 @@
 		<icon>icon.aden_rune_am_i05</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">4</value>
+					<value level="3">8</value>
+					<value level="4">14</value>
+					<value level="5">22</value>
+				</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">1080</value>
@@ -1684,10 +1864,10 @@
 		<operateType>P</operateType>
 		<effects>
 			<effect name="ExpModify">
-				<amount>10</amount>
+				<amount>20</amount>
 			</effect>
 			<effect name="SpModify">
-				<amount>10</amount>
+				<amount>20</amount>
 			</effect>
 		</effects>
 	</skill>
@@ -1709,6 +1889,9 @@
 		<icon>icon.bless_effect_base</icon>
 		<operateType>P</operateType>
 		<effects>
+			<effect name="CombatPower">
+				<amount>1</amount>
+			</effect>
 			<effect name="PhysicalDefence">
 				<amount>1000</amount>
 				<mode>DIFF</mode>
@@ -1738,10 +1921,10 @@
 		<operateType>P</operateType>
 		<effects>
 			<effect name="ExpModify">
-				<amount>10</amount>
+				<amount>20</amount>
 			</effect>
 			<effect name="SpModify">
-				<amount>10</amount>
+				<amount>20</amount>
 			</effect>
 		</effects>
 	</skill>
@@ -1751,10 +1934,10 @@
 		<operateType>P</operateType>
 		<effects>
 			<effect name="ExpModify">
-				<amount>20</amount>
+				<amount>40</amount>
 			</effect>
 			<effect name="SpModify">
-				<amount>20</amount>
+				<amount>40</amount>
 			</effect>
 		</effects>
 	</skill>
@@ -1877,18 +2060,5 @@
 		<!-- Skill Power +2% -->
 		<icon>icon.bless_effect_enchant</icon>
 		<operateType>A2</operateType>
-	</skill>
-	<skill id="82199" toLevel="1" name="Blessing Effect: Clan Cloak">
-		<!-- Acquired XP/ SP +15%. Combat power 1 -->
-		<icon>icon.bless_effect_base</icon>
-		<operateType>P</operateType>
-		<effects>
-			<effect name="ExpModify">
-				<amount>15</amount>
-			</effect>
-			<effect name="SpModify">
-				<amount>15</amount>
-			</effect>
-		</effects>
 	</skill>
 </list>

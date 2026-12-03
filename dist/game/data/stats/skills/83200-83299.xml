@@ -2,7 +2,7 @@
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="83200" toLevel="1" name="Gloves of Protection - 6 Item Effect">
 		<!-- P. Def. +300, M. Def. +300 -->
-		<icon>icon.bless_effect_base</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
@@ -19,7 +19,7 @@
 	</skill>
 	<skill id="83201" toLevel="1" name="Gloves of Protection - 7 Item Effect">
 		<!-- Debuff Resistance +3%, Anomaly Resistance +3% -->
-		<icon>icon.bless_effect_base</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
@@ -35,7 +35,7 @@
 	</skill>
 	<skill id="83202" toLevel="1" name="Gloves of Protection - 8 Item Effect">
 		<!-- Received damage -3% -->
-		<icon>icon.bless_effect_base</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
@@ -80,7 +80,7 @@
 	</skill>
 	<skill id="83203" toLevel="1" name="Common A-grade Boots - 6 Item Effect">
 		<!-- P. Def. +100, M. Def. +100 -->
-		<icon>icon.bless_effect_base</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
@@ -97,7 +97,7 @@
 	</skill>
 	<skill id="83204" toLevel="1" name="Common A-grade Boots - 7 Item Effect">
 		<!-- HP Recovery Potions' Effect +10 -->
-		<icon>icon.bless_effect_base</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
@@ -110,7 +110,7 @@
 	</skill>
 	<skill id="83205" toLevel="1" name="Common A-grade Boots - 8 Item Effect">
 		<!-- HP Recovery Potions' Effect +2% -->
-		<icon>icon.bless_effect_base</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
@@ -123,7 +123,7 @@
 	</skill>
 	<skill id="83206" toLevel="1" name="High-grade A-grade Boots - 6 Item Effect">
 		<!-- P. Def. +100, M. Def. +100 -->
-		<icon>icon.bless_effect_base</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
@@ -140,7 +140,7 @@
 	</skill>
 	<skill id="83207" toLevel="1" name="High-grade A-grade Boots - 7 Item Effect">
 		<!-- HP Recovery Potions' Effect +10 -->
-		<icon>icon.bless_effect_base</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
@@ -153,7 +153,7 @@
 	</skill>
 	<skill id="83208" toLevel="1" name="High-grade A-grade Boots - 8 Item Effect">
 		<!-- HP Recovery Potions' Effect +2% -->
-		<icon>icon.bless_effect_base</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
@@ -166,7 +166,7 @@
 	</skill>
 	<skill id="83209" toLevel="1" name="Awoken A-grade Boots - 6 Item Effect">
 		<!-- P. Def. +200, M. Def. +200 -->
-		<icon>icon.bless_effect_base</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
@@ -183,7 +183,7 @@
 	</skill>
 	<skill id="83210" toLevel="1" name="Awoken A-grade Boots - 7 Item Effect">
 		<!-- HP Recovery Potions' Effect +15 -->
-		<icon>icon.bless_effect_base</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
@@ -196,7 +196,7 @@
 	</skill>
 	<skill id="83211" toLevel="1" name="Awoken A-grade Boots - 8 Item Effect">
 		<!-- HP Recovery Potions' Effect +4% -->
-		<icon>icon.bless_effect_base</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
@@ -209,7 +209,7 @@
 	</skill>
 	<skill id="83212" toLevel="1" name="Boots of Protection - 6 Item Effect">
 		<!-- P. Def. +300, M. Def. +300 -->
-		<icon>icon.bless_effect_base</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
@@ -226,7 +226,7 @@
 	</skill>
 	<skill id="83213" toLevel="1" name="Boots of Protection - 7 Item Effect">
 		<!-- HP Recovery Potions' Effect +30 -->
-		<icon>icon.bless_effect_base</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
@@ -239,7 +239,7 @@
 	</skill>
 	<skill id="83214" toLevel="1" name="Boots of Protection - 8 Item Effect">
 		<!-- HP Recovery Potions' Effect +6% -->
-		<icon>icon.bless_effect_base</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
@@ -337,9 +337,15 @@
 		<!-- Level 4: Received Skill Critical Damage -50. Combat power 1 -->
 		<icon>icon.bless_effect_base</icon>
 		<operateType>P</operateType>
-		<magicCriticalRate>5</magicCriticalRate>
-		<magicLevel>1</magicLevel>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">1</value>
+					<value level="3">1</value>
+					<value level="4">1</value>
+				</amount>
+			</effect>
 			<effect name="DefencePhysicalSkillCriticalDamage">
 				<amount>
 					<value level="1">5</value>
@@ -370,6 +376,14 @@
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
 		<effects>
+			<effect name="CombatPower">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">1</value>
+					<value level="3">1</value>
+					<value level="4">1</value>
+				</amount>
+			</effect>
 			<effect name="DefencePhysicalSkillCriticalDamage">
 				<amount>
 					<value level="1">15</value>
@@ -400,6 +414,14 @@
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
 		<effects>
+		<effect name="CombatPower">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">1</value>
+					<value level="3">1</value>
+					<value level="4">1</value>
+				</amount>
+			</effect>
 			<effect name="DefencePhysicalSkillCriticalDamage">
 				<amount>
 					<value level="1">5</value>

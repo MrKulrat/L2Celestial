@@ -1958,12 +1958,12 @@
 					<value level="9">11</value>
 					<value level="10">13</value>
 					<value level="11">15</value>
-					<value level="12">15</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="13">15</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="14">15</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="15">15</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="16">15</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="17">15</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="12">16</value>
+					<value level="13">17</value>
+					<value level="14">18</value>
+					<value level="15">19</value>
+					<value level="16">20</value>
+					<value level="17">22</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -1980,12 +1980,12 @@
 					<value level="9">11</value>
 					<value level="10">13</value>
 					<value level="11">15</value>
-					<value level="12">15</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="13">15</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="14">15</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="15">15</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="16">15</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="17">15</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="12">16</value>
+					<value level="13">17</value>
+					<value level="14">18</value>
+					<value level="15">19</value>
+					<value level="16">20</value>
+					<value level="17">22</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -2002,12 +2002,12 @@
 					<value level="9">14</value>
 					<value level="10">22</value>
 					<value level="11">30</value>
-					<value level="12">30</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="13">30</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="14">30</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="15">30</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="16">30</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="17">30</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="12">35</value>
+					<value level="13">35</value>
+					<value level="14">35</value>
+					<value level="15">40</value>
+					<value level="16">40</value>
+					<value level="17">40</value>
 				</HOLD>
 			</effect>
 			<effect name="AttackTrait">
@@ -2023,12 +2023,12 @@
 					<value level="9">14</value>
 					<value level="10">22</value>
 					<value level="11">30</value>
-					<value level="12">30</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="13">30</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="14">30</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="15">30</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="16">30</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="17">30</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="12">35</value>
+					<value level="13">35</value>
+					<value level="14">35</value>
+					<value level="15">35</value>
+					<value level="16">40</value>
+					<value level="17">40</value>
 				</SLEEP>
 			</effect>
 			<effect name="AttackTrait">
@@ -2044,13 +2044,62 @@
 					<value level="9">14</value>
 					<value level="10">22</value>
 					<value level="11">30</value>
-					<value level="12">30</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="13">30</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="14">30</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="15">30</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="16">30</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="17">30</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="12">30</value>
+					<value level="13">30</value>
+					<value level="14">35</value>
+					<value level="15">35</value>
+					<value level="16">35</value>
+					<value level="17">40</value>
 				</PARALYZE>
+			</effect>
+		<!--<effect name="AreaOfEffectDamageModify">
+				<value fromLevel="1" toLevel="11">0</value>
+				<value level="12">3</value>
+				<value level="13">5</value>
+				<value level="14">7</value>
+				<value level="15">9</value>
+				<value level="16">12</value>
+				<value level="17">15</value>
+			</effect>
+			<effect name="DamageShield">
+				<value fromLevel="1" toLevel="11">0</value>
+				<value level="12">3</value>
+				<value level="13">6</value>
+				<value level="14">9</value>
+				<value level="15">12</value>
+				<value level="16">15</value>
+				<value level="17">20</value>
+			</effect>
+			<effect name="ReflectMagic">
+				<value fromLevel="1" toLevel="11">0</value>
+				<value level="12">3</value>
+				<value level="13">6</value>
+				<value level="14">9</value>
+				<value level="15">12</value>
+				<value level="16">15</value>
+				<value level="17">20</value>
+			</effect> -->
+			<effect name="ElementalSpiritAttack">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">0</value>
+					<value level="4">0</value>
+					<value level="5">0</value>
+					<value level="6">0</value>
+					<value level="7">0</value>
+					<value level="8">0</value>
+					<value level="9">0</value>
+					<value level="10">0</value>
+					<value level="11">0</value>
+					<value level="12">10</value>
+					<value level="13">20</value>
+					<value level="14">30</value>
+					<value level="15">40</value>
+					<value level="16">50</value>
+					<value level="17">60</value>
+				</amount>
+				<type>FIRE</type>
 			</effect>
 		</effects>
 	</skill>

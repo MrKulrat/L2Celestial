@@ -532,27 +532,34 @@
 	</skill>
 	<skill id="710" toLevel="1" name="Powerful Charge">
 		<!-- <font color="FFFF00">Battle Will effect</font>. - Increases attack power. - Increases number of targets. - Increases range. - Applies the class effects. <<font color="FF8000">Rush skill</font>>. Charges at the target striking at them with the power of darkness. Attacks the target and nearby enemies. Power 5000. Can only be used if the distance to the target is more than 200. Ignores 10% of the target's defense. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
-		<operateType>A1</operateType>
-		<targetType>SELF</targetType>
-		<affectScope>SINGLE</affectScope>
-		<hitTime>15000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
-		<itemConsumeCount>2</itemConsumeCount>
-		<itemConsumeId>1461</itemConsumeId> <!-- Crystal (A-Grade) -->
-		<magicCriticalRate>5</magicCriticalRate>
+		<operateType>DA1</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<effectPoint>-662</effectPoint>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectScope>RANGE</affectScope>
+		<affectLimit>6-6</affectLimit>
+		<affectRange>200</affectRange>
 		<magicLevel>80</magicLevel>
-		<mpConsume>116</mpConsume>
-		<mpInitialConsume>29</mpInitialConsume>
-		<reuseDelay>5000</reuseDelay>
+		<mpConsume>60</mpConsume>
+		<itemConsumeCount>1</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<reuseDelay>3000</reuseDelay>
+		<castRange>700</castRange>
+		<coolTime>200</coolTime>
+		<hitTime>1300</hitTime>
+		<effectRange>1200</effectRange>
+		<nextAction>ATTACK</nextAction>
 		<conditions>
-			<condition name="CanSummon" />
+			<condition name="EquipShield" />
+			<condition name="OpCheckCastRange">
+				<distance>200</distance>
+			</condition>
 		</conditions>
 		<effects>
-			<effect name="Summon">
-				<npcId>14870</npcId> <!-- Divine Beast -->
-				<consumeItemId>1461</consumeItemId> <!-- A-grade Crystal -->
-				<consumeItemCount>1</consumeItemCount>
-				<expMultiplier>0.7</expMultiplier>
+			<effect name="PhysicalDamage">
+				<power>5000</power>
+				<pDefMod>0.9</pDefMod>
 			</effect>
 		</effects>
 	</skill>
@@ -679,24 +686,24 @@
 	<skill id="714" toLevel="1" name="Powerful Charge">
 		<!-- <font color="FFFF00">Battle Will effect</font>. - Increases attack power. - Increases number of targets. - Increases range. - Applies the class effects. <<font color="FF8000">Rush skill</font>>. Charges at the target striking at them with the Phoenix power. Attacks the target and nearby enemies. Power 5000. Can only be used if the distance to the target is more than 200. Ignores 10% of the target's defense. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
 		<icon>icon.skill19303</icon>
-		<operateType>DA1</operateType>
+			<operateType>DA1</operateType>
 		<targetType>ENEMY</targetType>
-		<affectLimit>6-0</affectLimit>
+		<abnormalLevel>1</abnormalLevel>
+		<effectPoint>-662</effectPoint>
 		<affectObject>NOT_FRIEND</affectObject>
-		<affectRange>200</affectRange>
 		<affectScope>RANGE</affectScope>
-		<basicProperty>PHYSICAL</basicProperty>
-		<castRange>700</castRange>
-		<coolTime>500</coolTime>
-		<effectPoint>-760</effectPoint>
-		<effectRange>900</effectRange>
-		<hitTime>800</hitTime>
-		<isMagic>0</isMagic>
+		<affectLimit>6-6</affectLimit>
+		<affectRange>200</affectRange>
+		<magicLevel>80</magicLevel>
+		<mpConsume>60</mpConsume>
 		<itemConsumeCount>1</itemConsumeCount>
 		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
-		<magicLevel>76</magicLevel>
-		<mpConsume>60</mpConsume>
 		<reuseDelay>3000</reuseDelay>
+		<castRange>700</castRange>
+		<coolTime>200</coolTime>
+		<hitTime>1300</hitTime>
+		<effectRange>1200</effectRange>
+		<nextAction>ATTACK</nextAction>
 		<conditions>
 			<condition name="EquipShield" />
 			<condition name="OpCheckCastRange">
@@ -706,7 +713,7 @@
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>5000</power>
-				<criticalChance>15</criticalChance>
+				<pDefMod>0.9</pDefMod>
 			</effect>
 		</effects>
 	</skill>
@@ -1013,86 +1020,66 @@
 	<skill id="721" toLevel="15" name="Activation - Through Strike">
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
-		<affectObject>NOT_FRIEND</affectObject>
-		<affectRange>200</affectRange>
-		<affectScope>RANGE</affectScope>
-		<attributeType>HOLY</attributeType>
-		<attributeValue>20</attributeValue>
-		<castRange>700</castRange>
+		<affectScope>SINGLE</affectScope>
+		<castRange>400</castRange>
 		<effectPoint>
-			<value level="1">-335</value>
-			<value level="2">-342</value>
-			<value level="3">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="4">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="1">-120</value>
+			<value level="2">-170</value>
+			<value level="3">-220</value>
+			<value level="4">-270</value>
+			<value level="5">-320</value>
+			<value level="6">-370</value>
+			<value level="7">-395</value>
+			<value level="8">-420</value>
+			<value level="9">-445</value>
+			<value level="10">-470</value>
+			<value level="11">-475</value>
+			<value level="12">-480</value>
+			<value level="13">-485</value>
+			<value level="14">-490</value>
+			<value level="15">-495</value>
 		</effectPoint>
-		<effectRange>1200</effectRange>
-		<hitTime>2000</hitTime>
+		<effectRange>400</effectRange>
+		<hitTime>0</hitTime>
 		<isMagic>1</isMagic> <!-- Magic Skill -->
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
-			<value level="1">75</value>
-			<value level="2">80</value>
-			<value level="3">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="4">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="1">20</value>
+			<value level="2">30</value>
+			<value level="3">40</value>
+			<value level="4">50</value>
+			<value level="5">60</value>
+			<value level="6">70</value>
+			<value level="7">75</value>
+			<value level="8">80</value>
+			<value level="9">85</value>
+			<value level="10">90</value>
+			<value level="11">91</value>
+			<value level="12">92</value>
+			<value level="13">93</value>
+			<value level="14">94</value>
+			<value level="15">95</value>
 		</magicLevel>
-		<mpConsume>
-			<value level="1">69</value>
-			<value level="2">72</value>
-			<value level="3">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="4">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-		</mpConsume>
-		<reuseDelay>2000</reuseDelay>
+		<mpConsume>0</mpConsume>
+		<reuseDelay>0</reuseDelay>
 		<effects>
 			<effect name="MagicalDamage">
 				<power>
-					<value level="1">186</value>
-					<value level="2">197</value>
-					<value level="3">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="4">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="5">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="6">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="7">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="8">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="9">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="11">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="12">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="13">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="14">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="15">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="1">32</value>
+					<value level="2">48</value>
+					<value level="3">68</value>
+					<value level="4">78</value>
+					<value level="5">90</value>
+					<value level="6">102</value>
+					<value level="7">112</value>
+					<value level="8">120</value>
+					<value level="9">130</value>
+					<value level="10">140</value>
+					<value level="11">145</value>
+					<value level="12">150</value>
+					<value level="13">155</value>
+					<value level="14">160</value>
+					<value level="15">165</value>
 				</power>
 			</effect>
 		</effects>
@@ -1100,275 +1087,340 @@
 	<skill id="722" toLevel="15" name="Activation - Through Strike (Upgrade)">
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
-		<affectObject>NOT_FRIEND</affectObject>
-		<affectRange>200</affectRange>
-		<affectScope>RANGE</affectScope>
-		<attributeType>HOLY</attributeType>
-		<attributeValue>20</attributeValue>
-		<castRange>700</castRange>
+		<affectScope>SINGLE</affectScope>
+		<castRange>400</castRange>
 		<effectPoint>
-			<value level="1">-335</value>
-			<value level="2">-342</value>
-			<value level="3">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="4">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="1">-120</value>
+			<value level="2">-170</value>
+			<value level="3">-220</value>
+			<value level="4">-270</value>
+			<value level="5">-320</value>
+			<value level="6">-370</value>
+			<value level="7">-395</value>
+			<value level="8">-420</value>
+			<value level="9">-445</value>
+			<value level="10">-470</value>
+			<value level="11">-475</value>
+			<value level="12">-480</value>
+			<value level="13">-485</value>
+			<value level="14">-490</value>
+			<value level="15">-495</value>
 		</effectPoint>
-		<effectRange>1200</effectRange>
-		<hitTime>2000</hitTime>
+		<effectRange>400</effectRange>
+		<hitTime>0</hitTime>
 		<isMagic>1</isMagic> <!-- Magic Skill -->
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
-			<value level="1">75</value>
-			<value level="2">80</value>
-			<value level="3">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="4">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="1">20</value>
+			<value level="2">30</value>
+			<value level="3">40</value>
+			<value level="4">50</value>
+			<value level="5">60</value>
+			<value level="6">70</value>
+			<value level="7">75</value>
+			<value level="8">80</value>
+			<value level="9">85</value>
+			<value level="10">90</value>
+			<value level="11">91</value>
+			<value level="12">92</value>
+			<value level="13">93</value>
+			<value level="14">94</value>
+			<value level="15">95</value>
 		</magicLevel>
-		<mpConsume>
-			<value level="1">69</value>
-			<value level="2">72</value>
-			<value level="3">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="4">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-		</mpConsume>
-		<reuseDelay>3000</reuseDelay>
+		<mpConsume>0</mpConsume>
+		<reuseDelay>0</reuseDelay>
 		<effects>
 			<effect name="MagicalDamage">
 				<power>
-					<value level="1">186</value>
-					<value level="2">197</value>
-					<value level="3">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="4">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="5">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="6">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="7">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="8">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="9">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="11">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="12">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="13">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="14">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="15">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="1">32</value>
+					<value level="2">48</value>
+					<value level="3">68</value>
+					<value level="4">78</value>
+					<value level="5">90</value>
+					<value level="6">102</value>
+					<value level="7">112</value>
+					<value level="8">120</value>
+					<value level="9">130</value>
+					<value level="10">140</value>
+					<value level="11">145</value>
+					<value level="12">150</value>
+					<value level="13">155</value>
+					<value level="14">160</value>
+					<value level="15">165</value>
 				</power>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="723" toLevel="15" name="Activation - Flash Dash">
 		<operateType>A1</operateType>
-		<targetType>SELF</targetType>
-		<affectObject>FRIEND</affectObject>
-		<affectRange>1000</affectRange>
-		<affectScope>PARTY</affectScope>
-		<effectPoint>789</effectPoint>
-		<hitCancelTime>0.2</hitCancelTime>
-		<hitTime>4000</hitTime>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<castRange>400</castRange>
+		<effectRange>400</effectRange>
+		<hitTime>0</hitTime>
 		<isMagic>1</isMagic> <!-- Magic Skill -->
 		<magicCriticalRate>5</magicCriticalRate>
-		<magicLevel>75</magicLevel>
-		<mpConsume>20</mpConsume>
-		<mpInitialConsume>5</mpInitialConsume>
-		<reuseDelay>3000</reuseDelay>
+		<magicLevel>
+			<value level="1">40</value>
+			<value level="2">50</value>
+			<value level="3">59</value>
+			<value level="4">67</value>
+			<value level="5">74</value>
+			<value level="6">76</value>
+			<value level="7">80</value>
+			<value level="8">85</value>
+			<value level="9">88</value>
+			<value level="10">90</value>
+			<value level="11">91</value>
+			<value level="12">92</value>
+			<value level="13">93</value>
+			<value level="14">94</value>
+			<value level="15">95</value>
+		</magicLevel>
+		<mpConsume>0</mpConsume>
+		<reuseDelay>0</reuseDelay>
 		<effects>
-			<effect name="Heal">
-				<power>1340</power>
+			<effect name="MagicalDamage">
+				<power>
+					<value level="1">58</value>
+					<value level="2">62</value>
+					<value level="3">66</value>
+					<value level="4">70</value>
+					<value level="5">74</value>
+					<value level="6">78</value>
+					<value level="7">82</value>
+					<value level="8">86</value>
+					<value level="9">90</value>
+					<value level="10">94</value>
+					<value level="11">98</value>
+					<value level="12">102</value>
+					<value level="13">106</value>
+					<value level="14">110</value>
+					<value level="15">114</value>
+				</power>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="724" toLevel="15" name="Activation - Flash Dash (Upgrade)">
 		<operateType>A1</operateType>
-		<targetType>SELF</targetType>
-		<affectScope>SINGLE</affectScope>
-		<effectPoint>659</effectPoint>
-		<hitTime>1500</hitTime>
+		<targetType>ENEMY</targetType>
+		<affectLimit>3-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
+		<effectRange>700</effectRange>
+		<hitTime>0</hitTime>
 		<isMagic>1</isMagic> <!-- Magic Skill -->
 		<magicCriticalRate>5</magicCriticalRate>
-		<magicLevel>75</magicLevel>
-		<mpConsume>20</mpConsume>
-		<mpInitialConsume>5</mpInitialConsume>
-		<reuseDelay>8000</reuseDelay>
+		<magicLevel>
+			<value level="1">40</value>
+			<value level="2">50</value>
+			<value level="3">59</value>
+			<value level="4">67</value>
+			<value level="5">74</value>
+			<value level="6">76</value>
+			<value level="7">80</value>
+			<value level="8">85</value>
+			<value level="9">88</value>
+			<value level="10">90</value>
+			<value level="11">91</value>
+			<value level="12">92</value>
+			<value level="13">93</value>
+			<value level="14">94</value>
+			<value level="15">95</value>
+		</magicLevel>
+		<mpConsume>0</mpConsume>
+		<reuseDelay>0</reuseDelay>
 		<effects>
-			<effect name="DispelByCategory">
-				<slot>DEBUFF</slot>
-				<rate>100</rate>
-				<max>10</max>
+			<effect name="MagicalDamage">
+				<power>
+					<value level="1">58</value>
+					<value level="2">62</value>
+					<value level="3">66</value>
+					<value level="4">70</value>
+					<value level="5">74</value>
+					<value level="6">78</value>
+					<value level="7">82</value>
+					<value level="8">86</value>
+					<value level="9">90</value>
+					<value level="10">94</value>
+					<value level="11">98</value>
+					<value level="12">102</value>
+					<value level="13">106</value>
+					<value level="14">110</value>
+					<value level="15">114</value>
+				</power>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="725" toLevel="15" name="Activation - Crescent Swing">
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
-		<castRange>40</castRange>
-		<coolTime>660</coolTime>
-		<effectPoint>-342</effectPoint>
-		<effectRange>200</effectRange>
-		<hitTime>830</hitTime>
+		<affectLimit>4-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>400</castRange>
+		<effectRange>400</effectRange>
+		<hitTime>0</hitTime>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
-			<value level="1">75</value>
-			<value level="2">80</value>
-			<value level="3">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="4">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="1">76</value>
+			<value level="2">78</value>
+			<value level="3">80</value>
+			<value level="4">82</value>
+			<value level="5">84</value>
+			<value level="6">86</value>
+			<value level="7">87</value>
+			<value level="8">88</value>
+			<value level="9">89</value>
+			<value level="10">90</value>
+			<value level="11">91</value>
+			<value level="12">92</value>
+			<value level="13">93</value>
+			<value level="14">94</value>
+			<value level="15">95</value>
 		</magicLevel>
-		<mpConsume>88</mpConsume>
-		<reuseDelay>2000</reuseDelay>
+		<mpConsume>0</mpConsume>
+		<reuseDelay>0</reuseDelay>
 		<effects>
-			<effect name="PhysicalDamage">
+			<effect name="MagicalDamage">
 				<power>
-					<value level="1">2626</value>
-					<value level="2">2957</value>
-					<value level="3">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="4">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="5">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="6">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="7">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="8">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="9">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="11">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="12">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="13">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="14">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="15">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="1">100</value>
+					<value level="2">110</value>
+					<value level="3">120</value>
+					<value level="4">130</value>
+					<value level="5">140</value>
+					<value level="6">150</value>
+					<value level="7">155</value>
+					<value level="8">160</value>
+					<value level="9">165</value>
+					<value level="10">170</value>
+					<value level="11">175</value>
+					<value level="12">180</value>
+					<value level="13">185</value>
+					<value level="14">190</value>
+					<value level="15">195</value>
 				</power>
-				<overHit>true</overHit>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="726" toLevel="15" name="Activation - Crescent Swing (Upgrade)">
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
+		<affectLimit>6-0</affectLimit>
 		<affectObject>NOT_FRIEND</affectObject>
-		<affectRange>150</affectRange>
+		<affectRange>200</affectRange>
 		<affectScope>RANGE</affectScope>
-		<castRange>500</castRange>
-		<effectPoint>-342</effectPoint>
-		<effectRange>1000</effectRange>
-		<hitTime>1900</hitTime>
+		<castRange>400</castRange>
+		<effectRange>400</effectRange>
+		<hitTime>0</hitTime>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
-			<value level="1">75</value>
-			<value level="2">80</value>
-			<value level="3">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="4">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="1">76</value>
+			<value level="2">78</value>
+			<value level="3">80</value>
+			<value level="4">82</value>
+			<value level="5">84</value>
+			<value level="6">86</value>
+			<value level="7">87</value>
+			<value level="8">88</value>
+			<value level="9">89</value>
+			<value level="10">90</value>
+			<value level="11">91</value>
+			<value level="12">92</value>
+			<value level="13">93</value>
+			<value level="14">94</value>
+			<value level="15">95</value>
 		</magicLevel>
-		<mpConsume>88</mpConsume>
-		<reuseDelay>5000</reuseDelay>
+		<mpConsume>0</mpConsume>
+		<reuseDelay>0</reuseDelay>
 		<effects>
-			<effect name="PhysicalDamage">
+			<effect name="MagicalDamage">
 				<power>
-					<value level="1">1576</value>
-					<value level="2">1774</value>
-					<value level="3">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="4">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="5">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="6">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="7">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="8">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="9">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="11">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="12">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="13">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="14">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="15">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="1">100</value>
+					<value level="2">110</value>
+					<value level="3">120</value>
+					<value level="4">130</value>
+					<value level="5">140</value>
+					<value level="6">150</value>
+					<value level="7">155</value>
+					<value level="8">160</value>
+					<value level="9">165</value>
+					<value level="10">170</value>
+					<value level="11">175</value>
+					<value level="12">180</value>
+					<value level="13">185</value>
+					<value level="14">190</value>
+					<value level="15">195</value>
 				</power>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="727" toLevel="10" name="Activation - Chain Lightning">
-		<operateType>A2</operateType>
-		<targetType>SELF</targetType>
-		<abnormalLevel>1</abnormalLevel>
-		<abnormalTime>1200</abnormalTime>
-		<abnormalType>PA_UP</abnormalType>
-		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
-		<effectPoint>138</effectPoint>
-		<hitTime>4000</hitTime>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>4-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>400</castRange>
+		<effectRange>400</effectRange>
+		<hitTime>0</hitTime>
 		<isMagic>1</isMagic> <!-- Magic Skill -->
 		<magicCriticalRate>5</magicCriticalRate>
-		<magicLevel>75</magicLevel>
-		<mpConsume>28</mpConsume>
-		<mpInitialConsume>7</mpInitialConsume>
-		<reuseDelay>2000</reuseDelay>
+		<magicLevel>
+			<value level="1">76</value>
+			<value level="2">80</value>
+			<value level="3">85</value>
+			<value level="4">88</value>
+			<value level="5">90</value>
+			<value level="6">91</value>
+			<value level="7">92</value>
+			<value level="8">93</value>
+			<value level="9">94</value>
+			<value level="10">95</value>
+		</magicLevel>
+		<mpConsume>0</mpConsume>
+		<reuseDelay>0</reuseDelay>
 		<effects>
-			<effect name="PhysicalAttack">
-				<amount>8</amount>
-				<mode>PER</mode>
+			<effect name="MagicalDamage">
+				<power>152</power>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="728" toLevel="10" name="Activation - Chain Lightning (Upgrade)">
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
-		<castRange>40</castRange>
-		<coolTime>660</coolTime>
-		<effectPoint>-342</effectPoint>
-		<effectRange>200</effectRange>
-		<hitTime>830</hitTime>
+		<affectLimit>6-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>400</castRange>
+		<effectRange>400</effectRange>
+		<hitTime>0</hitTime>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
 		<magicCriticalRate>5</magicCriticalRate>
-		<magicLevel>80</magicLevel>
-		<mpConsume>88</mpConsume>
-		<reuseDelay>5000</reuseDelay>
+		<magicLevel>
+			<value level="1">76</value>
+			<value level="2">80</value>
+			<value level="3">85</value>
+			<value level="4">88</value>
+			<value level="5">90</value>
+			<value level="6">91</value>
+			<value level="7">92</value>
+			<value level="8">93</value>
+			<value level="9">94</value>
+			<value level="10">95</value>
+		</magicLevel>
+		<mpConsume>0</mpConsume>
+		<reuseDelay>0</reuseDelay>
 		<effects>
-			<effect name="PhysicalDamage">
-				<power>2957</power>
-				<overHit>true</overHit>
+			<effect name="MagicalDamage">
+				<power>152</power>
 			</effect>
 		</effects>
 	</skill>
@@ -2837,18 +2889,17 @@
 		<!-- <<font color="FF8000">Rush skill</font>>. Charges at the target and nearby enemies. Attacks the target. Power 4500. Can only be used if the distance to the target is more than 200. -->
 		<icon>icon.skill19303</icon>
 		<operateType>DA1</operateType>
-		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
-		<basicProperty>PHYSICAL</basicProperty>
-		<castRange>400</castRange>
-		<coolTime>500</coolTime>
-		<effectPoint>-760</effectPoint>
-		<effectRange>600</effectRange>
-		<hitTime>800</hitTime>
-		<isMagic>0</isMagic>
+		<targetType>ENEMY_ONLY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<effectPoint>-662</effectPoint>
+		<affectObject>NOT_FRIEND</affectObject>
 		<magicLevel>76</magicLevel>
-		<mpConsume>21</mpConsume>
+		<mpConsume>60</mpConsume>
 		<reuseDelay>3000</reuseDelay>
+		<castRange>400</castRange>
+		<coolTime>200</coolTime>
+		<hitTime>1300</hitTime>
+		<nextAction>ATTACK</nextAction>
 		<conditions>
 			<condition name="EquipShield" />
 			<condition name="OpCheckCastRange">
@@ -2858,7 +2909,6 @@
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>4500</power>
-				<criticalChance>15</criticalChance>
 			</effect>
 		</effects>
 	</skill>

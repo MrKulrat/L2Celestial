@@ -640,7 +640,7 @@
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
 		<abnormalLevel>1</abnormalLevel>
-		<abnormalTime>3</abnormalTime>
+		<abnormalTime>5</abnormalTime>
 		<abnormalType>STUN</abnormalType>
 		<abnormalVisualEffect>STUN</abnormalVisualEffect>
 		<activateRate>100</activateRate>
@@ -903,7 +903,7 @@
 		<reuseDelay>2000</reuseDelay>
 	</skill>
 	<skill id="15353" toLevel="1" name="Bleeding Range">
-		<!-- Inflicts Bleed on nearby enemies. -->
+		<!-- Inflicts Bleed to surrounding enemies. -->
 		<icon>icon.skill0096</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
@@ -972,6 +972,20 @@
 		<mpConsume>10</mpConsume>
 		<reuseDelay>10000</reuseDelay>
 		<trait>AIRBIND</trait>
+		<effects>
+			<effect name="BlockActions">
+				<allowedSkills>35016;716;717</allowedSkills>
+			</effect>
+			<effect name="DefenceTrait">
+				<HOLD>100</HOLD>
+				<SLEEP>100</SLEEP>
+				<FEAR>100</FEAR>
+				<SILENCE>100</SILENCE>
+				<CHANGEBODY>100</CHANGEBODY>
+				<SHOCK>100</SHOCK>
+				<AIRBIND>100</AIRBIND>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="15356" toLevel="1" name="Slash Blast">
 		<!-- Inflicts a powerful damage on nearby targets. -->
@@ -1034,6 +1048,20 @@
 		<mpConsume>10</mpConsume>
 		<reuseDelay>10000</reuseDelay>
 		<trait>AIRBIND</trait>
+		<effects>
+			<effect name="BlockActions">
+				<allowedSkills>35016;716;717</allowedSkills>
+			</effect>
+			<effect name="DefenceTrait">
+				<HOLD>100</HOLD>
+				<SLEEP>100</SLEEP>
+				<FEAR>100</FEAR>
+				<SILENCE>100</SILENCE>
+				<CHANGEBODY>100</CHANGEBODY>
+				<SHOCK>100</SHOCK>
+				<AIRBIND>100</AIRBIND>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="15360" toLevel="1" name="Tetanus">
 		<!-- Poisons the target. -->

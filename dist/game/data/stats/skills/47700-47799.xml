@@ -1,34 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
-	<skill id="47700" toLevel="7" name="Storm Piercing">
-		<!-- Level 1: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power 10,800. Ignores 10% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> to the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 2: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power 11,300. Ignores 10% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> to the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 3: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power 11,632. Ignores 10% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> to the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 4: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power 11,978. Ignores 10% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> to the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 5: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power 12,332. Ignores 10% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> to the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 6: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power 12,703. Ignores 10% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> to the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 7: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power 13,064. Ignores 10% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> to the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 1 - SubLevel 1001: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">11,000</font>. Ignores <font color="C270F6">15%</font> of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power. Increases defense ignore.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 1 - SubLevel 1002: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">11,300</font>. <font color="C270F6">High Critical Rate.</font>. Ignores 15% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power. Increases Critical Rate.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 1 - SubLevel 1003: Shoots an arrow imbued with powerful storm energy. Attacks twice. Power <font color="C270F6">11,700</font>. <font color="FF8000">High Critical Rate.</font>. Ignores 15% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 2 - SubLevel 1001: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">11,500</font>. Ignores <font color="C270F6">15%</font> of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power. Increases defense ignore.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 2 - SubLevel 1002: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">11,800</font>. <font color="C270F6">High Critical Rate.</font>. Ignores 15% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power. Increases Critical Rate.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 2 - SubLevel 1003: Shoots an arrow imbued with powerful storm energy. Attacks twice. Power <font color="C270F6">12,200</font>. <font color="FF8000">High Critical Rate.</font>. Ignores 15% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 3 - SubLevel 1001: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">11,832</font>. Ignores <font color="C270F6">15%</font> of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power. Increases defense ignore.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 3 - SubLevel 1002: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">12,132</font>. <font color="C270F6">High Critical Rate.</font>. Ignores 15% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power. Increases Critical Rate.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 3 - SubLevel 1003: Shoots an arrow imbued with powerful storm energy. Attacks twice. Power <font color="C270F6">12,532</font>. <font color="FF8000">High Critical Rate.</font>. Ignores 15% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 4 - SubLevel 1001: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">12,178</font>. Ignores <font color="C270F6">15%</font> of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power. Increases defense ignore.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 4 - SubLevel 1002: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">12,478</font>. <font color="C270F6">High Critical Rate.</font>. Ignores 15% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power. Increases Critical Rate.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 4 - SubLevel 1003: Shoots an arrow imbued with powerful storm energy. Attacks twice. Power <font color="C270F6">12,878</font>. <font color="FF8000">High Critical Rate.</font>. Ignores 15% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 5 - SubLevel 1001: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">12,532</font>. Ignores <font color="C270F6">15%</font> of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power. Increases defense ignore.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 5 - SubLevel 1002: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">12,832</font>. <font color="C270F6">High Critical Rate.</font>. Ignores 15% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power. Increases Critical Rate.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 5 - SubLevel 1003: Shoots an arrow imbued with powerful storm energy. Attacks twice. Power <font color="C270F6">13,232</font>. <font color="FF8000">High Critical Rate.</font>. Ignores 15% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 6 - SubLevel 1001: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">12,903</font>. Ignores <font color="C270F6">15%</font> of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power. Increases defense ignore.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 6 - SubLevel 1002: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">13,203</font>. <font color="C270F6">High Critical Rate.</font>. Ignores 15% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power. Increases Critical Rate.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 6 - SubLevel 1003: Shoots an arrow imbued with powerful storm energy. Attacks twice. Power <font color="C270F6">13,603</font>. <font color="FF8000">High Critical Rate.</font>. Ignores 15% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 7 - SubLevel 1001: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">13,264</font>. Ignores <font color="C270F6">15%</font> of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power. Increases defense ignore.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 7 - SubLevel 1002: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">13,564</font>. <font color="C270F6">High Critical Rate.</font>. Ignores 15% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power. Increases Critical Rate.</font>. The skill affects a single target due to the Target Lock effect. -->
-		<!-- Level 7 - SubLevel 1003: Shoots an arrow imbued with powerful storm energy. Attacks twice. Power <font color="C270F6">13,964</font>. <font color="FF8000">High Critical Rate.</font>. Ignores 15% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> on the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases power.</font>. The skill affects a single target due to the Target Lock effect. -->
+	<skill id="47700" toLevel="2" name="Storm Piercing">
+		<!-- Level 1: <<font color="FF8000">Effect combo skill</font>>. Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power 6700. Ignores 10% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> to the target. <font color="FFBB00">Arrow Break</font>. Duration: 10 sec. P. Atk. -10%. M. Atk. -10%. P. Def. -10%. M. Def. -10%. For 3 sec., applies <font color="EFFF04">Storm Mark</font> to the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). The skill affects a single target due to the Target Lock effect. -->
+		<!-- Level 2: <<font color="FF8000">Effect combo skill</font>>. Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power 7000. Ignores 10% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> to the target. <font color="FFBB00">Arrow Break</font>. Duration: 10 sec. P. Atk. -15%. M. Atk. -15%. P. Def. -15%. M. Def. -15%. For 3 sec., applies <font color="EFFF04">Storm Mark</font> to the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). The skill affects a single target due to the Target Lock effect. -->
+		<!-- Level 1 - SubLevel 1001: <<font color="FF8000">Effect combo skill</font>>. Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">6800</font>. Ignores 10% of the target's defense. Applies <font color="FFBB00">Arrow Break</font> to the target. <font color="FFBB00">Arrow Break effect</font>. Duration: 10 sec. P. Atk. <font color="C270F6">-11%</font>. M. Atk. <font color="C270F6">-11%</font>. P. Def. <font color="C270F6">-11%</font>. M. Def. <font color="C270F6">-11%</font>. For 3 sec., applies <font color="EFFF04">Storm Mark</font> to the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Activates <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases attack power. Enhances P./ M. Atk.-decreasing debuff. Enhances P./ M. Def.-decreasing debuff. <Spirit Ore consumption added (1 pc.)></font>. The skill affects a single target due to the Target Lock effect. -->
+		<!-- Level 1 - SubLevel 1002: <<font color="FF8000">Effect combo skill</font>>. Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">6900</font>. Ignores 10% of the target's defense. Applies <font color="FFBB00">Arrow Break</font> to the target. <font color="FFBB00">Arrow Break effect</font>. Duration: 10 sec. P. Atk. <font color="C270F6">-12%</font>. M. Atk. <font color="C270F6">-12%</font>. P. Def. <font color="C270F6">-12%</font>. M. Def. <font color="C270F6">-12%</font>. For 3 sec., applies <font color="EFFF04">Storm Mark</font> to the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Activates <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases attack power. Enhances P./ M. Atk.-decreasing debuff. Enhances P./ M. Def.-decreasing debuff. <Spirit Ore consumption added (1 pc.)></font>. The skill affects a single target due to the Target Lock effect. -->
+		<!-- Level 1 - SubLevel 1003: <<font color="FF8000">Effect combo skill</font>>. Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">7150</font>. Ignores 10% of the target's defense. Applies <font color="FFBB00">Arrow Break</font> to the target. <font color="FFBB00">Arrow Break effect</font>. Duration: 10 sec. P. Atk. <font color="C270F6">-15%</font>. M. Atk. <font color="C270F6">-15%</font>. P. Def. <font color="C270F6">-15%</font>. M. Def. <font color="C270F6">-15%</font>. For 3 sec., applies <font color="EFFF04">Storm Mark</font> to the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Activates <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases attack power. Enhances P./ M. Atk.-decreasing debuff. Enhances P./ M. Def.-decreasing debuff. Increases Critical Rate. <Spirit Ore consumption added (1 pc.)></font>. The skill affects a single target due to the Target Lock effect. -->
+		<!-- Level 2 - SubLevel 1001: <<font color="FF8000">Effect combo skill</font>>. Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">7100</font>. Ignores 10% of the target's defense. Applies <font color="FFBB00">Arrow Break</font> to the target. <font color="FFBB00">Arrow Break effect</font>. Duration: 10 sec. P. Atk. <font color="C270F6">-16%</font>. M. Atk. <font color="C270F6">-16%</font>. P. Def. <font color="C270F6">-16%</font>. M. Def. <font color="C270F6">-16%</font>. For 3 sec., applies <font color="EFFF04">Storm Mark</font> to the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Activates <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases attack power. Enhances P./ M. Atk.-decreasing debuff. Enhances P./ M. Def.-decreasing debuff. <Spirit Ore consumption added (1 pc.)></font>. The skill affects a single target due to the Target Lock effect. -->
+		<!-- Level 2 - SubLevel 1002: <<font color="FF8000">Effect combo skill</font>>. Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">7200</font>. Ignores 10% of the target's defense. Applies <font color="FFBB00">Arrow Break</font> to the target. <font color="FFBB00">Arrow Break effect</font>. Duration: 10 sec. P. Atk. <font color="C270F6">-17%</font>. M. Atk. <font color="C270F6">-17%</font>. P. Def. <font color="C270F6">-17%</font>. M. Def. <font color="C270F6">-17%</font>. For 3 sec., applies <font color="EFFF04">Storm Mark</font> to the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Activates <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases attack power. Enhances P./ M. Atk.-decreasing debuff. Enhances P./ M. Def.-decreasing debuff. <Spirit Ore consumption added (1 pc.)></font>. The skill affects a single target due to the Target Lock effect. -->
+		<!-- Level 2 - SubLevel 1003: <<font color="FF8000">Effect combo skill</font>>. Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power <font color="C270F6">7450</font>. Ignores 10% of the target's defense. Applies <font color="FFBB00">Arrow Break</font> to the target. <font color="FFBB00">Arrow Break effect</font>. Duration: 10 sec. P. Atk. <font color="C270F6">-20%</font>. M. Atk. <font color="C270F6">-20%</font>. P. Def. <font color="C270F6">-20%</font>. M. Def. <font color="C270F6">-20%</font>. For 3 sec., applies <font color="EFFF04">Storm Mark</font> to the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Activates <font color="EFFF04">Mega-impulse</font> (deals heavy damage). <font color="C270F6"><Enchant effect>. Increases attack power. Enhances P./ M. Atk.-decreasing debuff. Enhances P./ M. Def.-decreasing debuff. Increases Critical Rate. <Spirit Ore consumption added (1 pc.)></font>. The skill affects a single target due to the Target Lock effect. -->
 		<icon>icon.s_archer_storm_piercing</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -37,39 +17,24 @@
 		<effectPoint>
 			<value level="1">-850</value>
 			<value level="2">-900</value>
-			<value level="3">-950</value>
-			<value level="4">-1000</value>
-			<value level="5">-1050</value>
-			<value level="6">-1100</value>
-			<value level="7">-1150</value>
 		</effectPoint>
 		<effectRange>1400</effectRange>
-		<hitTime>2000</hitTime>
+		<hitTime>2500</hitTime>
 		<itemConsumeCount>
-			<value fromLevel="1" toLevel="7">5</value>
-			<value fromLevel="1" toLevel="7" fromSubLevel="1001" toSubLevel="1001">1</value>
-			<value fromLevel="1" toLevel="7" fromSubLevel="1002" toSubLevel="1002">2</value>
-			<value fromLevel="1" toLevel="7" fromSubLevel="1003" toSubLevel="1003">3</value>
+			<value fromLevel="1" toLevel="2">0</value>
+			<value fromLevel="1" toLevel="2" fromSubLevel="1001" toSubLevel="1001">1</value>
+			<value fromLevel="1" toLevel="2" fromSubLevel="1002" toSubLevel="1002">2</value>
+			<value fromLevel="1" toLevel="2" fromSubLevel="1003" toSubLevel="1003">3</value>
 		</itemConsumeCount>
 		<itemConsumeId>3031</itemConsumeId>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">76</value>
 			<value level="2">89</value>
-			<value level="3">90</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="4">91</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">92</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">93</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">94</value> <!-- FIXME: AUTO GENERATED LEVEL -->
 		</magicLevel>
 		<mpConsume>
 			<value level="1">127</value>
 			<value level="2">135</value>
-			<value level="3">137</value>
-			<value level="4">139</value>
-			<value level="5">141</value>
-			<value level="6">143</value>
-			<value level="7">145</value>
 		</mpConsume>
 		<reuseDelay>3000</reuseDelay>
 		<conditions>
@@ -80,64 +45,20 @@
 			</condition>
 		</conditions>
 		<effects>
-			<effect name="PhysicalDamage" fromSubLevel="0" toSubLevel="0">
+			<effect name="PhysicalDamage">
 				<power>
-					<value level="1">10800</value>
-					<value level="2">11300</value>
-					<value level="3">11632</value>
-					<value level="4">11978</value>
-					<value level="5">12332</value>
-					<value level="6">12703</value>
-					<value level="7">13064</value>
+					<value level="1">6700</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">6800</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">6900</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">7150</value>
+					<value level="2">7000</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">7100</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">7200</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">7450</value>
 				</power>
 				<criticalChance>15</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
-				<pDefMod>0.9</pDefMod>
-				<repeatCount>2</repeatCount>
-			</effect>
-			<effect name="PhysicalDamage" fromSubLevel="1001" toSubLevel="1001">
-				<power>
-					<value level="1">11000</value>
-					<value level="2">11500</value>
-					<value level="3">11832</value>
-					<value level="4">12178</value>
-					<value level="5">12532</value>
-					<value level="6">12903</value>
-					<value level="7">13264</value>
-				</power>
-				<criticalChance>15</criticalChance>
-				<ignoreShieldDefence>true</ignoreShieldDefence>
-				<pDefMod>0.85</pDefMod>
-				<repeatCount>2</repeatCount>
-			</effect>
-			<effect name="PhysicalDamage" fromSubLevel="1002" toSubLevel="1002">
-				<power>
-					<value level="1">11300</value>
-					<value level="2">11800</value>
-					<value level="3">12132</value>
-					<value level="4">12478</value>
-					<value level="5">12832</value>
-					<value level="6">13203</value>
-					<value level="7">13564</value>
-				</power>
-				<criticalChance>15</criticalChance>
-				<ignoreShieldDefence>true</ignoreShieldDefence>
-				<pDefMod>0.85</pDefMod>
-				<repeatCount>2</repeatCount>
-			</effect>
-			<effect name="PhysicalDamage" fromSubLevel="1003" toSubLevel="1003">
-				<power>
-					<value level="1">11700</value>
-					<value level="2">12200</value>
-					<value level="3">12532</value>
-					<value level="4">12878</value>
-					<value level="5">13232</value>
-					<value level="6">13603</value>
-					<value level="7">13964</value>
-				</power>
-				<criticalChance>15</criticalChance>
-				<ignoreShieldDefence>true</ignoreShieldDefence>
-				<pDefMod>0.85</pDefMod>
+				<pDefMod>0.90</pDefMod>
 				<repeatCount>2</repeatCount>
 			</effect>
 			<effect name="CallSkill">
@@ -153,7 +74,16 @@
 			</effect>
 			<effect name="CallSkill">
 				<skillId>47661</skillId> <!-- Arrow Break -->
-				<skillLevel>2</skillLevel>
+				<skillLevel>
+					<value level="1">6</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">7</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">8</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">9</value>
+					<value level="2">10</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">11</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">12</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">13</value>
+				</skillLevel>
 			</effect>
 		</effects>
 	</skill>
@@ -163,11 +93,10 @@
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
 		<abnormalLevel>2</abnormalLevel>
-		<abnormalTime>10</abnormalTime>
+		<abnormalTime>5</abnormalTime>
 		<abnormalType>PD_DOWN</abnormalType>
-		<activateRate>80</activateRate>
 		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
+		<basicProperty>PHYSICAL</basicProperty>
 		<effectPoint>
 			<value level="1">-1520</value>
 			<value level="2">-1600</value>
@@ -182,7 +111,8 @@
 			<value level="11">-1850</value>
 		</effectPoint>
 		<isDebuff>true</isDebuff>
-		<lvlBonusRate>3</lvlBonusRate>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">76</value>
 			<value level="2">80</value>
@@ -196,7 +126,6 @@
 			<value level="10">94</value>
 			<value level="11">95</value>
 		</magicLevel>
-		<trait>ANOMALY</trait>
 		<effects>
 			<effect name="PhysicalDefence">
 				<amount>-30</amount>
@@ -224,66 +153,75 @@
 		<isDebuff>true</isDebuff>
 		<reuseDelay>30000</reuseDelay>
 	</skill>
-	<skill id="47705" toLevel="1" name="Blade Assault"> <!-- <rangeSkill> -->
+	<skill id="47705" toLevel="1" name="Blade Assault">
 		<icon>icon.blade_assault1</icon>
 		<operateType>DA1</operateType>
-		<targetType>ENEMY</targetType>
+		<targetType>ENEMY_ONLY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
-		<castRange>600</castRange>
+		<castRange>700</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>-1980</effectPoint>
-		<effectRange>900</effectRange>
+		<effectRange>1200</effectRange>
 		<hitTime>1000</hitTime>
-		<isHidingMessages>true</isHidingMessages>
-		<isMagic>0</isMagic>
+		<magicCriticalRate>5</magicCriticalRate>
 		<mpConsume>400</mpConsume>
-		<reuseDelay>60000</reuseDelay>
+		<nextAction>ATTACK</nextAction>
+
 		<effects>
 			<effect name="PhysicalDamage">
-				<power>12000</power>
+				<power>6667</power>
 				<criticalChance>15</criticalChance>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.85</pDefMod>
 				<repeatCount>3</repeatCount>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>47659</skillId> <!-- Blade Wounds -->
+				<skillId>47659</skillId> <!-- Blade Assault -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>47660</skillId> <!-- Blade Break -->
+				<skillId>47660</skillId> <!-- Blade Assault -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>47737</skillId> <!-- Blade Assault -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
 	</skill>
-	<skill id="47706" toLevel="1" name="Blade Assault"> <!-- <closeSkill> -->
+	<skill id="47706" toLevel="1" name="Blade Assault">
 		<icon>icon.blade_assault1</icon>
 		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<targetType>ENEMY_ONLY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
-		<castRange>120</castRange>
+		<castRange>200</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>-1980</effectPoint>
 		<effectRange>400</effectRange>
 		<hitTime>1000</hitTime>
-		<isHidingMessages>true</isHidingMessages>
-		<isMagic>0</isMagic>
 		<mpConsume>400</mpConsume>
-		<reuseDelay>60000</reuseDelay>
+		<nextAction>ATTACK</nextAction>
+
 		<effects>
 			<effect name="PhysicalDamage">
-				<power>12000</power>
+				<power>6667</power>
 				<criticalChance>15</criticalChance>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.85</pDefMod>
 				<repeatCount>3</repeatCount>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>47659</skillId> <!-- Blade Wounds -->
+				<skillId>47659</skillId> <!-- Blade Assault -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>47660</skillId> <!-- Blade Break -->
+				<skillId>47660</skillId> <!-- Blade Assault -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>47737</skillId> <!-- Blade Assault -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
@@ -505,15 +443,15 @@
 		<icon>icon.skill1540</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>1200</abnormalTime>
+		<abnormalType>PA_UP_SPECIAL</abnormalType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
-		<hitTime>1500</hitTime>
-		<itemConsumeCount>10</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<hitTime>1000</hitTime>
 		<magicLevel>85</magicLevel>
-		<mpConsume>75</mpConsume>
-		<reuseDelay>10000</reuseDelay>
+		<mpConsume>50</mpConsume>
+		<reuseDelay>5000</reuseDelay>
 		<conditions>
 			<condition name="EquipWeapon">
 				<weaponType>
@@ -541,9 +479,9 @@
 		<icon>icon.skill1540</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>1200</abnormalTime>
 		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
 		<hitTime>1500</hitTime>
 		<itemConsumeCount>120</itemConsumeCount>
 		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
@@ -564,15 +502,15 @@
 			</effect>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>261</existingSkillId> <!-- Slashing Blade -->
-				<replacementSkillId>47965</replacementSkillId> <!-- Slashing Blade: Slash -->
+				<replacementSkillId>47965</replacementSkillId> <!-- Triple Slash - Challenger -->
 			</effect>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>47930</existingSkillId> <!-- Blade Punishment -->
-				<replacementSkillId>47931</replacementSkillId> <!-- Blade Punishment: Slash -->
+				<replacementSkillId>47931</replacementSkillId> <!-- Slashing Blades - Master -->
 			</effect>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>47928</existingSkillId> <!-- Blade Wave -->
-				<replacementSkillId>47929</replacementSkillId> <!-- Blade Wave: Slash -->
+				<replacementSkillId>47929</replacementSkillId> <!-- Blade Wave - Challenger -->
 			</effect>
 		</effects>
 	</skill>
@@ -628,17 +566,7 @@
 		<!-- Level 49: P. Def. -30% -->
 		<!-- Level 50: P. Def. -30% -->
 		<icon>icon.rising_attack</icon>
-		<operateType>A2</operateType>
-		<targetType>ENEMY</targetType>
-		<abnormalLevel>
-			<value fromLevel="1" toLevel="45">1</value>
-			<value fromLevel="46" toLevel="50">2</value>
-		</abnormalLevel>
-		<abnormalTime>20</abnormalTime>
-		<abnormalType>PD_DOWN</abnormalType>
-		<activateRate>-1</activateRate>
-		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
+		<operateType>A1</operateType>
 		<effectPoint>
 			<value level="1">-720</value>
 			<value level="2">-740</value>
@@ -692,69 +620,6 @@
 			<value level="50">-1800</value>
 		</effectPoint>
 		<isDebuff>true</isDebuff>
-		<lvlBonusRate>3</lvlBonusRate>
-		<magicLevel>
-			<value level="1">40</value>
-			<value level="2">40</value>
-			<value level="3">40</value>
-			<value level="4">40</value>
-			<value level="5">40</value>
-			<value level="6">41</value>
-			<value level="7">42</value>
-			<value level="8">43</value>
-			<value level="9">44</value>
-			<value level="10">45</value>
-			<value level="11">46</value>
-			<value level="12">47</value>
-			<value level="13">48</value>
-			<value level="14">49</value>
-			<value level="15">50</value>
-			<value level="16">51</value>
-			<value level="17">52</value>
-			<value level="18">53</value>
-			<value level="19">54</value>
-			<value level="20">55</value>
-			<value level="21">56</value>
-			<value level="22">57</value>
-			<value level="23">58</value>
-			<value level="24">59</value>
-			<value level="25">60</value>
-			<value level="26">61</value>
-			<value level="27">62</value>
-			<value level="28">63</value>
-			<value level="29">64</value>
-			<value level="30">65</value>
-			<value level="31">66</value>
-			<value level="32">67</value>
-			<value level="33">68</value>
-			<value level="34">69</value>
-			<value level="35">70</value>
-			<value level="36">71</value>
-			<value level="37">72</value>
-			<value level="38">73</value>
-			<value level="39">74</value>
-			<value level="40">75</value>
-			<value level="41">76</value>
-			<value level="42">77</value>
-			<value level="43">78</value>
-			<value level="44">79</value>
-			<value level="45">80</value>
-			<value level="46">82</value>
-			<value level="47">84</value>
-			<value level="48">86</value>
-			<value level="49">88</value>
-			<value level="50">90</value>
-		</magicLevel>
-		<trait>ANOMALY</trait>
-		<effects>
-			<effect name="PhysicalDefence">
-				<amount>
-					<value fromLevel="1" toLevel="45">-23</value>
-					<value fromLevel="46" toLevel="50">-30</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-		</effects>
 	</skill>
 	<skill id="47711" toLevel="50" name="Not used - Amazing Rising Attack">
 		<!-- Level 1: P. Def. -23% -->
@@ -863,36 +728,30 @@
 		</effectPoint>
 		<isDebuff>true</isDebuff>
 	</skill>
-	<skill id="47712" toLevel="6" name="Blade Wave">
+	<skill id="47712" toLevel="4" name="Blade Wave">
 		<!-- P. Def. -30% -->
 		<icon>icon.blade_wave_new</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
-		<abnormalLevel>2</abnormalLevel>
+		<abnormalLevel>6</abnormalLevel>
 		<abnormalTime>10</abnormalTime>
 		<abnormalType>PD_DOWN</abnormalType>
-		<activateRate>80</activateRate>
 		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
+		<basicProperty>PHYSICAL</basicProperty>
 		<effectPoint>
 			<value level="1">-1640</value>
 			<value level="2">-1700</value>
 			<value level="3">-1760</value>
 			<value level="4">-1820</value>
-			<value level="5">-1840</value>
-			<value level="6">-1860</value>
 		</effectPoint>
 		<isDebuff>true</isDebuff>
-		<lvlBonusRate>3</lvlBonusRate>
+		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">76</value>
 			<value level="2">85</value>
 			<value level="3">88</value>
 			<value level="4">91</value>
-			<value level="5">93</value>
-			<value level="6">95</value>
 		</magicLevel>
-		<trait>ANOMALY</trait>
 		<effects>
 			<effect name="PhysicalDefence">
 				<amount>-30</amount>
@@ -900,36 +759,30 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="47713" toLevel="6" name="Blade Wave">
+	<skill id="47713" toLevel="4" name="Blade Wave - Challenger">
 		<!-- P. Def. -30% -->
-		<icon>icon.blade_wave_new</icon>
+		<icon>icon.blade_wave_contender_new</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
-		<abnormalLevel>2</abnormalLevel>
+		<abnormalLevel>6</abnormalLevel>
 		<abnormalTime>10</abnormalTime>
 		<abnormalType>PD_DOWN</abnormalType>
-		<activateRate>80</activateRate>
 		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
+		<basicProperty>PHYSICAL</basicProperty>
 		<effectPoint>
 			<value level="1">-1640</value>
 			<value level="2">-1700</value>
 			<value level="3">-1760</value>
 			<value level="4">-1820</value>
-			<value level="5">-1840</value>
-			<value level="6">-1860</value>
 		</effectPoint>
 		<isDebuff>true</isDebuff>
-		<lvlBonusRate>3</lvlBonusRate>
+		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">76</value>
 			<value level="2">85</value>
 			<value level="3">88</value>
 			<value level="4">91</value>
-			<value level="5">93</value>
-			<value level="6">95</value>
 		</magicLevel>
-		<trait>ANOMALY</trait>
 		<effects>
 			<effect name="PhysicalDefence">
 				<amount>-30</amount>
@@ -962,7 +815,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="47715" toLevel="1" name="Not used - Blade Assault">
+	<skill id="47715" toLevel="1" name="Blade Assault: 1st Replace">
 		<icon>icon.blade_assault1</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -973,7 +826,7 @@
 		<effects>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>47654</existingSkillId> <!-- Blade Assault -->
-				<replacementSkillId>47723</replacementSkillId> <!-- Not used - Blade Assault -->
+				<replacementSkillId>47723</replacementSkillId> <!-- Blade Assault -->
 			</effect>
 		</effects>
 	</skill>
@@ -1004,14 +857,14 @@
 		<reuseDelay>30000</reuseDelay>
 	</skill>
 	<skill id="47719" toLevel="1" name="Not used - Challenger: Master">
-		<!-- <Skill with fixed cast time>. Imbues your sword with the will to victory granting great power. P. Atk. +20%. P. Skill Power +15%. P. Skill Critical Rate +20%. P. Skill Critical Damage +20%. P. Skill damage bonus +10%. Shock Atk. Rate +10%. Imprisonment Atk. Rate +10%. Max HP +10%. Max HP +2500. Atk. Spd. +20%. Speed +10. Temporarily enhances the following skills:. <font color="FF8000">Blade Wave</font> → <font color="FF8000">Blade Wave - Challenger</font>. <font color="FF8000">Triple Slash</font> → <font color="FF8000">Triple Slash - Master</font>. <font color="FF8000">Slashing Blades</font> → <font color="FF8000">Slashing Blades - Master</font> -->
+		<!-- <Skill with fixed cast time>. Imbues your sword with will to victory granting great power. P. Atk. +20%. P. Skill Power +15%. P. Skill Critical Rate +20%. P. Skill Critical Damage +20%. P. Skill Damage +10%. Shock Atk. Rate +10%. Imprisonment Atk. Rate +10%. Max HP +10%. Max HP +2500. Atk. Spd. +20%. Speed +10. Temporarily enhances the following skills:. <font color="FF8000">Blade Wave</font> → <font color="FF8000">Blade Wave - Challenger</font>. <font color="FF8000">Triple Slash</font> → <font color="FF8000">Triple Slash - Master</font>. <font color="FF8000">Slashing Blades</font> → <font color="FF8000">Slashing Blades - Master</font> -->
 		<icon>icon.contender_master</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>2</abnormalLevel>
 		<abnormalTime>1200</abnormalTime>
 		<abnormalType>BUFF_SPECIAL_CLASS</abnormalType>
-		<abnormalVisualEffect>V_DUAL_CONTENDER_MASTER_AVE</abnormalVisualEffect>
+		<abnormalVisualEffect>V_DUAL_CONTENDER_MASTER_AVE</abnormalVisualEffect>			
 		<affectScope>SINGLE</affectScope>
 		<effectPoint>100</effectPoint>
 		<effects>
@@ -1069,37 +922,37 @@
 			</effect>
 			<effect name="CallSkillOnEnemyDeath">
 				<chance>100</chance>
-				<skillId>47715</skillId> <!-- Not used - Blade Assault -->
+				<skillId>47715</skillId> <!-- Blade Assault: 1st Replace -->
 				<skillLevel>1</skillLevel>
 				<attackSkillId>47654</attackSkillId> <!-- Blade Assault -->
 			</effect>
 			<effect name="CallSkillOnEnemyDeath">
 				<chance>100</chance>
-				<skillId>47715</skillId> <!-- Not used - Blade Assault -->
+				<skillId>47715</skillId> <!-- Blade Assault: 1st Replace -->
 				<skillLevel>1</skillLevel>
 				<attackSkillId>47705</attackSkillId> <!-- Blade Assault -->
 			</effect>
 			<effect name="CallSkillOnEnemyDeath">
 				<chance>100</chance>
-				<skillId>47715</skillId> <!-- Not used - Blade Assault -->
+				<skillId>47715</skillId> <!-- Blade Assault: 1st Replace -->
 				<skillLevel>1</skillLevel>
 				<attackSkillId>47706</attackSkillId> <!-- Blade Assault -->
 			</effect>
 			<effect name="CallSkillOnEnemyDeath">
 				<chance>100</chance>
-				<skillId>47721</skillId> <!-- Not used - Blade Assault -->
+				<skillId>47721</skillId> <!-- Blade Assault: 2nd Replace -->
 				<skillLevel>1</skillLevel>
-				<attackSkillId>47724</attackSkillId> <!-- Not used - Blade Assault -->
+				<attackSkillId>47724</attackSkillId> <!-- Blade Assault -->
 			</effect>
 			<effect name="CallSkillOnEnemyDeath">
 				<chance>100</chance>
-				<skillId>47721</skillId> <!-- Not used - Blade Assault -->
+				<skillId>47721</skillId> <!-- Blade Assault: 2nd Replace -->
 				<skillLevel>1</skillLevel>
-				<attackSkillId>47725</attackSkillId> <!-- Not used - Blade Assault -->
+				<attackSkillId>47725</attackSkillId> <!-- Blade Assault -->
 			</effect>
 		</effects>
 	</skill>
-	<skill id="47721" toLevel="1" name="Not used - Blade Assault">
+	<skill id="47721" toLevel="1" name="Blade Assault: 2nd Replace">
 		<icon>icon.blade_assault1</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -1111,20 +964,20 @@
 		<effects>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>47654</existingSkillId> <!-- Blade Assault -->
-				<replacementSkillId>47726</replacementSkillId> <!-- Not used - Blade Assault -->
+				<replacementSkillId>47726</replacementSkillId> <!-- Blade Assault -->
 			</effect>
 		</effects>
 	</skill>
-	<skill id="47722" toLevel="1" name="Not used - Blade Assault">
+	<skill id="47722" toLevel="1" name="Blade Assault">
 		<icon>icon.blade_assault1</icon>
 		<operateType>A1</operateType>
 		<effectPoint>100</effectPoint>
 	</skill>
-	<skill id="47723" toLevel="1" name="Not used - Blade Assault">
-		<!-- <font color="FF0000">Note!</font>. Available only while transformed into <font color="00FF00">Challenger: Master</font>. Attacks the target with a blade imbued with the power of destruction. If the target is too far, charges to them and attacks. Attacks the target thrice. Power 12,000. With a certain chance, applies the following debuffs to the target:. - Imprisonment Resistance -20% (duration: 10 sec.). - Received AoE Skill Damage +10% (duration: 5 sec.). Fixed number of attacks: 1. Ignores Shield Defense. Ignores 15% of the target's defense. On killing the target with <font color="FF8000">Blade Assault</font>, decreases cooldown. On killing the target in 3 sec., the skill can be used consecutively (up to 2 times). -->
+	<skill id="47723" toLevel="1" name="Blade Assault">
+		<!-- <font color="FF0000">Note!</font>. Available only while transformed into <font color="00FF00">Challenger: Master</font>. Attacks the target with a blade imbued with the power of destruction. If the target is too far, charges to them and attacks. Attacks the target thrice. Power 12,000. With a certain chance, applies the following debuffs to the target:. - Imprisonment Resistance -20% (duration: 10 sec.). - Received AoE Skill Damage +10% (duration: 5 sec.). Fixed number of attacks: 1. Ignores Shield Defense. Ignores 15% of the target's defense. On killing the target with <font color="FF8000">Blade Assault</font>, decreases cooldown. On killing the target, the skill can be used up to 2 times consecutively for 3 sec. -->
 		<icon>icon.blade_assault1</icon>
 		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<targetType>ENEMY_ONLY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>700</castRange>
@@ -1134,7 +987,7 @@
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>76</magicLevel>
 		<mpConsume>400</mpConsume>
-		<reuseDelay>60000</reuseDelay>
+		<reuseDelay>0</reuseDelay>
 		<conditions>
 			<condition name="EquipWeapon">
 				<weaponType>
@@ -1142,8 +995,8 @@
 				</weaponType>
 			</condition>
 			<condition name="OpAffectedBySkill">
-				<skillId>47719</skillId> <!-- Not used - Challenger: Master -->
-				<skillLevel>1</skillLevel>
+				<skillId>47927</skillId> <!-- Challenger -->
+				<skillLevel>2</skillLevel>
 			</condition>
 			<condition name="OpCheckCastRange">
 				<distance>1</distance> <!-- Cheat to make it work -->
@@ -1151,16 +1004,16 @@
 		</conditions>
 		<effects>
 			<effect name="DispelBySkillId">
-				<skillId>47715</skillId> <!-- Not used - Blade Assault -->
+				<skillId>47715</skillId> <!-- Blade Assault: 1st Replace -->
 			</effect>
 			<effect name="TriggerSkillByDualRange">
-				<closeSkill>47724</closeSkill>
-				<rangeSkill>47725</rangeSkill>
-				<distance>150</distance>
+				<closeSkill>47725</closeSkill>
+				<rangeSkill>47724</rangeSkill>
+				<distance>200</distance>
 			</effect>
 		</effects>
 	</skill>
-	<skill id="47724" toLevel="1" name="Not used - Blade Assault">
+	<skill id="47724" toLevel="1" name="Blade Assault">
 		<icon>icon.blade_assault1</icon>
 		<operateType>DA1</operateType>
 		<targetType>ENEMY_ONLY</targetType>
@@ -1176,32 +1029,33 @@
 		<nextAction>ATTACK</nextAction>
 		<effects>
 			<effect name="PhysicalDamage">
-				<power>12000</power>
+				<power>6667</power>
 				<criticalChance>15</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
-				<pDefMod>0.95</pDefMod>
+				<pDefMod>0.85</pDefMod>
+				<repeatCount>3</repeatCount>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>47659</skillId> <!-- Blade Wounds -->
+				<skillId>47659</skillId> <!-- Blade Assault -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>47660</skillId> <!-- Blade Break -->
+				<skillId>47660</skillId> <!-- Blade Assault -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>47737</skillId> <!-- Not used - Blade Assault -->
+				<skillId>47737</skillId> <!-- Blade Assault -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
 	</skill>
-	<skill id="47725" toLevel="1" name="Not used - Blade Assault">
+	<skill id="47725" toLevel="1" name="Blade Assault">
 		<icon>icon.blade_assault1</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
-		<castRange>150</castRange>
+		<castRange>200</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>-1980</effectPoint>
 		<effectRange>400</effectRange>
@@ -1209,30 +1063,31 @@
 		<mpConsume>400</mpConsume>
 		<effects>
 			<effect name="PhysicalDamage">
-				<power>12000</power>
+				<power>6667</power>
 				<criticalChance>15</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
-				<pDefMod>0.95</pDefMod>
+				<pDefMod>0.85</pDefMod>
+				<repeatCount>3</repeatCount>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>47659</skillId> <!-- Blade Wounds -->
+				<skillId>47659</skillId> <!-- Blade Assault -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>47660</skillId> <!-- Blade Break -->
+				<skillId>47660</skillId> <!-- Blade Assault -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>47737</skillId> <!-- Not used - Blade Assault -->
+				<skillId>47737</skillId> <!-- Blade Assault -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
 	</skill>
-	<skill id="47726" toLevel="1" name="Not used - Blade Assault">
-		<!-- <font color="FF0000">Note!</font>. Available only while transformed into <font color="00FF00">Challenger: Master</font>. Attacks the target with a blade imbued with the power of destruction. If the target is too far, charges to them and attacks. Attacks the target thrice. Power 12,000. With a certain chance, applies the following debuffs to the target:. - Imprisonment Resistance -20% (duration: 10 sec.). - Received AoE Skill Damage +10% (duration: 5 sec.). Fixed number of attacks: 1. Ignores Shield Defense. Ignores 15% of the target's defense. On killing the target with <font color="FF8000">Blade Assault</font>, decreases cooldown. On killing the target in 3 sec., the skill can be used consecutively (up to 2 times). -->
+	<skill id="47726" toLevel="1" name="Blade Assault">
+		<!-- <font color="FF0000">Note!</font>. Available only while transformed into <font color="00FF00">Challenger: Master</font>. Attacks the target with a blade imbued with the power of destruction. If the target is too far, charges to them and attacks. Attacks the target thrice. Power 12,000. With a certain chance, applies the following debuffs to the target:. - Imprisonment Resistance -20% (duration: 10 sec.). - Received AoE Skill Damage +10% (duration: 5 sec.). Fixed number of attacks: 1. Ignores Shield Defense. Ignores 15% of the target's defense. On killing the target with <font color="FF8000">Blade Assault</font>, decreases cooldown. On killing the target, the skill can be used up to 2 times consecutively for 3 sec. -->
 		<icon>icon.blade_assault1</icon>
 		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<targetType>ENEMY_ONLY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>700</castRange>
@@ -1242,7 +1097,7 @@
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>76</magicLevel>
 		<mpConsume>400</mpConsume>
-		<reuseDelay>60000</reuseDelay>
+		<reuseDelay>0</reuseDelay>
 		<conditions>
 			<condition name="EquipWeapon">
 				<weaponType>
@@ -1250,25 +1105,28 @@
 				</weaponType>
 			</condition>
 			<condition name="OpAffectedBySkill">
-				<skillId>47719</skillId> <!-- Not used - Challenger: Master -->
-				<skillLevel>1</skillLevel>
+				<skillId>47927</skillId> <!-- Challenger -->
+				<skillLevel>2</skillLevel>
 			</condition>
 			<condition name="OpCheckCastRange">
 				<distance>1</distance> <!-- Cheat to make it work -->
 			</condition>
 		</conditions>
 		<effects>
+			<effect name="DispelBySkillId">
+				<skillId>47721</skillId> <!-- Blade Assault: 2nd Replace -->
+			</effect>
 			<effect name="TriggerSkillByDualRange">
-				<closeSkill>47727</closeSkill>
-				<rangeSkill>47728</rangeSkill>
-				<distance>150</distance>
+				<closeSkill>47728</closeSkill>
+				<rangeSkill>47727</rangeSkill>
+				<distance>200</distance>
 			</effect>
 		</effects>
 	</skill>
-	<skill id="47727" toLevel="1" name="Not used - Blade Assault">
+	<skill id="47727" toLevel="1" name="Blade Assault">
 		<icon>icon.blade_assault1</icon>
 		<operateType>DA1</operateType>
-		<targetType>ENEMY</targetType>
+		<targetType>ENEMY_ONLY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>700</castRange>
@@ -1280,32 +1138,33 @@
 		<mpConsume>400</mpConsume>
 		<effects>
 			<effect name="PhysicalDamage">
-				<power>12000</power>
+				<power>6667</power>
 				<criticalChance>15</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
-				<pDefMod>0.95</pDefMod>
+				<pDefMod>0.85</pDefMod>
+				<repeatCount>3</repeatCount>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>47659</skillId> <!-- Blade Wounds -->
+				<skillId>47659</skillId> <!-- Blade Assault -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>47660</skillId> <!-- Blade Break -->
+				<skillId>47660</skillId> <!-- Blade Assault -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>47737</skillId> <!-- Not used - Blade Assault -->
+				<skillId>47737</skillId> <!-- Blade Assault -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
 	</skill>
-	<skill id="47728" toLevel="1" name="Not used - Blade Assault">
+	<skill id="47728" toLevel="1" name="Blade Assault">
 		<icon>icon.blade_assault1</icon>
 		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<targetType>ENEMY_ONLY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
-		<castRange>150</castRange>
+		<castRange>200</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>-1980</effectPoint>
 		<effectRange>400</effectRange>
@@ -1313,26 +1172,27 @@
 		<mpConsume>400</mpConsume>
 		<effects>
 			<effect name="PhysicalDamage">
-				<power>12000</power>
+				<power>6667</power>
 				<criticalChance>15</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
-				<pDefMod>0.95</pDefMod>
+				<pDefMod>0.85</pDefMod>
+				<repeatCount>3</repeatCount>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>47659</skillId> <!-- Blade Wounds -->
+				<skillId>47659</skillId> <!-- Blade Assault -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>47660</skillId> <!-- Blade Break -->
+				<skillId>47660</skillId> <!-- Blade Assault -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>47737</skillId> <!-- Not used - Blade Assault -->
+				<skillId>47737</skillId> <!-- Blade Assault -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
 	</skill>
-	<skill id="47729" toLevel="6" name="Blade Wave">
+	<skill id="47729" toLevel="4" name="Blade Wave">
 		<icon>icon.blade_wave_new</icon>
 		<operateType>A1</operateType>
 		<castRange>500</castRange>
@@ -1341,8 +1201,6 @@
 			<value level="2">-1700</value>
 			<value level="3">-1760</value>
 			<value level="4">-1820</value>
-			<value level="5">-1860</value>
-			<value level="6">-1900</value>
 		</effectPoint>
 		<hitTime>1000</hitTime>
 		<isDebuff>true</isDebuff>
@@ -1351,12 +1209,10 @@
 			<value level="2">96</value>
 			<value level="3">102</value>
 			<value level="4">109</value>
-			<value level="5">109</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">109</value> <!-- FIXME: AUTO GENERATED LEVEL -->
 		</mpConsume>
 		<reuseDelay>30000</reuseDelay>
 	</skill>
-	<skill id="47730" toLevel="6" name="Blade Wave">
+	<skill id="47730" toLevel="4" name="Blade Wave">
 		<icon>icon.blade_wave_new</icon>
 		<operateType>A1</operateType>
 		<castRange>500</castRange>
@@ -1365,8 +1221,6 @@
 			<value level="2">-1700</value>
 			<value level="3">-1760</value>
 			<value level="4">-1820</value>
-			<value level="5">-1860</value>
-			<value level="6">-1900</value>
 		</effectPoint>
 		<hitTime>1000</hitTime>
 		<isDebuff>true</isDebuff>
@@ -1375,12 +1229,10 @@
 			<value level="2">96</value>
 			<value level="3">102</value>
 			<value level="4">109</value>
-			<value level="5">109</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">109</value> <!-- FIXME: AUTO GENERATED LEVEL -->
 		</mpConsume>
 		<reuseDelay>30000</reuseDelay>
 	</skill>
-	<skill id="47731" toLevel="6" name="Blade Wave - Challenger">
+	<skill id="47731" toLevel="4" name="Blade Wave - Challenger">
 		<icon>icon.blade_wave_contender_new</icon>
 		<operateType>A1</operateType>
 		<castRange>600</castRange>
@@ -1389,8 +1241,6 @@
 			<value level="2">-1700</value>
 			<value level="3">-1760</value>
 			<value level="4">-1820</value>
-			<value level="5">-1820</value>
-			<value level="6">-1820</value>
 		</effectPoint>
 		<hitTime>1000</hitTime>
 		<isDebuff>true</isDebuff>
@@ -1399,12 +1249,10 @@
 			<value level="2">96</value>
 			<value level="3">102</value>
 			<value level="4">109</value>
-			<value level="5">109</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">109</value> <!-- FIXME: AUTO GENERATED LEVEL -->
 		</mpConsume>
 		<reuseDelay>30000</reuseDelay>
 	</skill>
-	<skill id="47732" toLevel="6" name="Blade Wave - Challenger">
+	<skill id="47732" toLevel="4" name="Blade Wave - Challenger">
 		<icon>icon.blade_wave_contender_new</icon>
 		<operateType>A1</operateType>
 		<castRange>600</castRange>
@@ -1413,8 +1261,6 @@
 			<value level="2">-1700</value>
 			<value level="3">-1760</value>
 			<value level="4">-1820</value>
-			<value level="5">-1820</value>
-			<value level="6">-1820</value>
 		</effectPoint>
 		<hitTime>1000</hitTime>
 		<isDebuff>true</isDebuff>
@@ -1423,12 +1269,10 @@
 			<value level="2">96</value>
 			<value level="3">102</value>
 			<value level="4">109</value>
-			<value level="5">109</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">109</value> <!-- FIXME: AUTO GENERATED LEVEL -->
 		</mpConsume>
 		<reuseDelay>30000</reuseDelay>
 	</skill>
-	<skill id="47733" toLevel="6" name="Blade Wave - Master">
+	<skill id="47733" toLevel="4" name="Blade Wave - Master">
 		<icon>icon.blade_wave_contender_new</icon>
 		<operateType>A1</operateType>
 		<castRange>600</castRange>
@@ -1437,8 +1281,6 @@
 			<value level="2">-1700</value>
 			<value level="3">-1760</value>
 			<value level="4">-1820</value>
-			<value level="5">-1860</value>
-			<value level="6">-1900</value>
 		</effectPoint>
 		<hitTime>1000</hitTime>
 		<isDebuff>true</isDebuff>
@@ -1447,12 +1289,10 @@
 			<value level="2">96</value>
 			<value level="3">102</value>
 			<value level="4">109</value>
-			<value level="5">109</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">109</value> <!-- FIXME: AUTO GENERATED LEVEL -->
 		</mpConsume>
 		<reuseDelay>30000</reuseDelay>
 	</skill>
-	<skill id="47734" toLevel="6" name="Blade Wave - Master">
+	<skill id="47734" toLevel="4" name="Blade Wave - Master">
 		<icon>icon.blade_wave_contender_new</icon>
 		<operateType>A1</operateType>
 		<castRange>600</castRange>
@@ -1461,8 +1301,6 @@
 			<value level="2">-1700</value>
 			<value level="3">-1760</value>
 			<value level="4">-1820</value>
-			<value level="5">-1820</value>
-			<value level="6">-1820</value>
 		</effectPoint>
 		<hitTime>1000</hitTime>
 		<isDebuff>true</isDebuff>
@@ -1471,8 +1309,6 @@
 			<value level="2">96</value>
 			<value level="3">102</value>
 			<value level="4">109</value>
-			<value level="5">109</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">109</value> <!-- FIXME: AUTO GENERATED LEVEL -->
 		</mpConsume>
 		<reuseDelay>30000</reuseDelay>
 	</skill>
@@ -1516,7 +1352,7 @@
 		</mpConsume>
 		<reuseDelay>30000</reuseDelay>
 	</skill>
-	<skill id="47737" toLevel="1" name="Not used - Blade Assault">
+	<skill id="47737" toLevel="1" name="Blade Assault">
 		<!-- Fixed number of attacks: 1. -->
 		<icon>icon.blade_assault_debuff1</icon>
 		<operateType>A2</operateType>
@@ -1623,7 +1459,7 @@
 					<value level="12">220</value>
 				</power>
 			</effect>
-			<effect name="MagicalDamageRange">
+		<effect name="MagicalDamageRange">
 				<power>
 					<value level="1">88</value>
 					<value level="2">99</value>
@@ -1654,11 +1490,10 @@
 		<!-- Level 10: <font color="FFFF00">Lightning Valor effect</font>. Increases number of attacks. Deals M. damage to the target twice. Power 203. -->
 		<!-- Level 11: <font color="FFFF00">Lightning Valor effect</font>. Increases number of attacks. Deals M. damage to the target twice. Power 211. -->
 		<!-- Level 12: <font color="FFFF00">Lightning Valor effect</font>. Increases number of attacks. Deals M. damage to the target twice. Power 220. -->
-		<icon>icon.skill11361</icon>
+		<icon>icon.skill14216</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
 		<affectScope>SINGLE</affectScope>
-		<basicProperty>MAGIC</basicProperty>
 		<castRange>700</castRange>
 		<effectPoint>
 			<value level="1">-400</value>
@@ -1674,8 +1509,8 @@
 			<value level="11">-940</value>
 			<value level="12">-950</value>
 		</effectPoint>
-		<effectRange>900</effectRange>
-		<hitTime>1500</hitTime>
+		<effectRange>1400</effectRange>
+		<hitTime>2500</hitTime>
 		<isMagic>1</isMagic> <!-- Magic Skill -->
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
@@ -1687,10 +1522,10 @@
 			<value level="6">80</value>
 			<value level="7">85</value>
 			<value level="8">90</value>
-			<value level="9">92</value>
-			<value level="10">93</value>
-			<value level="11">94</value>
-			<value level="12">95</value>
+			<value level="9">91</value>
+			<value level="10">92</value>
+			<value level="11">93</value>
+			<value level="12">94</value>
 		</magicLevel>
 		<mpConsume>
 			<value level="1">33</value>
@@ -1707,6 +1542,7 @@
 			<value level="12">80</value>
 		</mpConsume>
 		<reuseDelay>1000</reuseDelay>
+		<reuseDelayGroup>45163</reuseDelayGroup>
 		<conditions>
 			<condition name="EquipWeapon">
 				<weaponType>
@@ -1715,7 +1551,7 @@
 			</condition>
 		</conditions>
 		<effects>
-			<effect name="MagicalDamage">
+			<effect name="MagicalDamageRange">
 				<power>
 					<value level="1">88</value>
 					<value level="2">99</value>
@@ -1730,7 +1566,38 @@
 					<value level="11">211</value>
 					<value level="12">220</value>
 				</power>
-				<repeatCount>2</repeatCount>
+			</effect>
+		<effect name="MagicalDamageRange">
+				<power>
+					<value level="1">88</value>
+					<value level="2">99</value>
+					<value level="3">115</value>
+					<value level="4">132</value>
+					<value level="5">143</value>
+					<value level="6">154</value>
+					<value level="7">165</value>
+					<value level="8">181</value>
+					<value level="9">195</value>
+					<value level="10">203</value>
+					<value level="11">211</value>
+					<value level="12">220</value>
+				</power>
+			</effect>
+		<effect name="MagicalDamageRange">
+				<power>
+					<value level="1">88</value>
+					<value level="2">99</value>
+					<value level="3">115</value>
+					<value level="4">132</value>
+					<value level="5">143</value>
+					<value level="6">154</value>
+					<value level="7">165</value>
+					<value level="8">181</value>
+					<value level="9">195</value>
+					<value level="10">203</value>
+					<value level="11">211</value>
+					<value level="12">220</value>
+				</power>
 			</effect>
 		</effects>
 	</skill>
@@ -1771,7 +1638,7 @@
 				<skillId>45152</skillId> <!-- Collect Shadow Souls -->
 			</condition>
 			<condition name="OpNotAffectedBySkill">
-				<skillId>397</skillId> <!-- Shining Transformation -->
+				<skillId>397</skillId> <!-- Light Veil -->
 			</condition>
 		</conditions>
 		<effects>
@@ -1860,7 +1727,7 @@
 			</effect>
 			<effect name="ReplaceSkillBySkill" fromLevel="2" toLevel="2">
 				<existingSkillId>45157</existingSkillId> <!-- Enuma Elish -->
-				<replacementSkillId>45158</replacementSkillId> <!-- Soul Enuma Elish -->
+				<replacementSkillId>45158</replacementSkillId> <!-- Ultimate Enuma Elish -->
 			</effect>
 			<effect name="ReplaceSkillBySkill" fromLevel="2" toLevel="2">
 				<existingSkillId>45161</existingSkillId> <!-- Soul Piercing -->

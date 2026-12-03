@@ -117,7 +117,7 @@
 		<magicLevel>99</magicLevel>
 	</skill>
 	<skill id="15147" toLevel="1" name="Overheat">
-		<!-- The machine is overheated. Deals damage over time to the enemy. -->
+		<!-- The machine is overheated. Inflicts continuous damage on the target that harms you. -->
 		<icon>icon.skill1492</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -261,7 +261,6 @@
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>99</magicLevel>
 		<specialLevel>-1</specialLevel>
-		<trait>HATE</trait>
 	</skill>
 	<skill id="15154" toLevel="1" name="Attention to Draco Incubation">
 		<!-- You are concentrating on incubating the summoned Draco Egg. Other Draco Eggs cannot be summoned. -->
@@ -282,7 +281,6 @@
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>99</magicLevel>
 		<specialLevel>-1</specialLevel>
-		<trait>HATE</trait>
 	</skill>
 	<skill id="15155" toLevel="1" name="Petrification">
 		<!-- Petrification -->
@@ -303,7 +301,7 @@
 		<magicLevel>99</magicLevel>
 		<effects>
 			<effect name="BlockActions">
-				<allowedSkills>35016</allowedSkills>
+				<allowedSkills>35016;716;717</allowedSkills>
 			</effect>
 			<effect name="HpRegen">
 				<amount>-100</amount>
@@ -450,6 +448,21 @@
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>99</magicLevel>
 		<specialLevel>-1</specialLevel>
+		<trait>AIRBIND</trait>
+		<effects>
+			<effect name="BlockActions">
+				<allowedSkills>35016;716;717</allowedSkills>
+			</effect>
+			<effect name="DefenceTrait">
+				<HOLD>100</HOLD>
+				<SLEEP>100</SLEEP>
+				<FEAR>100</FEAR>
+				<SILENCE>100</SILENCE>
+				<CHANGEBODY>100</CHANGEBODY>
+				<SHOCK>100</SHOCK>
+				<AIRBIND>100</AIRBIND>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="15173" toLevel="1" name="Tauti Air Binding">
 		<!-- Bound in the air from Tauti's gaze. -->
@@ -475,6 +488,21 @@
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>99</magicLevel>
 		<specialLevel>-1</specialLevel>
+		<trait>AIRBIND</trait>
+		<effects>
+			<effect name="BlockActions">
+				<allowedSkills>35016;716;717</allowedSkills>
+			</effect>
+			<effect name="DefenceTrait">
+				<HOLD>100</HOLD>
+				<SLEEP>100</SLEEP>
+				<FEAR>100</FEAR>
+				<SILENCE>100</SILENCE>
+				<CHANGEBODY>100</CHANGEBODY>
+				<SHOCK>100</SHOCK>
+				<AIRBIND>100</AIRBIND>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="15174" toLevel="1" name="Petra Injection - Increase HP Recovery Rate">
 		<icon>icon.skill1434</icon>
@@ -522,7 +550,7 @@
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
 		<castRange>2500</castRange>
-		<channelingSkillId>15177</channelingSkillId> <!-- Petra's Injection - P. Def. Bonus -->
+		<channelingSkillId>15177</channelingSkillId> <!-- Petra Injection - Enhance P. Def. -->
 		<channelingStart>1.2</channelingStart>
 		<channelingTickInterval>2</channelingTickInterval>
 		<effectPoint>2</effectPoint>
@@ -560,7 +588,7 @@
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
 		<castRange>2500</castRange>
-		<channelingSkillId>15179</channelingSkillId> <!-- Petra's Injection - M. Def. Bonus -->
+		<channelingSkillId>15179</channelingSkillId> <!-- Petra Injection - Enhance M. Def. -->
 		<channelingStart>1.2</channelingStart>
 		<channelingTickInterval>2</channelingTickInterval>
 		<effectPoint>2</effectPoint>
@@ -598,7 +626,7 @@
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
 		<castRange>2500</castRange>
-		<channelingSkillId>15181</channelingSkillId> <!-- Petra's Injection - P. Atk. Bonus -->
+		<channelingSkillId>15181</channelingSkillId> <!-- Petra Injection - Enhance P. Atk. -->
 		<channelingStart>1.2</channelingStart>
 		<channelingTickInterval>2</channelingTickInterval>
 		<effectPoint>2</effectPoint>
@@ -646,7 +674,6 @@
 		<magicLevel>85</magicLevel>
 		<reuseDelay>10000</reuseDelay>
 		<staticReuse>true</staticReuse>
-		<trait>HATE</trait>
 		<effects>
 			<effect name="TargetMe" />
 			<effect name="GetAgro" />
@@ -670,7 +697,6 @@
 		<magicLevel>85</magicLevel>
 		<reuseDelay>10000</reuseDelay>
 		<staticReuse>true</staticReuse>
-		<trait>HATE</trait>
 		<effects>
 			<effect name="TargetMe" />
 			<effect name="GetAgro" />
@@ -694,7 +720,6 @@
 		<magicLevel>85</magicLevel>
 		<reuseDelay>10000</reuseDelay>
 		<staticReuse>true</staticReuse>
-		<trait>HATE</trait>
 		<effects>
 			<effect name="TargetMe" />
 			<effect name="GetAgro" />
@@ -731,7 +756,7 @@
 				<power>9516</power>
 			</effect>
 			<effect name="BlockActions">
-				<allowedSkills>35016</allowedSkills>
+				<allowedSkills>35016;716;717</allowedSkills>
 			</effect>
 		</effects>
 	</skill>
@@ -766,7 +791,7 @@
 				<power>11162</power>
 			</effect>
 			<effect name="BlockActions">
-				<allowedSkills>35016</allowedSkills>
+				<allowedSkills>35016;716;717</allowedSkills>
 			</effect>
 		</effects>
 	</skill>
@@ -801,12 +826,12 @@
 				<power>12809</power>
 			</effect>
 			<effect name="BlockActions">
-				<allowedSkills>35016</allowedSkills>
+				<allowedSkills>35016;716;717</allowedSkills>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="15188" toLevel="1" name="Hayuk: Multiple Arrows">
-		<!-- Attacks the target and nearby enemies. Power 23,391. -->
+		<!-- Attacks the target and surrounding enemies with 23,391 power. -->
 		<icon>icon.skill10771</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -830,7 +855,7 @@
 		</effects>
 	</skill>
 	<skill id="15189" toLevel="1" name="Hayuk: Multiple Arrows">
-		<!-- Attacks the target and nearby enemies. Power 27,459. -->
+		<!-- Attacks the target and surrounding enemies with 27,459 power. -->
 		<icon>icon.skill10771</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -854,7 +879,7 @@
 		</effects>
 	</skill>
 	<skill id="15190" toLevel="1" name="Hayuk: Multiple Arrows">
-		<!-- Attacks the target and nearby enemies. Power 31,527. -->
+		<!-- Attacks the target and surrounding enemies with 31,527 power. -->
 		<icon>icon.skill10771</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -947,7 +972,7 @@
 		</effects>
 	</skill>
 	<skill id="15194" toLevel="1" name="Eliyah: Mass Exile">
-		<!-- Banishes nearby enemies to another dimension. They become immobile and immune to debuffs. Also, they cannot attack or use skills, and lose 282 HP per sec. -->
+		<!-- Banishes surrounding enemies to another dimension. They become immobile and immune to debuffs. Also, they cannot attack or use skills, and lose 282 HP per sec. -->
 		<icon>icon.skill11296</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
@@ -975,7 +1000,7 @@
 		<trait>SHOCK</trait>
 		<effects>
 			<effect name="BlockActions">
-				<allowedSkills>35016</allowedSkills>
+				<allowedSkills>35016;716;717</allowedSkills>
 			</effect>
 			<effect name="DamOverTime">
 				<power>282</power>
@@ -992,7 +1017,7 @@
 		</effects>
 	</skill>
 	<skill id="15195" toLevel="1" name="Eliyah: Mass Exile">
-		<!-- Banishes nearby enemies to another dimension. They become immobile and immune to debuffs. Also, they cannot attack or use skills, and lose 296 HP per sec. -->
+		<!-- Banishes surrounding enemies to another dimension. They become immobile and immune to debuffs. Also, they cannot attack or use skills, and lose 296 HP per sec. -->
 		<icon>icon.skill11296</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
@@ -1020,7 +1045,7 @@
 		<trait>SHOCK</trait>
 		<effects>
 			<effect name="BlockActions">
-				<allowedSkills>35016</allowedSkills>
+				<allowedSkills>35016;716;717</allowedSkills>
 			</effect>
 			<effect name="DamOverTime">
 				<power>296</power>
@@ -1037,7 +1062,7 @@
 		</effects>
 	</skill>
 	<skill id="15196" toLevel="1" name="Eliyah: Mass Exile">
-		<!-- Banishes nearby enemies to another dimension. They become immobile and immune to debuffs. Also, they cannot attack or use skills, and lose 313 HP per sec. -->
+		<!-- Banishes surrounding enemies to another dimension. They become immobile and immune to debuffs. Also, they cannot attack or use skills, and lose 313 HP per sec. -->
 		<icon>icon.skill11296</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
@@ -1065,7 +1090,7 @@
 		<trait>SHOCK</trait>
 		<effects>
 			<effect name="BlockActions">
-				<allowedSkills>35016</allowedSkills>
+				<allowedSkills>35016;716;717</allowedSkills>
 			</effect>
 			<effect name="DamOverTime">
 				<power>313</power>
@@ -1130,3 +1155,4 @@
 		<reuseDelay>20000</reuseDelay>
 	</skill>
 </list>
+

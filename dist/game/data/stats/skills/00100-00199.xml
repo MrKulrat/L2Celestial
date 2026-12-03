@@ -565,7 +565,7 @@
 		<isMagic>1</isMagic> <!-- Magic Skill -->
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>40</magicLevel>
-		<mpConsume>21</mpConsume>
+		<mpConsume>40</mpConsume>
 		<reuseDelay>10000</reuseDelay>
 		<effects>
 			<effect name="DispelBySlot">
@@ -770,6 +770,7 @@
 			<value level="14">34</value>
 		</mpConsume>
 		<reuseDelay>5000</reuseDelay>
+		<trait>DERANGEMENT</trait>
 		<effects>
 			<effect name="Passive" />
 		</effects>
@@ -910,6 +911,7 @@
 		<conditions>
 			<condition name="EquipWeapon">
 				<weaponType>
+					<item>FIST</item>
 					<item>DUALFIST</item>
 				</weaponType>
 			</condition>
@@ -936,61 +938,53 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
+			<effect name="PveMagicalSkillDefenceBonus">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">15</value>
+				</amount>
+			</effect>
 			<effect name="PvePhysicalAttackDefenceBonus">
 				<amount>
 					<value level="1">5</value>
 					<value level="2">15</value>
 				</amount>
-				<mode>PER</mode>
 			</effect>
 			<effect name="PvePhysicalSkillDefenceBonus">
 				<amount>
 					<value level="1">5</value>
 					<value level="2">15</value>
 				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDefenceBonus">
-				<amount>
-					<value level="1">5</value>
-					<value level="2">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalAttackDefenceBonus">
-				<amount>
-					<value level="1">5</value>
-					<value level="2">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalSkillDefenceBonus">
-				<amount>
-					<value level="1">5</value>
-					<value level="2">15</value>
-				</amount>
-				<mode>PER</mode>
 			</effect>
 			<effect name="PvpMagicalSkillDefenceBonus">
 				<amount>
 					<value level="1">5</value>
 					<value level="2">15</value>
 				</amount>
-				<mode>PER</mode>
+			</effect>
+			<effect name="PvpPhysicalAttackDefenceBonus">
+				<amount>
+					<value level="1">5</value>
+					<value level="2">15</value>
+				</amount>
+			</effect>
+			<effect name="PvpPhysicalSkillDefenceBonus">
+				<amount>
+					<value level="1">5</value>
+					<value level="2">15</value>
+				</amount>
 			</effect>
 			<effect name="PveRaidPhysicalAttackDefenceBonus">
 				<amount>
 					<value level="1">5</value>
 					<value level="2">15</value>
 				</amount>
-				<mode>PER</mode>
 			</effect>
 			<effect name="PveRaidPhysicalSkillDefenceBonus">
 				<amount>
 					<value level="1">5</value>
 					<value level="2">15</value>
 				</amount>
-				<mode>PER</mode>
 			</effect>
 			<effect name="PveRaidMagicalSkillDefenceBonus">
 				<amount>
@@ -1077,7 +1071,7 @@
 				</amount>
 				<slot>BUFF</slot>
 			</effect>
-			<effect name="Hp" fromlevel="3" tolevel="3"> <!-- Heal effect -->
+			<effect name="Hp" fromLevel="3" toLevel="3"> <!-- Heal effect -->
 				<amount>6000</amount>
 				<mode>DIFF</mode>
 			</effect>
@@ -1100,6 +1094,10 @@
 			<effect name="DefenceMagicCriticalRate" fromLevel="3" toLevel="3">
 				<amount>5</amount>
 				<mode>PER</mode>
+			</effect>
+			<effect name="EnhancedBody" fromLevel="3" toLevel="3">
+				<amount>30</amount>
+				<mode>DIFF</mode>
 			</effect>
 		</effects>
 	</skill>
@@ -1145,11 +1143,25 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
+			<effect name="MagicalEvasion">
+				<amount>
+					<value level="1">20</value>
+					<value fromLevel="2" toLevel="3">25</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
 			<effect name="SkillEvasion">
 				<magicType>0</magicType>
 				<amount>
 					<value level="1">25</value>
 					<value fromLevel="2" toLevel="3">40</value>
+				</amount>
+			</effect>
+			<effect name="SkillEvasion">
+				<magicType>1</magicType>
+				<amount>
+					<value level="1">15</value>
+					<value fromLevel="2" toLevel="3">20</value>
 				</amount>
 			</effect>
 			<effect name="ResistDispelByCategory">
@@ -1261,7 +1273,7 @@
 		<abnormalType>PA_DOWN</abnormalType>
 		<activateRate>80</activateRate>
 		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
+		<basicProperty>MAGIC</basicProperty>
 		<castRange>150</castRange>
 		<effectPoint>
 			<value level="1">-320</value>
@@ -1295,11 +1307,13 @@
 			<value level="29">-890</value>
 			<value level="30">-900</value>
 		</effectPoint>
-		<effectRange>400</effectRange>
+		<effectRange>900</effectRange>
+		<hitCancelTime>0.5</hitCancelTime>
 		<hitTime>1200</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>0</isMagic>
-		<lvlBonusRate>3</lvlBonusRate>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<lvlBonusRate>30</lvlBonusRate>
+		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">32</value>
 			<value level="2">36</value>
@@ -1365,7 +1379,6 @@
 			<value level="30">70</value>
 		</mpConsume>
 		<reuseDelay>2000</reuseDelay>
-		<trait>ANOMALY</trait>
 		<effects>
 			<effect name="PhysicalAttack">
 				<amount>
@@ -1527,7 +1540,6 @@
 			<value level="30">190</value>
 		</mpConsume>
 		<reuseDelay>2000</reuseDelay>
-		<trait>BOSS</trait>
 		<effects>
 			<effect name="PhysicalAttack">
 				<amount>
@@ -1546,19 +1558,19 @@
 		<magicLevel>1</magicLevel>
 		<effects>
 			<effect name="PhysicalAttackSpeed">
-				<amount>-20</amount>
+				<amount>20</amount>
 				<mode>PER</mode>
 				<armorType>
-					<item>NONE</item>
-					<item>HEAVY</item>
+					<item>MAGIC</item>
+					<item>LIGHT</item>
 				</armorType>
 			</effect>
 			<effect name="MagicalAttackSpeed">
-				<amount>-20</amount>
+				<amount>20</amount>
 				<mode>PER</mode>
 				<armorType>
-					<item>NONE</item>
-					<item>HEAVY</item>
+					<item>MAGIC</item>
+					<item>LIGHT</item>
 				</armorType>
 			</effect>
 			<effect name="MpRegen">
@@ -1589,8 +1601,13 @@
 		<!-- Level 15: <font color="00FF00">When using fist weapons</font>. Shock Atk. Rate +15% -->
 		<icon>icon.skill0120</icon>
 		<operateType>P</operateType>
+		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
-			<value fromLevel="1" toLevel="5">20</value>
+			<value level="1">20</value>
+			<value level="2">20</value>
+			<value level="3">20</value>
+			<value level="4">20</value>
+			<value level="5">20</value>
 			<value level="6">21</value>
 			<value level="7">22</value>
 			<value level="8">23</value>
@@ -1836,7 +1853,6 @@
 			<value level="30">160</value>
 		</mpConsume>
 		<reuseDelay>2000</reuseDelay>
-		<trait>BOSS</trait>
 		<targetConditions>
 			<condition name="OpNotAffectedBySkill">
 				<skillId>112</skillId> <!-- Deflect Arrow -->
@@ -1937,7 +1953,7 @@
 		<abnormalType>SPEED_DOWN</abnormalType>
 		<activateRate>80</activateRate>
 		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
+		<basicProperty>MAGIC</basicProperty>
 		<castRange>400</castRange>
 		<effectPoint>
 			<value level="1">-408</value>
@@ -1966,8 +1982,8 @@
 		<effectRange>600</effectRange>
 		<hitTime>1500</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
-		<lvlBonusRate>3</lvlBonusRate>
+		<lvlBonusRate>30</lvlBonusRate>
+		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">43</value>
 			<value level="2">46</value>
@@ -1998,8 +2014,7 @@
 			<value level="3">18</value>
 			<value level="4">19</value>
 			<value level="5">20</value>
-			<value level="6">22</value>
-			<value level="7">22</value>
+			<value fromLevel="6" toLevel="7">22</value>
 			<value level="8">23</value>
 			<value level="9">24</value>
 			<value level="10">25</value>
@@ -2036,11 +2051,11 @@
 		<isMagic>1</isMagic> <!-- Magic Skill -->
 	</skill>
 	<skill id="129" toLevel="5" name="Dark Elven Spirit">
-		<!-- Level 1: Dark Elves are very dangerous enemies because of their unique fighting skills. Critical Damage for basic attacks and P. skills +10 -->
-		<!-- Level 2: Dark Elves are very dangerous enemies because of their unique fighting skills. Critical Damage for basic attacks and P. skills +20 -->
-		<!-- Level 3: Dark Elves are very dangerous enemies because of their unique fighting skills. Critical Damage for basic attacks and P. skills +30. Critical Damage for basic attacks and P. skills +1% -->
-		<!-- Level 4: Dark Elves are very dangerous enemies because of their unique fighting skills. Critical Damage for basic attacks and P. skills +40. Critical Damage for basic attacks and P. skills +2% -->
-		<!-- Level 5: Dark Elves are very dangerous enemies because of their unique fighting skills. Critical Damage for basic attacks and P. skills +50. Critical Damage for basic attacks and P. skills +3% -->
+		<!-- Level 1: Dark Elves are very dangerous enemies because of their unique fighting skills. P. Critical Damage/ P. Skill Critical Damage +10 -->
+		<!-- Level 2: Dark Elves are very dangerous enemies because of their unique fighting skills. P. Critical Damage/ P. Skill Critical Damage +20 -->
+		<!-- Level 3: Dark Elves are very dangerous enemies because of their unique fighting skills. P. Critical Damage/ P. Skill Critical Damage +30. P. Critical Damage/ P. Skill Critical Damage +1% -->
+		<!-- Level 4: Dark Elves are very dangerous enemies because of their unique fighting skills. P. Critical Damage/ P. Skill Critical Damage +40. P. Critical Damage/ P. Skill Critical Damage +2% -->
+		<!-- Level 5: Dark Elves are very dangerous enemies because of their unique fighting skills. P. Critical Damage/ P. Skill Critical Damage +50. P. Critical Damage/ P. Skill Critical Damage +3% -->
 		<icon>icon.skill1909</icon>
 		<operateType>P</operateType>
 		<magicLevel>
@@ -2264,14 +2279,6 @@
 		<conditions>
 			<condition name="OpNotAffectedBySkill">
 				<skillId>176</skillId> <!-- Frenzy -->
-			</condition>
-			<condition name="RemainHpPer">
-				<amount>
-					<value fromLevel="1" toLevel="5">60</value>
-					<value fromLevel="6" toLevel="10">90</value>
-				</amount>
-				<percentType>LESS</percentType>
-				<affectType>CASTER</affectType>
 			</condition>
 		</conditions>
 		<effects>
@@ -3194,6 +3201,8 @@
 		<icon>icon.s_thrust</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>400</castRange>
 		<coolTime>300</coolTime>
 		<effectPoint>
@@ -3232,6 +3241,13 @@
 			<value level="15">99</value>
 		</mpConsume>
 		<reuseDelay>1000</reuseDelay>
+		<conditions>
+			<condition name="EquipWeapon">
+				<weaponType>
+					<item>RAPIER</item>
+				</weaponType>
+			</condition>
+		</conditions>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
@@ -3255,15 +3271,64 @@
 				<repeatCount>2</repeatCount>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>89312</skillId> <!-- Sword Strike -->
-				<skillLevel>1</skillLevel>
+				<skillId>722</skillId> <!-- Activation - Through Strike (Upgrade) (M. Damage) -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">11</value>
+					<value level="12">12</value>
+					<value level="13">13</value>
+					<value level="14">14</value>
+					<value level="15">15</value>
+				</skillLevel>
 				<chance>30</chance>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>89312</skillId> <!-- Sword Strike -->
-				<skillLevel>1</skillLevel>
+				<skillId>722</skillId> <!-- Activation - Through Strike (Upgrade) (M. Damage) -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">11</value>
+					<value level="12">12</value>
+					<value level="13">13</value>
+					<value level="14">14</value>
+					<value level="15">15</value>
+				</skillLevel>
 				<chance>100</chance>
-				<isAffectedBySkillId>125</isAffectedBySkillId> <!-- Detect Vulnerability makes it guaranteed -->
+				<isAffectedBySkillId>125</isAffectedBySkillId>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>89312</skillId> <!-- Sword Strike - Debuff (PvP/PvE) -->
+				<skillLevel>
+					<value fromLevel="1" toLevel="7">1</value>
+					<value fromLevel="8" toLevel="15">2</value>
+				</skillLevel>
+				<chance>30</chance>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>89312</skillId> <!-- Sword Strike - Debuff (PvP/PvE) -->
+				<skillLevel>
+					<value fromLevel="1" toLevel="7">1</value>
+					<value fromLevel="8" toLevel="15">2</value>
+				</skillLevel>
+				<chance>100</chance>
+				<isAffectedBySkillId>125</isAffectedBySkillId>
 			</effect>
 		</effects>
 	</skill>
@@ -3337,6 +3402,7 @@
 		<affectObject>NOT_FRIEND</affectObject>
 		<affectRange>200</affectRange>
 		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>400</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>
@@ -3375,6 +3441,13 @@
 			<value level="15">114</value>
 		</mpConsume>
 		<reuseDelay>12000</reuseDelay>
+		<conditions>
+			<condition name="EquipWeapon">
+				<weaponType>
+					<item>RAPIER</item>
+				</weaponType>
+			</condition>
+		</conditions>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
@@ -3397,13 +3470,62 @@
 				<pDefMod>0.85</pDefMod>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>89312</skillId> <!-- Sword Strike -->
-				<skillLevel>1</skillLevel>
+				<skillId>725</skillId> <!-- Activation - Crescent Swing (M. Damage) -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">11</value>
+					<value level="12">12</value>
+					<value level="13">13</value>
+					<value level="14">14</value>
+					<value level="15">15</value>
+				</skillLevel>
 				<chance>30</chance>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>89312</skillId> <!-- Sword Strike -->
-				<skillLevel>1</skillLevel>
+				<skillId>725</skillId> <!-- Activation - Crescent Swing (M. Damage) -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">11</value>
+					<value level="12">12</value>
+					<value level="13">13</value>
+					<value level="14">14</value>
+					<value level="15">15</value>
+				</skillLevel>
+				<chance>100</chance>
+				<isAffectedBySkillId>125</isAffectedBySkillId> <!-- Detect Vulnerability makes it guaranteed -->
+			</effect>
+			<effect name="CallSkill">
+				<skillId>89312</skillId> <!-- Sword Strike - Debuff (PvP/PvE) -->
+				<skillLevel>
+					<value fromLevel="1" toLevel="7">1</value>
+					<value fromLevel="8" toLevel="15">2</value>
+				</skillLevel>
+				<chance>30</chance>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>89312</skillId> <!-- Sword Strike - Debuff (PvP/PvE) -->
+				<skillLevel>
+					<value fromLevel="1" toLevel="7">1</value>
+					<value fromLevel="8" toLevel="15">2</value>
+				</skillLevel>
 				<chance>100</chance>
 				<isAffectedBySkillId>125</isAffectedBySkillId> <!-- Detect Vulnerability makes it guaranteed -->
 			</effect>
@@ -3432,6 +3554,7 @@
 		<affectObject>NOT_FRIEND</affectObject>
 		<affectRange>200</affectRange>
 		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>400</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>
@@ -3470,6 +3593,13 @@
 			<value level="15">114</value>
 		</mpConsume>
 		<reuseDelay>12000</reuseDelay>
+		<conditions>
+			<condition name="EquipWeapon">
+				<weaponType>
+					<item>RAPIER</item>
+				</weaponType>
+			</condition>
+		</conditions>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
@@ -3493,13 +3623,62 @@
 				<repeatCount>2</repeatCount>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>89312</skillId> <!-- Sword Strike -->
-				<skillLevel>1</skillLevel>
+				<skillId>726</skillId> <!-- Activation - Crescent Swing (Upgrade) (M. Damage) -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">11</value>
+					<value level="12">12</value>
+					<value level="13">13</value>
+					<value level="14">14</value>
+					<value level="15">15</value>
+				</skillLevel>
 				<chance>30</chance>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>89312</skillId> <!-- Sword Strike -->
-				<skillLevel>1</skillLevel>
+				<skillId>726</skillId> <!-- Activation - Crescent Swing (Upgrade) (M. Damage) -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">11</value>
+					<value level="12">12</value>
+					<value level="13">13</value>
+					<value level="14">14</value>
+					<value level="15">15</value>
+				</skillLevel>
+				<chance>100</chance>
+				<isAffectedBySkillId>125</isAffectedBySkillId> <!-- Detect Vulnerability makes it guaranteed -->
+			</effect>
+			<effect name="CallSkill">
+				<skillId>89312</skillId> <!-- Sword Strike - Debuff (PvP/PvE) -->
+				<skillLevel>
+					<value fromLevel="1" toLevel="7">1</value>
+					<value fromLevel="8" toLevel="15">2</value>
+				</skillLevel>
+				<chance>30</chance>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>89312</skillId> <!-- Sword Strike - Debuff (PvP/PvE) -->
+				<skillLevel>
+					<value fromLevel="1" toLevel="7">1</value>
+					<value fromLevel="8" toLevel="15">2</value>
+				</skillLevel>
 				<chance>100</chance>
 				<isAffectedBySkillId>125</isAffectedBySkillId> <!-- Detect Vulnerability makes it guaranteed -->
 			</effect>
@@ -3523,6 +3702,7 @@
 		<affectObject>NOT_FRIEND</affectObject>
 		<affectRange>200</affectRange>
 		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>400</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>
@@ -3551,6 +3731,13 @@
 			<value level="10">125</value>
 		</mpConsume>
 		<reuseDelay>8000</reuseDelay>
+		<conditions>
+			<condition name="EquipWeapon">
+				<weaponType>
+					<item>RAPIER</item>
+				</weaponType>
+			</condition>
+		</conditions>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
@@ -3566,6 +3753,56 @@
 					<value level="10">7980</value>
 				</power>
 				<pDefMod>0.85</pDefMod>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>727</skillId> <!-- Activation - Chain Lightning (M. Damage) -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+				</skillLevel>
+				<chance>40</chance>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>727</skillId> <!-- Activation - Chain Lightning (M. Damage) -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+				</skillLevel>
+				<chance>100</chance>
+				<isAffectedBySkillId>125</isAffectedBySkillId> <!-- Detect Vulnerability makes it guaranteed -->
+			</effect>
+			<effect name="CallSkill">
+				<skillId>89312</skillId> <!-- Sword Strike - Debuff (PvP/PvE) -->
+				<skillLevel>
+					<value fromLevel="1" toLevel="2">1</value>
+					<value fromLevel="3" toLevel="10">2</value>
+				</skillLevel>
+				<chance>40</chance>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>89312</skillId> <!-- Sword Strike - Debuff (PvP/PvE) -->
+				<skillLevel>
+					<value fromLevel="1" toLevel="2">1</value>
+					<value fromLevel="3" toLevel="10">2</value>
+				</skillLevel>
+				<chance>100</chance>
+				<isAffectedBySkillId>125</isAffectedBySkillId> <!-- Detect Vulnerability makes it guaranteed -->
 			</effect>
 		</effects>
 	</skill>
@@ -3725,7 +3962,7 @@
 		</effects>
 	</skill>
 	<skill id="174" toLevel="1" name="Leopold">
-		<!-- <font color="FF0000">Note!</font>. Can only be used when <font color="00FF00">Excess Charge</font> is active. Summons an ancient weapon that makes a powerful artillery attack. Attacks twice ignoring 25% of P. Def. Power 18,000. Deals M. damage twice. Power 420. For 10 sec., applies <font color="87CEFA">Thunder Break</font> (Paralysis Resistance -30%) on the attacked target. For 2 sec., applies <font color="87CEFA">Soul Bind</font> (teleportation block) on the target. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. -->
+		<!-- Note!. Can only be used when Excess Charge is active. Summons an ancient weapon that makes a powerful artillery attack. Attacks twice ignoring 25% of P. Def. Power 18,000. Deals M. damage twice. Power 420. For 10 sec., applies Thunder Break (Paralysis Resistance -30%) on the attacked target. For 2 sec., applies Soul Bind (teleportation block) on the target. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. -->
 		<icon>icon.s_leopold</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -3733,13 +3970,21 @@
 		<affectObject>NOT_FRIEND</affectObject>
 		<affectRange>300</affectRange>
 		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>700</castRange>
-		<coolTime>500</coolTime>
+		<coolTime>0</coolTime>
 		<effectPoint>-2500</effectPoint>
-		<hitTime>1200</hitTime>
+		<hitTime>1700</hitTime>
+		<itemConsumeCount>20</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
 		<mpConsume>400</mpConsume>
 		<reuseDelay>45000</reuseDelay>
 		<conditions>
+			<condition name="EquipWeapon">
+				<weaponType>
+					<item>RAPIER</item>
+				</weaponType>
+			</condition>
 			<condition name="OpAffectedBySkill">
 				<skillId>47979</skillId> <!-- Excess Charge -->
 				<skillLevel>1</skillLevel>
@@ -3747,25 +3992,25 @@
 		</conditions>
 		<effects>
 			<effect name="CallSkill">
-				<skillId>177</skillId> <!-- Leopold: Master -->
+				<skillId>177</skillId> <!-- Leopold (Physical) -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>178</skillId> <!-- Leopold: Master -->
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>179</skillId> <!-- Soul Bind -->
+				<skillId>178</skillId> <!-- Leopold (Magical) -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="CallSkill">
 				<skillId>416</skillId> <!-- Thunder Break -->
 				<skillLevel>1</skillLevel>
 			</effect>
+			<effect name="CallSkill">
+				<skillId>179</skillId> <!-- Soul Bind -->
+				<skillLevel>1</skillLevel>
+			</effect>
 		</effects>
 	</skill>
 	<skill id="175" toLevel="1" name="Leopold: Master">
-		<!-- <font color="FF0000">Note!</font>. Can only be used when <font color="00FF00">Excess Charge: Master</font> is active. Summons an ancient weapon that makes a powerful artillery attack. Attacks twice ignoring 25% of P. Def. Power 23,000. Deals M. damage twice. Power 480. For 10 sec., applies <font color="87CEFA">Thunder Break</font> (Paralysis Resistance -40%) on the attacked target. PvP: For 5 sec., applies <font color="87CEFA">Soul Bind</font> (teleportation block) on the attacked target. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. On using the skill, applies <font color="87CEFA">Lightning Wings</font>. PvP damage +10%. For 8 sec., enables <font color="87CEFA">Lightning of Judgment</font>. <font color="87CEFA">Lightning of Judgment's</font> power is based on combat power. Combat power <font color="00FF00">0-999</font>:. - With a 10% chance, deals M. damage to up to 6 targets when using the skill. Power 420. Combat power <font color="00FF00">1000-1999</font>:. - With a 10% chance, deals M. damage to up to 6 targets when using the skill. Power 460. Combat power <font color="00FF00">2000+</font>:. - With a 10% chance, deals M. damage to up to 6 targets when using the skill. Power 500. -->
+		<!-- Note!. Can only be used when Excess Charge: Master is active. Summons an ancient weapon that makes a powerful artillery attack. Attacks twice ignoring 25% of P. Def. Power 23,000. Deals M. damage twice. Power 480. For 10 sec., applies Thunder Break (Paralysis Resistance -40%) on the attacked target. PvP: For 5 sec., applies Soul Bind (teleportation block) on the attacked target. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. On using the skill, applies Lightning Wings. PvP damage +10%. For 8 sec., enables Lightning of Judgment. Lightning of Judgment's power is based on combat power. Combat power 0-999: - With a 10% chance, deals M. damage to up to 6 targets when using the skill. Power 420. Combat power 1000-1999: - With a 10% chance, deals M. damage to up to 6 targets when using the skill. Power 460. Combat power 2000+: - With a 10% chance, deals M. damage to up to 6 targets when using the skill. Power 500. -->
 		<icon>icon.s_leopold_master</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -3773,29 +4018,45 @@
 		<affectObject>NOT_FRIEND</affectObject>
 		<affectRange>300</affectRange>
 		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>700</castRange>
-		<coolTime>500</coolTime>
+		<coolTime>0</coolTime>
 		<effectPoint>-2500</effectPoint>
-		<hitTime>1200</hitTime>
+		<hitTime>1700</hitTime>
+		<itemConsumeCount>15</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
 		<mpConsume>400</mpConsume>
 		<reuseDelay>45000</reuseDelay>
 		<conditions>
+			<condition name="EquipWeapon">
+				<weaponType>
+					<item>RAPIER</item>
+				</weaponType>
+			</condition>
 			<condition name="OpAffectedBySkill">
 				<skillId>47979</skillId> <!-- Excess Charge -->
 				<skillLevel>2</skillLevel>
 			</condition>
 		</conditions>
+		<selfEffects>
+			<effect name="CallSkill">
+				<skillId>431</skillId> <!-- Lightning Wings -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</selfEffects>
+		<pvpEffects>
+			<effect name="CallSkill">
+				<skillId>179</skillId> <!-- Soul Bind (PvP only) -->
+				<skillLevel>2</skillLevel>
+			</effect>
+		</pvpEffects>
 		<effects>
 			<effect name="CallSkill">
-				<skillId>177</skillId> <!-- Leopold: Master -->
+				<skillId>177</skillId> <!-- Leopold (Physical) -->
 				<skillLevel>2</skillLevel>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>178</skillId> <!-- Leopold: Master -->
-				<skillLevel>2</skillLevel>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>179</skillId> <!-- Soul Bind -->
+				<skillId>178</skillId> <!-- Leopold (Magical) -->
 				<skillLevel>2</skillLevel>
 			</effect>
 			<effect name="CallSkill">
@@ -3830,12 +4091,14 @@
 		<abnormalType>PINCH</abnormalType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
+		<hitCancelTime>0.5</hitCancelTime>
 		<hitTime>1500</hitTime>
 		<itemConsumeCount>
 			<value fromLevel="1" toLevel="6">2</value>
 			<value fromLevel="7" toLevel="8">3</value>
 		</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
+		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">32</value>
 			<value level="2">46</value>
@@ -3864,11 +4127,6 @@
 		<conditions>
 			<condition name="OpNotAffectedBySkill">
 				<skillId>139</skillId> <!-- Guts -->
-			</condition>
-			<condition name="RemainHpPer">
-				<amount>60</amount>
-				<percentType>LESS</percentType>
-				<affectType>CASTER</affectType>
 			</condition>
 		</conditions>
 		<effects>
@@ -3957,16 +4215,26 @@
 				<accuracyAmount>8</accuracyAmount>
 				<accuracyMode>DIFF</accuracyMode>
 			</effect>
+			<effect name="TwoHandedBluntBonus">
+				<pAtkAmount>10</pAtkAmount>
+				<pAtkMode>PER</pAtkMode>
+				<accuracyAmount>8</accuracyAmount>
+				<accuracyMode>DIFF</accuracyMode>
+			</effect>
 		</effects>
 	</skill>
-	<skill id="177" toLevel="2" name="Leopold: Master">
+	<skill id="177" toLevel="2" name="Leopold">
+		<!-- Level 1: Attacks twice ignoring 25% of P. Def. Power 18,000. -->
+		<!-- Level 2: Attacks twice ignoring 25% of P. Def. Power 23,000. -->
 		<icon>
 			<value level="1">icon.s_leopold</value>
 			<value level="2">icon.s_leopold_master</value>
 		</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
+		<basicProperty>PHYSICAL</basicProperty>
 		<effectPoint>-2500</effectPoint>
+		<isMagic>0</isMagic>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
@@ -3975,6 +4243,7 @@
 				</power>
 				<pDefMod>0.75</pDefMod>
 				<repeatCount>2</repeatCount>
+				<criticalChance>15</criticalChance>
 			</effect>
 		</effects>
 	</skill>
@@ -3986,7 +4255,8 @@
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
 		<effectPoint>-2500</effectPoint>
-		<isMagic>1</isMagic><effects>
+		<isMagic>1</isMagic>
+		<effects>
 			<effect name="MagicalDamage">
 				<power>
 					<value level="1">420</value>
@@ -4007,9 +4277,13 @@
 		</abnormalTime>
 		<effectPoint>-2500</effectPoint>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic><effects>
-			<effect name="BlockEscape" />
+		<isMagic>1</isMagic>
+		<effects>
+			<effect name="BlockEscape" fromLevel="1" toLevel="1" />
 		</effects>
+		<pvpEffects>
+			<effect name="BlockEscape" fromLevel="2" toLevel="2" />
+		</pvpEffects>
 	</skill>
 	<skill id="181" toLevel="3" name="Revival">
 		<!-- Level 1: Recovers 100% of HP to the character. Can be used only if HP is 10% or lower. -->
@@ -4078,12 +4352,13 @@
 		<!-- Level 14: <font color="FFFF00">Soul Blade effect</font>. Increases dash range. Increases number of targets. <font color="FF8000"><Rush skill></font>. Rushes to the target. Makes 1 attack ignoring 10% of P. Def. Power 9800. With a 30% chance, triggers <font color="FFBB00">Sword Strike (additional hit)</font> (M. damage). Power 110. PvP: Attacks up to 3 targets. PvE: Attacks up to 3 targets. <font color="FFBB00">Lightning (additional hit)</font>. PvP: Applies Paralysis, decreases P./ M. Def. PvE: Decreases P./ M. Def. -->
 		<!-- Level 15: <font color="FFFF00">Soul Blade effect</font>. Increases dash range. Increases number of targets. <font color="FF8000"><Rush skill></font>. Rushes to the target. Makes 1 attack ignoring 10% of P. Def. Power 10,000. With a 30% chance, triggers <font color="FFBB00">Sword Strike (additional hit)</font> (M. damage). Power 114. PvP: Attacks up to 3 targets. PvE: Attacks up to 3 targets. <font color="FFBB00">Lightning (additional hit)</font>. PvP: Applies Paralysis, decreases P./ M. Def. PvE: Decreases P./ M. Def. -->
 		<icon>icon.s_fleche</icon>
-		<operateType>A1</operateType>
+		<operateType>DA1</operateType>
 		<targetType>ENEMY</targetType>
 		<affectLimit>3-0</affectLimit>
 		<affectObject>NOT_FRIEND</affectObject>
 		<affectRange>200</affectRange>
 		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>700</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>
@@ -4122,6 +4397,16 @@
 			<value level="15">90</value>
 		</mpConsume>
 		<reuseDelay>5000</reuseDelay>
+		<conditions>
+			<condition name="EquipWeapon">
+				<weaponType>
+					<item>RAPIER</item>
+				</weaponType>
+			</condition>
+			<condition name="OpCheckCastRange">
+				<distance>200</distance>
+			</condition>
+		</conditions>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
@@ -4141,16 +4426,67 @@
 					<value level="14">9800</value>
 					<value level="15">10000</value>
 				</power>
+				<criticalChance>15</criticalChance>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.9</pDefMod>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>89312</skillId> <!-- Sword Strike -->
-				<skillLevel>1</skillLevel>
+				<skillId>724</skillId> <!-- Activation - Flash Dash (Upgrade) (M. Damage) -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">11</value>
+					<value level="12">12</value>
+					<value level="13">13</value>
+					<value level="14">14</value>
+					<value level="15">15</value>
+				</skillLevel>
 				<chance>30</chance>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>89312</skillId> <!-- Sword Strike -->
-				<skillLevel>1</skillLevel>
+				<skillId>724</skillId> <!-- Activation - Flash Dash (Upgrade) (M. Damage) -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">11</value>
+					<value level="12">12</value>
+					<value level="13">13</value>
+					<value level="14">14</value>
+					<value level="15">15</value>
+				</skillLevel>
+				<chance>100</chance>
+				<isAffectedBySkillId>125</isAffectedBySkillId> <!-- Detect Vulnerability makes it guaranteed -->
+			</effect>
+			<effect name="CallSkill">
+				<skillId>89312</skillId> <!-- Sword Strike - Debuff (PvP/PvE) -->
+				<skillLevel>
+					<value fromLevel="1" toLevel="7">1</value>
+					<value fromLevel="8" toLevel="15">2</value>
+				</skillLevel>
+				<chance>30</chance>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>89312</skillId> <!-- Sword Strike - Debuff (PvP/PvE) -->
+				<skillLevel>
+					<value fromLevel="1" toLevel="7">1</value>
+					<value fromLevel="8" toLevel="15">2</value>
+				</skillLevel>
 				<chance>100</chance>
 				<isAffectedBySkillId>125</isAffectedBySkillId> <!-- Detect Vulnerability makes it guaranteed -->
 			</effect>
@@ -4467,7 +4803,6 @@
 				<pDefMod>0.95</pDefMod>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<criticalChance>15</criticalChance>
-				<overHit>true</overHit>
 			</effect>
 		</effects>
 	</skill>
@@ -4672,6 +5007,7 @@
 		<affectObject>NOT_FRIEND</affectObject>
 		<affectRange>200</affectRange>
 		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>400</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>
@@ -4700,6 +5036,13 @@
 			<value level="10">125</value>
 		</mpConsume>
 		<reuseDelay>8000</reuseDelay>
+		<conditions>
+			<condition name="EquipWeapon">
+				<weaponType>
+					<item>RAPIER</item>
+				</weaponType>
+			</condition>
+		</conditions>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
@@ -4715,6 +5058,56 @@
 					<value level="10">7980</value>
 				</power>
 				<pDefMod>0.85</pDefMod>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>728</skillId> <!-- Activation - Chain Lightning (Upgrade) (M. Damage) -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+				</skillLevel>
+				<chance>60</chance>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>728</skillId> <!-- Activation - Chain Lightning (Upgrade) (M. Damage) -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+				</skillLevel>
+				<chance>100</chance>
+				<isAffectedBySkillId>125</isAffectedBySkillId> <!-- Detect Vulnerability makes it guaranteed -->
+			</effect>
+			<effect name="CallSkill">
+				<skillId>89312</skillId> <!-- Sword Strike - Debuff (PvP/PvE) -->
+				<skillLevel>
+					<value fromLevel="1" toLevel="2">1</value>
+					<value fromLevel="3" toLevel="10">2</value>
+				</skillLevel>
+				<chance>60</chance>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>89312</skillId> <!-- Sword Strike - Debuff (PvP/PvE) -->
+				<skillLevel>
+					<value fromLevel="1" toLevel="2">1</value>
+					<value fromLevel="3" toLevel="10">2</value>
+				</skillLevel>
+				<chance>100</chance>
+				<isAffectedBySkillId>125</isAffectedBySkillId> <!-- Detect Vulnerability makes it guaranteed -->
 			</effect>
 		</effects>
 	</skill>

@@ -134,31 +134,31 @@
 		</effects>
 	</skill>
 	<skill id="89102" toLevel="25" name="Double Flash">
-		<!-- Level 1: Attacks the target twice. Power 400. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 2: Attacks the target twice. Power 474. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 3: Attacks the target twice. Power 562. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 4: Attacks the target twice. Power 985. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 5: Attacks the target twice. Power 1540. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 6: Attacks the target twice. Power 2080. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 7: Attacks the target twice. Power 3030. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 8: Attacks the target twice. Power 4380. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 9: Attacks the target twice. Power 4700. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 10: Attacks the target twice. Power 5020. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 11: Attacks the target twice. Power 5800. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 12: Attacks the target twice. Power 6201. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 13: Attacks the target twice. Power 6602. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 14: Attacks the target twice. Power 7004. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 15: Attacks the target twice. Power 7407. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 16: Attacks the target twice. Power 7809. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 17: Attacks the target twice. Power 8002. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 18: Attacks the target twice. Power 8205. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 19: Attacks the target twice. Power 8410. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 20: Attacks the target twice. Power 8630. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 21: Attacks the target twice. Power 8830. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 22: Attacks the target twice. Power 9030. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 23: Attacks the target twice. Power 9230. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 24: Attacks the target twice. Power 9430. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
-		<!-- Level 25: Attacks the target twice. Power 9630. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 1: Attacks the target twice. Power 400. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 2: Attacks the target twice. Power 474. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 3: Attacks the target twice. Power 562. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 4: Attacks the target twice. Power 985. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 5: Attacks the target twice. Power 1540. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 6: Attacks the target twice. Power 2080. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 7: Attacks the target twice. Power 3030. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 8: Attacks the target twice. Power 4380. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 9: Attacks the target twice. Power 4700. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 10: Attacks the target twice. Power 5020. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 11: Attacks the target twice. Power 5800. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 12: Attacks the target twice. Power 6201. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 13: Attacks the target twice. Power 6602. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 14: Attacks the target twice. Power 7004. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 15: Attacks the target twice. Power 7407. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 16: Attacks the target twice. Power 7809. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 17: Attacks the target twice. Power 8002. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 18: Attacks the target twice. Power 8205. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 19: Attacks the target twice. Power 8410. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 20: Attacks the target twice. Power 8630. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 21: Attacks the target twice. Power 8830. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 22: Attacks the target twice. Power 9030. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 23: Attacks the target twice. Power 9230. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 24: Attacks the target twice. Power 9430. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
+		<!-- Level 25: Attacks the target twice. Power 9630. Ignores Shield Defense. Ignores 15% of defense. <font color="B39E7B">If Double Flash is used,</font> deals an additional hit. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional hit -->
 		<icon>icon.s_crow_slash</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -495,7 +495,7 @@
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.9</pDefMod>
 				<criticalChance>15</criticalChance>
-			</effect>
+			</effect>			
 		</effects>
 	</skill>
 	<skill id="89114" toLevel="6" name="Pursuit">
@@ -684,7 +684,7 @@
 		<!-- Level 1: Atk. Spd. +10%. Speed +25 -->
 		<!-- Level 2: Atk. Spd. +15%. Speed +30 -->
 		<!-- Level 3: Atk. Spd. +20%. Speed +40 -->
-		<!-- Level 4: P. Atk. +500. Atk. Spd. +25%. Speed +45 -->
+		<!-- Level 4: Atk. Spd. +25%. Speed +45 -->
 		<icon>icon.s_crow_fire</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -827,12 +827,12 @@
 	<skill id="89123" toLevel="2" name="Take Life">
 		<!-- Level 1: Attacks the target twice. Power 7850. Ignores Shield Defense. Ignores 20% of the target's defense. -->
 		<!-- Level 2: Attacks the target twice. Power 9260. Ignores Shield Defense. Ignores 20% of the target's defense. -->
-		<!-- Level 1 - SubLevel 1001: Attacks the target twice. Power <font color="C270F6">8635</font>. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="C270F6"><Enchant effect>. Increases the skill's power.</font> -->
+		<!-- Level 1 - SubLevel 1001: Attacks the target twice. Power <font color="C270F6">8635</font>. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="C270F6"><Enchant effect>. Increases Skill Power.</font> -->
 		<!-- Level 1 - SubLevel 1002: Attacks the target <font color="C270F6">thrice</font>. Power 8635. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="C270F6"><Enchant effect>. Increases number of attacks.</font> -->
-		<!-- Level 1 - SubLevel 1003: <font color="C270F6"><Knockdown skill></font>. Attacks the target thrice. Power <font color="C270F6">9930</font>. <font color="C270F6">Knocks the target down.</font>. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="C270F6"><Enchant effect>. Increases the skill's power. Adds Knockdown.</font> -->
-		<!-- Level 2 - SubLevel 1001: Attacks the target twice. Power <font color="C270F6">10,180</font>. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="C270F6"><Enchant effect>. Increases the skill's power.</font> -->
+		<!-- Level 1 - SubLevel 1003: <font color="C270F6"><Knockdown skill></font>. Attacks the target thrice. Power <font color="C270F6">9930</font>. <font color="C270F6">Knocks the target down.</font>. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="C270F6"><Enchant Effect>. Increases Skill Power. Adds Knockdown.</font> -->
+		<!-- Level 2 - SubLevel 1001: Attacks the target twice. Power <font color="C270F6">10,180</font>. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="C270F6"><Enchant effect>. Increases Skill Power.</font> -->
 		<!-- Level 2 - SubLevel 1002: Attacks the target <font color="C270F6">thrice</font>. Power 10,180. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="C270F6"><Enchant effect>. Increases number of attacks.</font> -->
-		<!-- Level 2 - SubLevel 1003: <font color="C270F6"><Knockdown skill></font>. Attacks the target thrice. Power <font color="C270F6">11,700</font>. <font color="C270F6">Knocks the target down.</font>. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="C270F6"><Enchant effect>. Increases the skill's power. Adds Knockdown.</font> -->
+		<!-- Level 2 - SubLevel 1003: <font color="C270F6"><Knockdown skill></font>. Attacks the target thrice. Power <font color="C270F6">11,700</font>. <font color="C270F6">Knocks the target down.</font>. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="C270F6"><Enchant Effect>. Increases Skill Power. Adds Knockdown.</font> -->
 		<icon>icon.s_crow_strong_slash</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -925,13 +925,8 @@
 		<!-- Level 25: Attacks the target twice. Power 9630. Ignores Shield Defense. Ignores 15% of the target's defense. When using the skill, triggers <font color="F05650">Transcendent Battojutsu</font> with a certain chance. The skill can only be used in transcendent instance zones. -->
 		<icon>icon.s_crow_slash</icon>
 		<operateType>A1</operateType>
-		<basicProperty>PHYSICAL</basicProperty>
-		<isMagic>0</isMagic>
 		<castRange>250</castRange>
-		<effectRange>400</effectRange>
-		<hitTime>750</hitTime>
 		<coolTime>250</coolTime>
-		<reuseDelay>1000</reuseDelay>
 		<effectPoint>
 			<value level="1">-100</value>
 			<value level="2">-200</value>
@@ -959,6 +954,7 @@
 			<value level="24">-940</value>
 			<value level="25">-950</value>
 		</effectPoint>
+		<hitTime>750</hitTime>
 		<mpConsume>
 			<value level="1">10</value>
 			<value level="2">20</value>
@@ -986,84 +982,7 @@
 			<value level="24">61</value>
 			<value level="25">62</value>
 		</mpConsume>
-		<affectRange>300</affectRange>
-		<affectLimit>5-12</affectLimit>
-		<targetType>ENEMY</targetType>
-		<affectScope>RANGE</affectScope>
-		<affectObject>NOT_FRIEND</affectObject>
-		<conditions>
-			<condition name="EquipWeapon">
-				<weaponType>
-					<item>SWORD</item>
-				</weaponType>
-			</condition>
-		</conditions>
-		<effects>
-			<effect name="PhysicalDamage">
-				<power>
-					<value level="1">400</value>
-					<value level="2">474</value>
-					<value level="3">562</value>
-					<value level="4">985</value>
-					<value level="5">1540</value>
-					<value level="6">2080</value>
-					<value level="7">3030</value>
-					<value level="8">4380</value>
-					<value level="9">4700</value>
-					<value level="10">5020</value>
-					<value level="11">5800</value>
-					<value level="12">6201</value>
-					<value level="13">6602</value>
-					<value level="14">7004</value>
-					<value level="15">7407</value>
-					<value level="16">7809</value>
-					<value level="17">8002</value>
-					<value level="18">8205</value>
-					<value level="19">8410</value>
-					<value level="20">8630</value>
-					<value level="21">8830</value>
-					<value level="22">9030</value>
-					<value level="23">9230</value>
-					<value level="24">9430</value>
-					<value level="25">9630</value>
-				</power>
-				<criticalChance>15</criticalChance>
-				<ignoreShieldDefence>true</ignoreShieldDefence>
-				<pDefMod>0.85</pDefMod>
-				<repeatCount>2</repeatCount>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>89212</skillId> <!-- Transcendent Battojutsu -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
-					<value level="4">4</value>
-					<value level="5">5</value>
-					<value level="6">6</value>
-					<value level="7">7</value>
-					<value level="8">8</value>
-					<value level="9">9</value>
-					<value level="10">10</value>
-					<value level="11">11</value>
-					<value level="12">12</value>
-					<value level="13">13</value>
-					<value level="14">14</value>
-					<value level="15">15</value>
-					<value level="16">16</value>
-					<value level="17">17</value>
-					<value level="18">18</value>
-					<value level="19">19</value>
-					<value level="20">20</value>
-					<value level="21">21</value>
-					<value level="22">22</value>
-					<value level="23">23</value>
-					<value level="24">24</value>
-					<value level="25">25</value>
-				</skillLevel>
-				<chance>10</chance>
-			</effect>
-		</effects>
+		<reuseDelay>1000</reuseDelay>
 	</skill>
 	<skill id="89125" toLevel="12" name="Maneuver">
 		<!-- Level 1: <Rush skill>. Attacks the enemy. Power 6200. Ignores Shield Defense. Ignores 10% of the target's defense. <font color="B39E7B">On using the skill,</font> applies <font color="FFFFFF">Rush Jump</font> on the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10 -->
@@ -1163,7 +1082,7 @@
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.9</pDefMod>
 				<criticalChance>15</criticalChance>
-			</effect>
+			</effect>			
 		</effects>
 	</skill>
 	<skill id="89126" toLevel="12" name="Maneuver">
@@ -1186,18 +1105,18 @@
 		</effectPoint>
 	</skill>
 	<skill id="89127" toLevel="12" name="Clever Maneuver">
-		<!-- Level 1: <Rush skill>. Charges to the target and attacks them twice. Power 6200. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +10%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 50%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
-		<!-- Level 2: <Rush skill>. Charges to the target and attacks them twice. Power 6600. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +10%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 50%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
-		<!-- Level 3: <Rush skill>. Charges to the target and attacks them twice. Power 6940. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +10%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 50%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
-		<!-- Level 4: <Rush skill>. Charges to the target and attacks them twice. Power 7600. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +10%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 50%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
-		<!-- Level 5: <Rush skill>. Charges to the target and attacks them twice. Power 7900. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +10%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 50%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
-		<!-- Level 6: <Rush skill>. Charges to the target and attacks them twice. Power 8300. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +10%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 50%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
-		<!-- Level 7: <Rush skill>. Charges to the target and attacks them twice. Power 8500. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +10%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 50%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
-		<!-- Level 8: <Rush skill>. Charges to the target and attacks them twice. Power 8700. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +10%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 50%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
-		<!-- Level 9: <Rush skill>. Charges to the target and attacks them twice. Power 8900. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +10%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 50%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
-		<!-- Level 10: <Rush skill>. Charges to the target and attacks them twice. Power 9100. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +10%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 50%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
-		<!-- Level 11: <Rush skill>. Charges to the target and attacks them twice. Power 9300. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +10%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 50%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
-		<!-- Level 12: <Rush skill>. Charges to the target and attacks them twice. Power 9500. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +10%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 50%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
+		<!-- Level 1: <Rush skill>. Charges to the target and attacks them. Power 6200. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +5%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 30%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
+		<!-- Level 2: <Rush skill>. Charges to the target and attacks them. Power 6600. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +5%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 30%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
+		<!-- Level 3: <Rush skill>. Charges to the target and attacks them. Power 6940. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +5%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 30%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
+		<!-- Level 4: <Rush skill>. Charges to the target and attacks them. Power 7600. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +5%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 30%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
+		<!-- Level 5: <Rush skill>. Charges to the target and attacks them. Power 7900. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +5%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 30%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
+		<!-- Level 6: <Rush skill>. Charges to the target and attacks them. Power 8300. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +5%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 30%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
+		<!-- Level 7: <Rush skill>. Charges to the target and attacks them. Power 8500. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +5%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 30%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
+		<!-- Level 8: <Rush skill>. Charges to the target and attacks them. Power 8700. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +5%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 30%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
+		<!-- Level 9: <Rush skill>. Charges to the target and attacks them. Power 8900. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +5%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 30%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
+		<!-- Level 10: <Rush skill>. Charges to the target and attacks them. Power 9100. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +5%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 30%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
+		<!-- Level 11: <Rush skill>. Charges to the target and attacks them. Power 9300. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +5%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 30%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
+		<!-- Level 12: <Rush skill>. Charges to the target and attacks them. Power 9500. Applies one of the following effects based on the selected target: <font color="FFFFFF">Rush Jump/ Close Fight/ Furious Chase</font>. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">If the target is an NPC/ Guardian/ monster/ servitor:</font>. Applies <font color="FFFFFF">Rush Jump</font> to the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10. <font color="B39E7B">If the target is a melee class:</font>. Applies <font color="FFFFFF">Close Fight</font> to the caster (duration: 4 sec.). Atk. Spd. +90. Speed +30. Fist Weapon Resistance +5%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 30%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst. <font color="B39E7B">If the target is a ranged class:</font>. Applies <font color="FFFFFF">Furious Chase</font> to the caster (duration: 4 sec.). Atk. Spd. +180. Speed +60. P. Accuracy +20 -->
 		<icon>icon.s_crow_rush</icon>
 		<operateType>DA1</operateType>
 		<targetType>ENEMY</targetType>
@@ -1277,7 +1196,7 @@
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.9</pDefMod>
 				<criticalChance>15</criticalChance>
-			</effect>
+			</effect>			
 		</effects>
 	</skill>
 	<skill id="89128" toLevel="12" name="Clever Maneuver">
@@ -1410,7 +1329,7 @@
 		</effectPoint>
 	</skill>
 	<skill id="89133" toLevel="1" name="Close Fight">
-		<!-- Atk. Spd. +90. Speed +30. Fist Weapon Resistance +10%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 50%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst -->
+		<!-- Atk. Spd. +90. Speed +30. Fist Weapon Resistance +5%. When hit, removes the following P./ M. Def.-decreasing debuffs. Removal rate: 30%. - Murder Attempt. - Hellfire. - Elemental Dust. - Claw Mark. - Piercing Claw. - Defense Crush. - Bone Prison. - Mass Armor Crush. - Armor Crush. - Shocking Burst -->
 		<icon>icon.s_crow_rush</icon>
 		<operateType>A1</operateType>
 	</skill>
@@ -1435,7 +1354,7 @@
 		<isDebuff>true</isDebuff>
 		<lvlBonusRate>3</lvlBonusRate>
 		<magicLevel>90</magicLevel>
-		<trait>KNOCKBACK</trait>
+		<trait>KNOCKDOWN</trait>
 		<effects>
 			<effect name="KnockBack">
 				<distance>100</distance>
@@ -1443,13 +1362,19 @@
 				<knockDown>true</knockDown>
 			</effect>
 			<effect name="BlockActions" />
+			<effect name="DefenceTrait">
+				<DERANGEMENT>100</DERANGEMENT>
+				<SLEEP>100</SLEEP>
+				<HOLD>100</HOLD>
+				<SHOCK>100</SHOCK>
+			</effect>
 		</effects>
 	</skill>
 	<skill id="89136" toLevel="4" name="Atsumori">
-		<!-- Level 1: Max HP +10% (momentarily recovers bonus HP). MP Recovery Rate +5. P. Atk. +5%. P. Skill MP Consumption -10% -->
-		<!-- Level 2: Max HP +15% (momentarily recovers bonus HP). MP Recovery Rate +5. P. Atk. +8%. P. Atk. +300. P. Skill MP Consumption -15%. P. Skill Cooldown -1%. <font color="B39E7B">When hit,</font> removes Fear (removal rate: 20%). -->
-		<!-- Level 3: Max HP +20% (momentarily recovers bonus HP). MP Recovery Rate +5. P. Atk. +12%. P. Atk. +600. P. Skill MP Consumption -15%. P. Skill Cooldown -2%. <font color="B39E7B">When hit,</font> removes Fear (removal rate: 20%). -->
-		<!-- Level 4: Max HP +30% (momentarily recovers bonus HP). MP Recovery Rate +5. P. Atk. +15%. P. Atk. +1000. P. Skill MP Consumption -15%. P. Skill Cooldown -3%. <font color="B39E7B">When hit,</font> removes Fear (removal rate: 20%). -->
+		<!-- Level 1: Max HP +10% (momentarily recovers bonus HP). P. Atk. +5%. P. Skill MP Consumption -10% -->
+		<!-- Level 2: Max HP +15% (momentarily recovers bonus HP). P. Atk. +8%. P. Atk. +300. P. Skill MP Consumption -15%. P. Skill Cooldown -1%. <font color="B39E7B">When hit,</font> removes Fear (removal rate: 20%). -->
+		<!-- Level 3: Max HP +20% (momentarily recovers bonus HP). P. Atk. +12%. P. Atk. +600. P. Skill MP Consumption -15%. P. Skill Cooldown -2%. <font color="B39E7B">When hit,</font> removes Fear (removal rate: 20%). -->
+		<!-- Level 4: Max HP +30% (momentarily recovers bonus HP). P. Atk. +15%. P. Atk. +1000. P. Skill MP Consumption -15%. P. Skill Cooldown -3%. <font color="B39E7B">When hit,</font> removes Fear (removal rate: 20%). -->
 		<icon>icon.s_crow_atsumori</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -1525,7 +1450,7 @@
 				<attackerType>Creature</attackerType>
 				<chance>20</chance>
 				<targetType>SELF</targetType>
-				<skillId>89150</skillId> <!-- Removes Fear. -->
+				<skillId>89150</skillId> <!-- Removes Fear -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
@@ -1611,14 +1536,14 @@
 		</effects>
 	</skill>
 	<skill id="89139" toLevel="8" name="Disastrous Shriek">
-		<!-- Level 1: <Knockdown skill>. Attacks the target and nearby enemies once knocking them down. Power 2731. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="B39E7B">On using Twist/ Full Twist,</font> <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
-		<!-- Level 2: <Knockdown skill>. Attacks the target and nearby enemies once knocking them down. Power 3035. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="B39E7B">On using Twist/ Full Twist,</font> <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
-		<!-- Level 3: <Knockdown skill>. Attacks the target and nearby enemies once knocking them down. Power 3518. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="B39E7B">On using Twist/ Full Twist,</font> <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
-		<!-- Level 4: <Knockdown skill>. Attacks the target and nearby enemies once knocking them down. Power 3830. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="B39E7B">On using Twist/ Full Twist,</font> <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
-		<!-- Level 5: <Knockdown skill>. Attacks the target and nearby enemies once knocking them down. Power 5154. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="B39E7B">On using Twist/ Full Twist,</font> <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
-		<!-- Level 6: <Knockdown skill>. Attacks the target and nearby enemies once knocking them down. Power 5412. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="B39E7B">On using Twist/ Full Twist,</font> <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
-		<!-- Level 7: <Knockdown skill>. Attacks the target and nearby enemies once knocking them down. Power 5683. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="B39E7B">On using Twist/ Full Twist,</font> <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
-		<!-- Level 8: <Knockdown skill>. Attacks the target and nearby enemies once knocking them down. Power 5967. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="B39E7B">On using Twist/ Full Twist,</font> <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 1: <Knockdown skill>. Attacks the target and nearby enemies once, knocks down. Power 2731. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="B39E7B">After use of Twist/ Full Twist</font>. When <font color="FFFFFF">Disastrous Shriek</font> is used adds +1 attack. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 2: <Knockdown skill>. Attacks the target and nearby enemies once, knocks down. Power 3035. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="B39E7B">After use of Twist/ Full Twist</font>. When <font color="FFFFFF">Disastrous Shriek</font> is used adds +1 attack. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 3: <Knockdown skill>. Attacks the target and nearby enemies once, knocks down. Power 3518. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="B39E7B">After use of Twist/ Full Twist</font>. When <font color="FFFFFF">Disastrous Shriek</font> is used adds +1 attack. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 4: <Knockdown skill>. Attacks the target and nearby enemies once, knocks down. Power 3830. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="B39E7B">After use of Twist/ Full Twist</font>. When <font color="FFFFFF">Disastrous Shriek</font> is used adds +1 attack. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 5: <Knockdown skill>. Attacks the target and nearby enemies once, knocks down. Power 5154. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="B39E7B">After use of Twist/ Full Twist</font>. When <font color="FFFFFF">Disastrous Shriek</font> is used adds +1 attack. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 6: <Knockdown skill>. Attacks the target and nearby enemies once, knocks down. Power 5412. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="B39E7B">After use of Twist/ Full Twist</font>. When <font color="FFFFFF">Disastrous Shriek</font> is used adds +1 attack. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 7: <Knockdown skill>. Attacks the target and nearby enemies once, knocks down. Power 5683. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="B39E7B">After use of Twist/ Full Twist</font>. When <font color="FFFFFF">Disastrous Shriek</font> is used adds +1 attack. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 8: <Knockdown skill>. Attacks the target and nearby enemies once, knocks down. Power 5967. Ignores Shield Defense. Ignores 20% of the target's defense. <font color="B39E7B">After use of Twist/ Full Twist</font>. When <font color="FFFFFF">Disastrous Shriek</font> is used adds +1 attack. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
 		<icon>icon.s_crow_reverse_strike</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -1726,7 +1651,7 @@
 			<value level="7">81</value>
 			<value level="8">84</value>
 		</magicLevel>
-		<trait>KNOCKBACK</trait>
+		<trait>KNOCKDOWN</trait>
 		<effects>
 			<effect name="KnockBack">
 				<distance>100</distance>
@@ -1734,6 +1659,12 @@
 				<knockDown>true</knockDown>
 			</effect>
 			<effect name="BlockActions" />
+			<effect name="DefenceTrait">
+				<DERANGEMENT>100</DERANGEMENT>
+				<SLEEP>100</SLEEP>
+				<HOLD>100</HOLD>
+				<SHOCK>100</SHOCK>
+			</effect>
 		</effects>
 	</skill>
 	<skill id="89141" toLevel="3" name="Returned Life - Rate">
@@ -1788,10 +1719,10 @@
 		</effects>
 	</skill>
 	<skill id="89143" toLevel="4" name="Twist">
-		<!-- Level 1: Attacks the enemies twice. Power 5101. Ignores Shield Defense. Ignores 10% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 2 targets. PvE: Attacks up to 2 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
-		<!-- Level 2: Attacks the enemies twice. Power 5668. Ignores Shield Defense. Ignores 10% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 2 targets. PvE: Attacks up to 2 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
-		<!-- Level 3: Attacks the enemies twice. Power 6298. Ignores Shield Defense. Ignores 10% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 2 targets. PvE: Attacks up to 2 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
-		<!-- Level 4: Attacks the enemies twice. Power 6998. Ignores Shield Defense. Ignores 10% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 2 targets. PvE: Attacks up to 2 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
+		<!-- Level 1: Attacks the enemies twice. Power 5101. Ignores Shield Defense. Ignores 10% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 2 targets. PvE: Attacks up to 2 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
+		<!-- Level 2: Attacks the enemies twice. Power 5668. Ignores Shield Defense. Ignores 10% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 2 targets. PvE: Attacks up to 2 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
+		<!-- Level 3: Attacks the enemies twice. Power 6298. Ignores Shield Defense. Ignores 10% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 2 targets. PvE: Attacks up to 2 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
+		<!-- Level 4: Attacks the enemies twice. Power 6998. Ignores Shield Defense. Ignores 10% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 2 targets. PvE: Attacks up to 2 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
 		<icon>icon.s_crow_range_basic</icon>
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
@@ -1856,10 +1787,10 @@
 		</effects>
 	</skill>
 	<skill id="89144" toLevel="4" name="Full Twist">
-		<!-- Level 1: <font color="B39E7B">Fundamental Teaching Lv. 1 effect</font>. Attacks nearby enemies twice. Power 5101. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
-		<!-- Level 2: <font color="B39E7B">Fundamental Teaching Lv. 1 effect</font>. Attacks nearby enemies twice. Power 5668. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
-		<!-- Level 3: <font color="B39E7B">Fundamental Teaching Lv. 1 effect</font>. Attacks nearby enemies twice. Power 6298. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
-		<!-- Level 4: <font color="B39E7B">Fundamental Teaching Lv. 1 effect</font>. Attacks nearby enemies twice. Power 6998. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
+		<!-- Level 1: <font color="B39E7B">While Fundamental Teaching Lv. 1 is active.</font>. Attacks the enemies twice. Power 5101. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
+		<!-- Level 2: <font color="B39E7B">While Fundamental Teaching Lv. 1 is active.</font>. Attacks the enemies twice. Power 5668. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
+		<!-- Level 3: <font color="B39E7B">While Fundamental Teaching Lv. 1 is active.</font>. Attacks the enemies twice. Power 6298. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
+		<!-- Level 4: <font color="B39E7B">While Fundamental Teaching Lv. 1 is active.</font>. Attacks the enemies twice. Power 6998. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
 		<icon>icon.s_crow_range_replace</icon>
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
@@ -1924,10 +1855,10 @@
 		</effects>
 	</skill>
 	<skill id="89145" toLevel="4" name="Full Twist">
-		<!-- Level 1: <font color="B39E7B">Fundamental Teaching Lv. 2 effect</font>. Attacks nearby enemies twice. Power 5101. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
-		<!-- Level 2: <font color="B39E7B">Fundamental Teaching Lv. 2 effect</font>. Attacks nearby enemies twice. Power 5668. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
-		<!-- Level 3: <font color="B39E7B">Fundamental Teaching Lv. 2 effect</font>. Attacks nearby enemies twice. Power 6298. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
-		<!-- Level 4: <font color="B39E7B">Fundamental Teaching Lv. 2 effect</font>. Attacks nearby enemies twice. Power 6998. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
+		<!-- Level 1: <font color="B39E7B">While Fundamental Teaching Lv. 2 is active.</font>. Attacks the enemies twice. Power 5101. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
+		<!-- Level 2: <font color="B39E7B">While Fundamental Teaching Lv. 2 is active.</font>. Attacks the enemies twice. Power 5668. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
+		<!-- Level 3: <font color="B39E7B">While Fundamental Teaching Lv. 2 is active.</font>. Attacks the enemies twice. Power 6298. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
+		<!-- Level 4: <font color="B39E7B">While Fundamental Teaching Lv. 2 is active.</font>. Attacks the enemies twice. Power 6998. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
 		<icon>icon.s_crow_range_replace</icon>
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
@@ -1992,10 +1923,10 @@
 		</effects>
 	</skill>
 	<skill id="89146" toLevel="4" name="Full Twist">
-		<!-- Level 1: <font color="B39E7B">Fundamental Teaching Lv. 3 effect</font>. Attacks nearby enemies twice. Power 5101. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
-		<!-- Level 2: <font color="B39E7B">Fundamental Teaching Lv. 3 effect</font>. Attacks nearby enemies twice. Power 5668. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
-		<!-- Level 3: <font color="B39E7B">Fundamental Teaching Lv. 3 effect</font>. Attacks nearby enemies twice. Power 6298. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
-		<!-- Level 4: <font color="B39E7B">Fundamental Teaching Lv. 3 effect</font>. Attacks nearby enemies twice. Power 6998. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
+		<!-- Level 1: <font color="B39E7B">While Fundamental Teaching Lv. 3 is active.</font>. Attacks the enemies twice. Power 5101. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
+		<!-- Level 2: <font color="B39E7B">While Fundamental Teaching Lv. 3 is active.</font>. Attacks the enemies twice. Power 5668. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
+		<!-- Level 3: <font color="B39E7B">While Fundamental Teaching Lv. 3 is active.</font>. Attacks the enemies twice. Power 6298. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
+		<!-- Level 4: <font color="B39E7B">While Fundamental Teaching Lv. 3 is active.</font>. Attacks the enemies twice. Power 6998. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
 		<icon>icon.s_crow_range_replace</icon>
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
@@ -2060,10 +1991,10 @@
 		</effects>
 	</skill>
 	<skill id="89147" toLevel="4" name="Full Twist">
-		<!-- Level 1: <font color="B39E7B">Fundamental Teaching Lv. 4 effect</font>. Attacks nearby enemies twice. Power 5101. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 10 targets. PvE: Attacks up to 10 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
-		<!-- Level 2: <font color="B39E7B">Fundamental Teaching Lv. 4 effect</font>. Attacks nearby enemies twice. Power 5668. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 10 targets. PvE: Attacks up to 10 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
-		<!-- Level 3: <font color="B39E7B">Fundamental Teaching Lv. 4 effect</font>. Attacks nearby enemies twice. Power 6298. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 10 targets. PvE: Attacks up to 10 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
-		<!-- Level 4: <font color="B39E7B">Fundamental Teaching Lv. 4 effect</font>. Attacks nearby enemies twice. Power 6998. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 10 targets. PvE: Attacks up to 10 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
+		<!-- Level 1: <font color="B39E7B">While Fundamental Teaching Lv. 4 is active.</font>. Attacks the enemies twice. Power 5101. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 10 targets. PvE: Attacks up to 10 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
+		<!-- Level 2: <font color="B39E7B">While Fundamental Teaching Lv. 4 is active.</font>. Attacks the enemies twice. Power 5668. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 10 targets. PvE: Attacks up to 10 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
+		<!-- Level 3: <font color="B39E7B">While Fundamental Teaching Lv. 4 is active.</font>. Attacks the enemies twice. Power 6298. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 10 targets. PvE: Attacks up to 10 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
+		<!-- Level 4: <font color="B39E7B">While Fundamental Teaching Lv. 4 is active.</font>. Attacks the enemies twice. Power 6998. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 10 targets. PvE: Attacks up to 10 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
 		<icon>icon.s_crow_range_replace</icon>
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
@@ -2128,10 +2059,10 @@
 		</effects>
 	</skill>
 	<skill id="89148" toLevel="4" name="Full Twist">
-		<!-- Level 1: <font color="B39E7B">Fundamental Teaching Lv. 5 effect</font>. Attacks nearby enemies twice. Power 5101. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 12 targets. PvE: Attacks up to 12 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
-		<!-- Level 2: <font color="B39E7B">Fundamental Teaching Lv. 5 effect</font>. Attacks nearby enemies twice. Power 5668. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 12 targets. PvE: Attacks up to 12 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
-		<!-- Level 3: <font color="B39E7B">Fundamental Teaching Lv. 5 effect</font>. Attacks nearby enemies twice. Power 6298. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 12 targets. PvE: Attacks up to 12 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
-		<!-- Level 4: <font color="B39E7B">Fundamental Teaching Lv. 5 effect</font>. Attacks nearby enemies twice. Power 6998. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 12 targets. PvE: Attacks up to 12 targets. <font color="FFFFFF">Weakness Detection's</font> duration: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">On using Twist/ Full Twist:</font>. <font color="FFFFFF">Disastrous Shriek's</font> number of attacks +1 -->
+		<!-- Level 1: <font color="B39E7B">While Fundamental Teaching Lv. 5 is active.</font>. Attacks the enemies twice. Power 5101. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 12 targets. PvE: Attacks up to 12 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
+		<!-- Level 2: <font color="B39E7B">While Fundamental Teaching Lv. 5 is active.</font>. Attacks the enemies twice. Power 5668. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 12 targets. PvE: Attacks up to 12 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
+		<!-- Level 3: <font color="B39E7B">While Fundamental Teaching Lv. 5 is active.</font>. Attacks the enemies twice. Power 6298. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 12 targets. PvE: Attacks up to 12 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
+		<!-- Level 4: <font color="B39E7B">While Fundamental Teaching Lv. 5 is active.</font>. Attacks the enemies twice. Power 6998. Ignores Shield Defense. Ignores 15% of the target's defense. Applies <font color="FFFFFF">Weakness Detection</font> to the target. PvP: Attacks up to 12 targets. PvE: Attacks up to 12 targets. Duration of <font color="FFFFFF">Weakness Detection</font>: 8 sec. Received P. Skill Critical Rate +20%. Received P. Skill Critical Damage +15%. Knockback/ Knockdown Resistance -30%. <font color="B39E7B">After using Twist/ Full Twist</font>. Number of attacks for <font color="FFFFFF">Disastrous Shriek</font> +1. -->
 		<icon>icon.s_crow_range_replace</icon>
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
@@ -2208,10 +2139,10 @@
 		</effects>
 	</skill>
 	<skill id="89151" toLevel="4" name="Crippling Strike">
-		<!-- Level 1: <font color="B39E7B">PvP effect</font>. Deals P. damage to the target. Power 5740. With a certain chance, applies <font color="FFFFFF">Weapon Break</font> on the target. Ignores Shield Defense. Ignores 25% of the target's defense. <font color="FFFFFF">Weapon Break</font>. The target's weapon loses all its properties and is automatically removed from its slot. Weapon repair fee: Spirit Ore (100 pcs.). (Does not include the armor repair fee.). The skill can only be used on <font color="FF0000">a mutually hostile character</font>. <font color="B39E7B">PvE effect</font>. Attacks the target twice dealing P. damage. Power 5740. Ignores Shield Defense. Ignores 25% of the target's defense. -->
-		<!-- Level 2: <font color="B39E7B">PvP effect</font>. Deals P. damage to the target. Power 6487. With a certain chance, applies <font color="FFFFFF">Weapon Break</font> on the target. Ignores Shield Defense. Ignores 25% of the target's defense. <font color="FFFFFF">Weapon Break</font>. The target's weapon loses all its properties and is automatically removed from its slot. Weapon repair fee: Spirit Ore (100 pcs.). (Does not include the armor repair fee.). The skill can only be used on <font color="FF0000">a mutually hostile character</font>. <font color="B39E7B">PvE effect</font>. Attacks the target twice dealing P. damage. Power 6487. Ignores Shield Defense. Ignores 25% of the target's defense. -->
-		<!-- Level 3: <font color="B39E7B">PvP effect</font>. Deals P. damage to the target. Power 8110. With a certain chance, applies <font color="FFFFFF">Weapon Break</font> on the target. Ignores Shield Defense. Ignores 25% of the target's defense. <font color="FFFFFF">Weapon Break</font>. The target's weapon loses all its properties and is automatically removed from its slot. Weapon repair fee: Spirit Ore (100 pcs.). (Does not include the armor repair fee.). The skill can only be used on <font color="FF0000">a mutually hostile character</font>. <font color="B39E7B">PvE effect</font>. Attacks the target twice dealing P. damage. Power 8110. Ignores Shield Defense. Ignores 25% of the target's defense. -->
-		<!-- Level 4: <font color="B39E7B">PvP effect</font>. Deals P. damage to the target. Power 10,317. With a certain chance, applies <font color="FFFFFF">Weapon Break</font> on the target. Ignores Shield Defense. Ignores 25% of the target's defense. <font color="FFFFFF">Weapon Break</font>. The target's weapon loses all its properties and is automatically removed from its slot. Weapon repair fee: Spirit Ore (100 pcs.). (Does not include the armor repair fee.). The skill can only be used on <font color="FF0000">a mutually hostile character</font>. <font color="B39E7B">PvE effect</font>. Attacks the target twice dealing P. damage. Power 10,317. Ignores Shield Defense. Ignores 25% of the target's defense. -->
+		<!-- Level 1: <font color="B39E7B">PvP effect</font>. Deals P. damage to the target. Power 5740. With a certain chance, applies <font color="FFFFFF">Weapon Break</font> to the target. Ignores Shield Defense. Ignores 25% of the target's defense. <font color="FFFFFF">Weapon Break</font>. The target's weapon loses all its properties, as if not equipped. Weapon repair fee: Spirit Ore (100 pcs.). (Does not include the armor repair fee.). The skill can only be used against <font color="FF0000">a hostile target</font>. <font color="B39E7B">PvE effect</font>. Attacks the target twice dealing P. damage. Power 5740. Ignores Shield Defense. Ignores 25% of the target's defense. -->
+		<!-- Level 2: <font color="B39E7B">PvP effect</font>. Deals P. damage to the target. Power 6487. With a certain chance, applies <font color="FFFFFF">Weapon Break</font> to the target. Ignores Shield Defense. Ignores 25% of the target's defense. <font color="FFFFFF">Weapon Break</font>. The target's weapon loses all its properties, as if not equipped. Weapon repair fee: Spirit Ore (100 pcs.). (Does not include the armor repair fee.). The skill can only be used against <font color="FF0000">a hostile target</font>. <font color="B39E7B">PvE effect</font>. Attacks the target twice dealing P. damage. Power 6487. Ignores Shield Defense. Ignores 25% of the target's defense. -->
+		<!-- Level 3: <font color="B39E7B">PvP effect</font>. Deals P. damage to the target. Power 8110. With a certain chance, applies <font color="FFFFFF">Weapon Break</font> to the target. Ignores Shield Defense. Ignores 25% of the target's defense. <font color="FFFFFF">Weapon Break</font>. The target's weapon loses all its properties, as if not equipped. Weapon repair fee: Spirit Ore (100 pcs.). (Does not include the armor repair fee.). The skill can only be used against <font color="FF0000">a hostile target</font>. <font color="B39E7B">PvE effect</font>. Attacks the target twice dealing P. damage. Power 8110. Ignores Shield Defense. Ignores 25% of the target's defense. -->
+		<!-- Level 4: <font color="B39E7B">PvP effect</font>. Deals P. damage to the target. Power 10,317. With a certain chance, applies <font color="FFFFFF">Weapon Break</font> to the target. Ignores Shield Defense. Ignores 25% of the target's defense. <font color="FFFFFF">Weapon Break</font>. The target's weapon loses all its properties, as if not equipped. Weapon repair fee: Spirit Ore (100 pcs.). (Does not include the armor repair fee.). The skill can only be used against <font color="FF0000">a hostile target</font>. <font color="B39E7B">PvE effect</font>. Attacks the target twice dealing P. damage. Power 10,317. Ignores Shield Defense. Ignores 25% of the target's defense. -->
 		<icon>icon.s_crow_shredding_weapon</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY_ONLY</targetType>
@@ -2292,12 +2223,6 @@
 		<icon>icon.s_crow_shredding_weapon</icon>
 		<operateType>A1</operateType>
 		<effectPoint>-990</effectPoint>
-		<effects>
-			<effect name="EquipmentBreak">
-				<weapon>true</weapon>
-				<chance>100</chance>
-			</effect>
-		</effects>
 	</skill>
 	<skill id="89154" toLevel="1" name="Fall to the Ground">
 		<!-- Crushing to the ground. -->
@@ -2315,7 +2240,7 @@
 		<isDebuff>true</isDebuff>
 		<lvlBonusRate>3</lvlBonusRate>
 		<magicLevel>76</magicLevel>
-		<trait>KNOCKBACK</trait>
+		<trait>KNOCKDOWN</trait>
 		<effects>
 			<effect name="KnockBack">
 				<distance>100</distance>
@@ -2323,13 +2248,19 @@
 				<knockDown>true</knockDown>
 			</effect>
 			<effect name="BlockActions" />
+			<effect name="DefenceTrait">
+				<DERANGEMENT>100</DERANGEMENT>
+				<SLEEP>100</SLEEP>
+				<HOLD>100</HOLD>
+				<SHOCK>100</SHOCK>
+			</effect>
 		</effects>
 	</skill>
 	<skill id="89155" toLevel="4" name="Walk in Monster Woods">
-		<!-- Level 1: Attacks the enemies twice. Power 6480. Applies the <font color="FFFFFF">Scratch</font> effect. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="FFFFFF">Scratch's</font> duration: 5 sec. HP absorption rate -10%. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. If the target is a common monster, pulls it to you. -->
-		<!-- Level 2: Attacks the enemies twice. Power 6954. Applies the <font color="FFFFFF">Scratch</font> effect. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="FFFFFF">Scratch's</font> duration: 5 sec. HP absorption rate -20%. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. If the target is a common monster, pulls it to you. -->
-		<!-- Level 3: Attacks the enemies twice. Power 7240. Applies the <font color="FFFFFF">Scratch</font> effect. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="FFFFFF">Scratch's</font> duration: 5 sec. HP absorption rate -40%. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. If the target is a common monster, pulls it to you. -->
-		<!-- Level 4: Attacks the enemies twice. Power 8520. Applies the <font color="FFFFFF">Scratch</font> effect. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="FFFFFF">Scratch's</font> duration: 5 sec. HP absorption rate -80%. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. If the target is a common monster, pulls it to you. -->
+		<!-- Level 1: Attacks the enemies. Power 6480. Applies the <font color="FFFFFF">Scratch</font> effect. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="FFFFFF">Scratch's</font> duration: 5 sec. The percentage of absorbed HP -10%. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. Pulls the target to you if the target is a common monster. -->
+		<!-- Level 2: Attacks the enemies. Power 6954. Applies the <font color="FFFFFF">Scratch</font> effect. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="FFFFFF">Scratch's</font> duration: 5 sec. The percentage of absorbed HP -20%. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. Pulls the target to you if the target is a common monster. -->
+		<!-- Level 3: Attacks the enemies. Power 7240. Applies the <font color="FFFFFF">Scratch</font> effect. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="FFFFFF">Scratch's</font> duration: 5 sec. The percentage of absorbed HP -40%. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. Pulls the target to you if the target is a common monster. -->
+		<!-- Level 4: Attacks the enemies. Power 8520. Applies the <font color="FFFFFF">Scratch</font> effect. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="FFFFFF">Scratch's</font> duration: 5 sec. The percentage of absorbed HP -80%. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. Pulls the target to you if the target is a common monster. -->
 		<icon>icon.s_crow_oni</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -2391,7 +2322,7 @@
 					<value level="3">3</value>
 					<value level="4">4</value>
 				</skillLevel>
-			</effect>
+			</effect>	
 		</effects>
 		<pveEffects>
 			<effect name="CallSkill">
@@ -2401,10 +2332,10 @@
 		</pveEffects>
 	</skill>
 	<skill id="89156" toLevel="4" name="Scratch">
-		<!-- Level 1: Absorbed HP rate -10% -->
-		<!-- Level 2: Absorbed HP rate -20% -->
-		<!-- Level 3: Absorbed HP rate -40% -->
-		<!-- Level 4: Absorbed HP rate -80% -->
+		<!-- Level 1: Percentage of absorbed HP -10% -->
+		<!-- Level 2: Percentage of absorbed HP -20% -->
+		<!-- Level 3: Percentage of absorbed HP -40% -->
+		<!-- Level 4: Percentage of absorbed HP -80% -->
 		<icon>icon.s_crow_oni</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
@@ -2438,18 +2369,18 @@
 		<!-- Level 2: Attacks the enemies twice. Power 6720. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
 		<!-- Level 3: Attacks the enemies twice. Power 7200. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
 		<!-- Level 4: Attacks the enemies twice. Power 7680. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 1 - SubLevel 1001: Attacks the enemies twice. Power <font color="C270F6">7488</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">10</font> targets. PvE: Attacks up to <font color="C270F6">10</font> targets. <font color="C270F6"><Enchant effect></font>. Increases skill power. Decreases cooldown. Increases number of targets. -->
-		<!-- Level 1 - SubLevel 1002: Attacks the enemies <font color="C270F6">thrice</font>. Power <font color="C270F6">8958</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">12</font> targets. PvE: Attacks up to <font color="C270F6">12</font> targets. <font color="C270F6"><Enchant effect></font>. Increases skill power. Decreases cooldown. Increases number of targets. Increases number of attacks. -->
-		<!-- Level 1 - SubLevel 1003: Attacks the enemies thrice. Power <font color="C270F6">10,782</font>. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. PvP: Attacks up to <font color="C270F6">14</font> targets. PvE: Attacks up to <font color="C270F6">14</font> targets. <font color="C270F6"><Enchant effect></font>. Increases skill power. Decreases cooldown. Increases number of targets. Increases defense ignore. -->
-		<!-- Level 2 - SubLevel 1001: Attacks the enemies twice. Power <font color="C270F6">8064</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">10</font> targets. PvE: Attacks up to <font color="C270F6">10</font> targets. <font color="C270F6"><Enchant effect></font>. Increases skill power. Decreases cooldown. Increases number of targets. -->
-		<!-- Level 2 - SubLevel 1002: Attacks the enemies <font color="C270F6">thrice</font>. Power <font color="C270F6">9676</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">12</font> targets. PvE: Attacks up to <font color="C270F6">12</font> targets. <font color="C270F6"><Enchant effect></font>. Increases skill power. Decreases cooldown. Increases number of targets. Increases number of attacks. -->
-		<!-- Level 2 - SubLevel 1003: Attacks the enemies thrice. Power <font color="C270F6">11,612</font>. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. PvP: Attacks up to <font color="C270F6">14</font> targets. PvE: Attacks up to <font color="C270F6">14</font> targets. <font color="C270F6"><Enchant effect></font>. Increases skill power. Decreases cooldown. Increases number of targets. Increases defense ignore. -->
-		<!-- Level 3 - SubLevel 1001: Attacks the enemies twice. Power <font color="C270F6">8640</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">10</font> targets. PvE: Attacks up to <font color="C270F6">10</font> targets. <font color="C270F6"><Enchant effect></font>. Increases skill power. Decreases cooldown. Increases number of targets. -->
-		<!-- Level 3 - SubLevel 1002: Attacks the enemies <font color="C270F6">thrice</font>. Power <font color="C270F6">10368</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">12</font> targets. PvE: Attacks up to <font color="C270F6">12</font> targets. <font color="C270F6"><Enchant effect></font>. Increases skill power. Decreases cooldown. Increases number of targets. Increases number of attacks. -->
-		<!-- Level 3 - SubLevel 1003: Attacks the enemies thrice. Power <font color="C270F6">12,441</font>. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. PvP: Attacks up to <font color="C270F6">14</font> targets. PvE: Attacks up to <font color="C270F6">14</font> targets. <font color="C270F6"><Enchant effect></font>. Increases skill power. Decreases cooldown. Increases number of targets. Increases defense ignore. -->
-		<!-- Level 4 - SubLevel 1001: Attacks the enemies twice. Power <font color="C270F6">9216</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">10</font> targets. PvE: Attacks up to <font color="C270F6">10</font> targets. <font color="C270F6"><Enchant effect></font>. Increases skill power. Decreases cooldown. Increases number of targets. -->
-		<!-- Level 4 - SubLevel 1002: Attacks the enemies <font color="C270F6">thrice</font>. Power <font color="C270F6">11,059</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">12</font> targets. PvE: Attacks up to <font color="C270F6">12</font> targets. <font color="C270F6"><Enchant effect></font>. Increases skill power. Decreases cooldown. Increases number of targets. Increases number of attacks. -->
-		<!-- Level 4 - SubLevel 1003: Attacks the enemies thrice. Power <font color="C270F6">13,271</font>. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. PvP: Attacks up to <font color="C270F6">14</font> targets. PvE: Attacks up to <font color="C270F6">14</font> targets. <font color="C270F6"><Enchant effect></font>. Increases skill power. Decreases cooldown. Increases number of targets. Increases defense ignore. -->
+		<!-- Level 1 - SubLevel 1001: Attacks the enemies twice. Power <font color="C270F6">7488</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">10</font> targets. PvE: Attacks up to <font color="C270F6">10</font> targets. <font color="C270F6"><Enchant effect>. Increases skill power. Decreases cooldown. Increases number of targets. <With a certain chance, consumes Spirit Ore.></font> -->
+		<!-- Level 1 - SubLevel 1002: Attacks the enemies <font color="C270F6">thrice</font>. Power <font color="C270F6">8958</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">12</font> targets. PvE: Attacks up to <font color="C270F6">12</font> targets. <font color="C270F6"><Enchant effect>. Increases skill power. Decreases cooldown. Increases number of targets. Increases number of attacks. <With a certain chance, consumes Spirit Ore.></font> -->
+		<!-- Level 1 - SubLevel 1003: Attacks the enemies thrice. Power <font color="C270F6">10,782</font>. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. PvP: Attacks up to <font color="C270F6">14</font> targets. PvE: Attacks up to <font color="C270F6">14</font> targets. <font color="C270F6"><Enchant effect>. Increases skill power. Decreases cooldown. Increases number of targets. Increases defense ignore. <With a certain chance, consumes Spirit Ore.></font> -->
+		<!-- Level 2 - SubLevel 1001: Attacks the enemies twice. Power <font color="C270F6">8064</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">10</font> targets. PvE: Attacks up to <font color="C270F6">10</font> targets. <font color="C270F6"><Enchant effect>. Increases skill power. Decreases cooldown. Increases number of targets. <With a certain chance, consumes Spirit Ore.></font> -->
+		<!-- Level 2 - SubLevel 1002: Attacks the enemies <font color="C270F6">thrice</font>. Power <font color="C270F6">9676</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">12</font> targets. PvE: Attacks up to <font color="C270F6">12</font> targets. <font color="C270F6"><Enchant effect>. Increases skill power. Decreases cooldown. Increases number of targets. Increases number of attacks. <With a certain chance, consumes Spirit Ore.></font> -->
+		<!-- Level 2 - SubLevel 1003: Attacks the enemies thrice. Power <font color="C270F6">11,612</font>. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. PvP: Attacks up to <font color="C270F6">14</font> targets. PvE: Attacks up to <font color="C270F6">14</font> targets. <font color="C270F6"><Enchant effect>. Increases skill power. Decreases cooldown. Increases number of targets. Increases defense ignore. <With a certain chance, consumes Spirit Ore.></font> -->
+		<!-- Level 3 - SubLevel 1001: Attacks the enemies twice. Power <font color="C270F6">8640</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">10</font> targets. PvE: Attacks up to <font color="C270F6">10</font> targets. <font color="C270F6"><Enchant effect>. Increases skill power. Decreases cooldown. Increases number of targets. <With a certain chance, consumes Spirit Ore.></font> -->
+		<!-- Level 3 - SubLevel 1002: Attacks the enemies <font color="C270F6">thrice</font>. Power <font color="C270F6">10368</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">12</font> targets. PvE: Attacks up to <font color="C270F6">12</font> targets. <font color="C270F6"><Enchant effect>. Increases skill power. Decreases cooldown. Increases number of targets. Increases number of attacks. <With a certain chance, consumes Spirit Ore.></font> -->
+		<!-- Level 3 - SubLevel 1003: Attacks the enemies thrice. Power <font color="C270F6">12,441</font>. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. PvP: Attacks up to <font color="C270F6">14</font> targets. PvE: Attacks up to <font color="C270F6">14</font> targets. <font color="C270F6"><Enchant effect>. Increases skill power. Decreases cooldown. Increases number of targets. Increases defense ignore. <With a certain chance, consumes Spirit Ore.></font> -->
+		<!-- Level 4 - SubLevel 1001: Attacks the enemies twice. Power <font color="C270F6">9216</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">10</font> targets. PvE: Attacks up to <font color="C270F6">10</font> targets. <font color="C270F6"><Enchant effect>. Increases skill power. Decreases cooldown. Increases number of targets. <With a certain chance, consumes Spirit Ore.></font> -->
+		<!-- Level 4 - SubLevel 1002: Attacks the enemies <font color="C270F6">thrice</font>. Power <font color="C270F6">11,059</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">12</font> targets. PvE: Attacks up to <font color="C270F6">12</font> targets. <font color="C270F6"><Enchant effect>. Increases skill power. Decreases cooldown. Increases number of targets. Increases number of attacks. <With a certain chance, consumes Spirit Ore.></font> -->
+		<!-- Level 4 - SubLevel 1003: Attacks the enemies thrice. Power <font color="C270F6">13,271</font>. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. PvP: Attacks up to <font color="C270F6">14</font> targets. PvE: Attacks up to <font color="C270F6">14</font> targets. <font color="C270F6"><Enchant effect>. Increases skill power. Decreases cooldown. Increases number of targets. Increases defense ignore. <With a certain chance, consumes Spirit Ore.></font> -->
 		<icon>icon.s_crow_grinding</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -2556,7 +2487,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="89160" toLevel="2" name="CP Reduction">
+	<skill id="89160" toLevel="2" name="CP Decrease">
 		<icon>icon.skill0003</icon>
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
@@ -2577,8 +2508,8 @@
 		</pvpEffects>
 	</skill>
 	<skill id="89161" toLevel="2" name="Determination">
-		<!-- Level 1: P. Atk. +5%. P. Skill Critical Rate +5%. P. Def. +5000. Debuff/ Anomaly Resistance +15%. Enhanced Body 5%. With a 20% chance, triggers Provoke resistance. <font color="B39E7B">When hit,</font> applies <font color="FFFFFF">Breath of Blood</font> (trigger rate: 10%). (Breath of Blood is cancelled once Determination expires.). <font color="FFFFFF">Breath of Blood</font>. Duration: 5 sec., cooldown: 10 sec. Recovers 10,000 HP every 2 sec. On attack, absorbs 30% of damage as HP. Absorption rate: 80% -->
-		<!-- Level 2: P. Atk. +10%. P. Skill Critical Rate +10%. P. Def. +10,000. Debuff/ Anomaly Resistance +30%. Enhanced Body 10%. With a 40% chance, triggers Provoke resistance. <font color="B39E7B">When hit,</font> applies <font color="FFFFFF">Breath of Blood</font> (trigger rate: 10%). (Breath of Blood is cancelled once Determination expires.). <font color="FFFFFF">Breath of Blood</font>. Duration: 5 sec., cooldown: 10 sec. Recovers 20,000 HP every 2 sec. On attack, absorbs 30% of damage as HP. Absorption rate: 80% -->
+		<!-- Level 1: P. Atk. +5%. P. Def. +5000. P. Skill Critical Rate +5%. Debuff/ Anomaly Resistance +15%. Enhanced Body 5%. <font color="B39E7B">When hit,</font> applies <font color="FFFFFF">Breath of Blood</font> (trigger rate: 10%). (Breath of Blood is cancelled once Determination expires.). <font color="FFFFFF">Breath of Blood</font>. Duration: 5 sec., cooldown: 10 sec. Recovers 10,000 HP every 2 sec. On attack, absorbs 30% of damage as HP. Absorption rate: 80% -->
+		<!-- Level 2: P. Atk. +10%. P. Def. +10,000. P. Skill Critical Rate +10%. Debuff/ Anomaly Resistance +30%. Enhanced Body 10%. <font color="B39E7B">When hit,</font> applies <font color="FFFFFF">Breath of Blood</font> (trigger rate: 10%). (Breath of Blood is cancelled once Determination expires.). <font color="FFFFFF">Breath of Blood</font>. Duration: 5 sec., cooldown: 10 sec. Recovers 20,000 HP every 2 sec. On attack, absorbs 30% of damage as HP. Absorption rate: 80% -->
 		<icon>icon.s_crow_survival</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -2694,14 +2625,14 @@
 				<delay>600</delay>
 			</effect>
 			<effect name="BlockActions">
-				<allowedSkills>35016</allowedSkills>
+				<allowedSkills>35016;716;717</allowedSkills>
 			</effect>
 			<effect name="GetAgro" />
 		</effects>
 	</skill>
 	<skill id="89165" toLevel="2" name="Adamant Will">
-		<!-- Level 1: P. Atk. +20%. P. Skill damage bonus +10%. One-handed sword damage bonus +10%. <font color="FFFFFF">Skill upgrade</font>. Single Flash → <font color="FFFFFF">Double Flash</font>. <font color="B39E7B">When using Double Flash,</font> deals an additional attack. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional attack -->
-		<!-- Level 2: P. Atk. +30%. P. Skill damage bonus +15%. One-handed sword damage bonus +10%. <font color="FFFFFF">Skill upgrade</font>. Single Flash → <font color="FFFFFF">Double Flash</font>. <font color="B39E7B">When using Double Flash,</font> deals an additional attack with a certain chance. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional attack. <font color="FFFFFF">Skill upgrade</font>. Maneuver → <font color="FFFFFF">Clever Maneuver</font>. Applies different effects based on the target. <font color="FFFFFF">Skill upgrade</font>. Strike → <font color="FFFFFF">Disastrous Shriek</font>. Increases number of targets. -->
+		<!-- Level 1: P. Atk. +20%. P. Skill Damage +10%. When using a one-handed sword, damage +10%. <font color="FFFFFF">Skill upgrade</font>. Single Flash â†’ Double Flash. <font color="B39E7B">When using Double Flash,</font> deals an additional attack. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional attack -->
+		<!-- Level 2: P. Atk. +30%. P. Skill Damage +15%. When using a one-handed sword, damage +10%. <font color="FFFFFF">Skill upgrade</font>. Single Flash â†’ Double Flash. <font color="B39E7B">When using Double Flash,</font> deals an additional attack with a certain chance. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional attack. <font color="FFFFFF">Skill upgrade</font>. Maneuver â†’ <font color="FFFFFF">Clever Maneuver</font>. Applies different effects based on the target. <font color="FFFFFF">Skill upgrade</font>. Strike â†’ <font color="FFFFFF">Disastrous Shriek</font>. Increases number of targets. -->
 		<icon>icon.s_decision</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -2804,8 +2735,8 @@
 		</effects>
 	</skill>
 	<skill id="89166" toLevel="2" name="Omen">
-		<!-- Level 1: You feel the presence of an alien power. Nearby enemies' CP -35%. Max HP +20% (momentarily recovers bonus HP). Max MP +20%. P. Def. +10%. M. Def. +10%. P. Atk. +30%. P. Skill Critical Rate +20%. P. Skill Critical Damage +20%. P. Skill damage bonus +10%. P. Skill Power +5%. Knockback/ Knockdown Atk. Rate +15%. Debuff/ Anomaly Resistance +10%. <font color="FFFFFF">Enables the following skill:</font>. Battojutsu -->
-		<!-- Level 2: An unknown nightmare comes to Aden. Nearby enemies' CP -70%. Max HP +30% (momentarily recovers bonus HP). Max MP +30%. P. Def. +20%. M. Def. +20%. P. Atk. +35%. P. Skill Critical Rate +30%. P. Skill Critical Damage +30%. P. Skill damage bonus +20%. P. Skill Power +5%. Knockback/ Knockdown Atk. Rate +30%. Debuff/ Anomaly Resistance +10%. <font color="FFFFFF">Enables the following skill:</font>. <font color="F05650">Perception: Battojutsu</font>. Applies <font color="FFFFFF">Embodiment</font> <font color="F05650">on attack</font>. <font color="FFFFFF">Embodiment</font>. Duration: 4 sec. Trigger rate: 1%, trigger cooldown: 40 sec. Debuff/ Anomaly Resistance +40%. Received Skill Critical Rate -25%. Received Skill Critical Damage -20%. <font color="FFFFFF">Resets cooldown.</font>. <font color="B39E7B">Perception: Battojutsu</font>. <font color="B39E7B">When using attack skills while Embodiment is active,</font> triggers <font color="FFFFFF">Retaliation</font>. Trigger rate: 50%. Attacks nearby enemies. Power 9600. Ignores Shield Defense. Ignores 10% of the target's defense. PvP: Attacks up to 10 targets. PvE: Attacks up to 10 targets. -->
+		<!-- Level 1: You feel the presence of an unknown alien power. Nearby enemies' CP -35%. Max HP +20% (momentarily recovers bonus HP). Max MP +20%. P. Def. +10%. M. Def. +10%. P. Atk. +30%. P. Skill Critical Rate +20%. P. Skill Critical Damage +20%. P. Skill Damage +10%. P. Skill Power +5%. Debuff/ Anomaly Resistance +10%. <font color="FFFFFF">Enables the following skill:</font>. Battojutsu -->
+		<!-- Level 2: An unknown nightmare comes to Aden. Nearby enemies' CP -70%. Max HP +30% (momentarily recovers bonus HP). Max MP +30%. P. Def. +20%. M. Def. +20%. P. Atk. +35%. P. Skill Critical Rate +30%. P. Skill Critical Damage +30%. P. Skill Damage +20%. P. Skill Power +5%. Debuff/ Anomaly Resistance +10%. <font color="FFFFFF">Enables the following skill:</font>. <font color="F05650">Perception: Battojutsu</font>. Applies <font color="FFFFFF">Embodiment</font> <font color="F05650">on attack</font>. <font color="FFFFFF">Embodiment</font>. Duration: 4 sec. Trigger rate: 1%, trigger cooldown: 40 sec. Debuff/ Anomaly Resistance +40%. Received Skill Critical Rate -25%. Received Skill Critical Damage -20%. <font color="FFFFFF">Resets cooldown.</font>. <font color="B39E7B">Perception: Battojutsu</font>. <font color="B39E7B">When using attack skills while Embodiment is active,</font> triggers <font color="FFFFFF">Retaliation</font>. Trigger rate: 50%. Attacks nearby enemies. Power 9600. Ignores Shield Defense. Ignores 10% of the target's defense. PvP: Attacks up to 10 targets. PvE: Attacks up to 10 targets. -->
 		<icon>
 			<value level="1">icon.s_oni_is_coming1</value>
 			<value level="2">icon.s_oni_has_come2</value>
@@ -2819,8 +2750,8 @@
 		<abnormalTime>1200</abnormalTime>
 		<abnormalType>OMEN_ADVENT</abnormalType>
 		<abnormalVisualEffect>
-			<value level="1">V_C_R_ONI_THUNDER_AVE</value>
-			<value level="2">V_C_R_ONI_HEAR_AVE</value>
+        <value level="1">V_C_R_ONI_THUNDER_AVE</value>
+        <value level="2">V_C_R_ONI_THUNDER_AVE</value>
 		</abnormalVisualEffect>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
@@ -2838,7 +2769,7 @@
 		<reuseDelay>60000</reuseDelay>
 		<effects>
 			<effect name="CallSkill">
-				<skillId>89160</skillId> <!-- CP Reduction -->
+				<skillId>89160</skillId> <!-- CP Decrease -->
 				<skillLevel>
 					<value level="1">1</value>
 					<value level="2">2</value>
@@ -3022,7 +2953,7 @@
 		</effects>
 	</skill>
 	<skill id="89171" toLevel="1" name="Battojutsu">
-		<!-- <font color="FF0000">Note!</font>. Can only be used while <font color="FFFFFF">Omen</font> is active. <Knockdown skill>. Attacks enemies twice knocking them down. Power 19,200. Crit. Atk. base bonus: 3.0. Ignores Shield Defense. Ignores 25% of the target's defense. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. <font color="B39E7B">When using the skill,</font> triggers <font color="FFFFFF">Strength of Spirit</font> (duration: 5 sec.). Maneuver/ Clever Maneuver. - Resets cooldown. - Maneuver's/ Clever Maneuver's range +400 -->
+		<!-- <font color="FF0000">Note!</font>. Can only be used while <font color="FFFFFF">Omen</font> is active. <Knockdown skill>. Attacks enemies twice knocking them down. Power 19,200. Crit. Atk. bonus Ã—3.0. Ignores Shield Defense. Ignores 25% of the target's defense. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. <font color="B39E7B">When using the skill,</font> triggers <font color="FFFFFF">Strength of Spirit</font> (duration: 3 sec.). Maneuver/ Clever Maneuver's range +400 -->
 		<icon>icon.s_drawing1</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -3075,7 +3006,7 @@
 		</effects>
 	</skill>
 	<skill id="89172" toLevel="1" name="Perception: Battojutsu">
-		<!-- <font color="FF0000">Note!</font>. Can only be used while <font color="FFFFFF">Advent</font> is active. <Knockdown skill>. Attacks enemies thrice sending them airborne or knocking them down. Power 19,200. Crit. Atk. base bonus: 3.0. Ignores Shield Defense. Ignores 25% of the target's defense. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. <font color="B39E7B">When using the skill,</font> triggers <font color="FFFFFF">Strength of Spirit</font> (duration: 5 sec.). Maneuver/ Clever Maneuver. - Resets cooldown. - Maneuver's/ Clever Maneuver's range +400 -->
+		<!-- <font color="FF0000">Note!</font>. Can only be used while <font color="FFFFFF">Advent</font> is active. <Knockdown skill>. Attacks enemies thrice sending them airborne and then knocking down. Power 19,200. Crit. Atk. bonus Ã—3.0. Ignores Shield Defense. Ignores 25% of the target's defense. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. <font color="B39E7B">When using the skill,</font> triggers <font color="FFFFFF">Strength of Spirit</font> (duration: 3 sec.). Maneuver/ Clever Maneuver's range +400 -->
 		<icon>icon.s_drawing3</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -3131,7 +3062,7 @@
 		<icon>icon.skill0003</icon>
 		<operateType>A1</operateType>
 	</skill>
-	<skill id="89177" toLevel="4" name="Slashing of Straw Dummy">
+	<skill id="89177" toLevel="4" name="Slashing of Strow Dummy">
 		<!-- Level 1: P. Atk. +300 -->
 		<!-- Level 2: P. Atk. +600 -->
 		<!-- Level 3: P. Atk. +1000 -->
@@ -3193,10 +3124,10 @@
 		</effects>
 	</skill>
 	<skill id="89179" toLevel="4" name="Sword Seizure">
-		<!-- Level 1: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +1%. Knockback/ Knockdown Atk. Rate +10%. Unequip Resistance +10% -->
-		<!-- Level 2: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +2%. Knockback/ Knockdown Atk. Rate +15%. Unequip Resistance +15% -->
-		<!-- Level 3: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +3%. Knockback/ Knockdown Atk. Rate +20%. Unequip Resistance +20% -->
-		<!-- Level 4: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +10%. Knockback/ Knockdown Atk. Rate +40%. Unequip Resistance +25% -->
+		<!-- Level 1: When using a <font color="00FF00">one-handed sword</font>:. Damage +1%. Knockback/ Knockdown Atk. Rate +10%. Unequip Resistance +10% -->
+		<!-- Level 2: When using a <font color="00FF00">one-handed sword</font>:. Damage +2%. Knockback/ Knockdown Atk. Rate +15%. Unequip Resistance +15% -->
+		<!-- Level 3: When using a <font color="00FF00">one-handed sword</font>:. Damage +3%. Knockback/ Knockdown Atk. Rate +20%. Unequip Resistance +20% -->
+		<!-- Level 4: When using a <font color="00FF00">one-handed sword</font>:. Damage +10%. Knockback/ Knockdown Atk. Rate +40%. Unequip Resistance +25% -->
 		<icon>
 			<value level="1">icon.s_grabbing_training_low</value>
 			<value level="2">icon.s_grabbing_training</value>
@@ -3212,88 +3143,13 @@
 			</condition>
 		</passiveConditions>
 		<effects>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
-					<value level="4">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
-					<value level="4">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
-					<value level="4">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
-					<value level="4">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
-					<value level="4">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
-					<value level="4">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
-					<value level="4">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
-					<value level="4">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
-					<value level="4">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
 			<effect name="AttackTrait">
+				<SWORD>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">10</value>
+				</SWORD>
 				<KNOCKBACK>
 					<value level="1">10</value>
 					<value level="2">15</value>
@@ -3307,6 +3163,15 @@
 					<value level="4">40</value>
 				</KNOCKDOWN>
 			</effect>
+			<effect name="UnequipResist">
+				<amount>
+					<value level="1">10</value>
+					<value level="2">15</value>
+					<value level="3">20</value>
+					<value level="4">25</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
 			<effect name="DefenceTrait">
 				<DISARM>
 					<value level="1">10</value>
@@ -3318,7 +3183,7 @@
 		</effects>
 	</skill>
 	<skill id="89180" toLevel="1" name="Fundamental Teaching">
-		<!-- P. Atk. +2000. <font color="FFFFFF">Skill upgrade</font> based on <font color="B39E7B">combat power</font>. Twist → <font color="FFFFFF">Full Twist</font>. Full Twist's enhanced effect:. <font color="B39E7B">Combat power</font> 0-499:. Attack area +20. Number of targets in PvP/ PvE: 4. <font color="B39E7B">Combat power</font> 500-999:. Attack area +40. Number of targets in PvP/ PvE: 6. <font color="B39E7B">Combat power</font> 1000-1499:. Attack area +60. Number of targets in PvP/ PvE: 8. <font color="B39E7B">Combat power</font> 1500-1999:. Attack area +80. Number of targets in PvP/ PvE: 10. <font color="B39E7B">Combat power</font> 2000+:. Attack area +100. Number of targets in PvP/ PvE: 12 -->
+		<!-- P. Atk. +2000. <font color="FFFFFF">Skill upgrade</font> <font color="B39E7B">based on combat power</font>. Twist â†’ <font color="FFFFFF">Full Twist</font>. Full Twist's enhanced effect:. <font color="B39E7B">Combat power</font> 0-500. Attack area +20. Number of targets in PvP/ PvE: 4. <font color="B39E7B">Combat power</font> 501-1000. Attack area +40. Number of targets in PvP/ PvE: 6. <font color="B39E7B">Combat power</font> 1001-1500. Attack area +60. Number of targets in PvP/ PvE: 8. <font color="B39E7B">Combat power</font> 1501-2000. Attack area +80. Number of targets in PvP/ PvE: 10. <font color="B39E7B">Combat power 2001+</font>. Attack area +100. Number of targets in PvP/ PvE: 12. -->
 		<icon>icon.s_centripetal_training</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -3442,9 +3307,9 @@
 		</effects>
 	</skill>
 	<skill id="89182" toLevel="3" name="Giant">
-		<!-- Level 1: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +10% -->
-		<!-- Level 2: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +15% -->
-		<!-- Level 3: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +25%. One-handed sword damage bonus +8%. Max MP +2000. M. Def. +1500 -->
+		<!-- Level 1: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +10% -->
+		<!-- Level 2: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +15% -->
+		<!-- Level 3: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +25%. When using a one-handed sword, damage +8%. Max MP +2000. M. Def. +1500 -->
 		<icon>
 			<value level="1">icon.s_avowed_pledge_low</value>
 			<value level="2">icon.s_avowed_pledge_low</value>
@@ -3467,41 +3332,8 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus" fromLevel="3" toLevel="3">
-				<amount>8</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus" fromLevel="3" toLevel="3">
-				<amount>8</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus" fromLevel="3" toLevel="3">
-				<amount>8</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalAttackDamageBonus" fromLevel="3" toLevel="3">
-				<amount>8</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalSkillDamageBonus" fromLevel="3" toLevel="3">
-				<amount>8</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpMagicalSkillDamageBonus" fromLevel="3" toLevel="3">
-				<amount>8</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus" fromLevel="3" toLevel="3">
-				<amount>8</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus" fromLevel="3" toLevel="3">
-				<amount>8</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus" fromLevel="3" toLevel="3">
-				<amount>8</amount>
-				<mode>PER</mode>
+			<effect name="AttackTrait" fromLevel="3" toLevel="3">
+				<SWORD>8</SWORD>
 			</effect>
 			<effect name="MaxMp" fromLevel="3" toLevel="3">
 				<amount>2000</amount>
@@ -3556,7 +3388,7 @@
 	<skill id="89186" toLevel="3" name="Heart of Sword">
 		<!-- Level 1: P. Atk. +200. P. Accuracy +10. Atk. Spd. +25% -->
 		<!-- Level 2: P. Atk. +250. P. Accuracy +15. Atk. Spd. +30% -->
-		<!-- Level 3: P. Atk. +1000. P. Accuracy +20. Atk. Spd. +40%. Buff Cancel Resistance +20%. P. Skill Cooldown -1%. <font color="B39E7B">When using Double Flash,</font> applies <font color="FFFFFF">Domination</font> on the enemy. Trigger rate: 10%. Duration: 3 sec. One-handed Sword Resistance -5% -->
+		<!-- Level 3: P. Atk. +1000. P. Accuracy +20. Atk. Spd. +40%. One-handed Sword Damage +6%. Buff Cancel Resistance +20%. P. Skill Cooldown -1%. <font color="B39E7B">When using Double Flash</font>, applies <font color="FFFFFF">Domination</font> on the enemy. Trigger rate: 10%/ duration: 3 sec. One-handed Sword Resistance -5% -->
 		<icon>
 			<value level="1">icon.s_heart_sword</value>
 			<value level="2">icon.s_heart_sword</value>
@@ -3595,46 +3427,13 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus" fromLevel="3" toLevel="3">
-				<amount>6</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus" fromLevel="3" toLevel="3">
-				<amount>6</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus" fromLevel="3" toLevel="3">
-				<amount>6</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalAttackDamageBonus" fromLevel="3" toLevel="3">
-				<amount>6</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalSkillDamageBonus" fromLevel="3" toLevel="3">
-				<amount>6</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpMagicalSkillDamageBonus" fromLevel="3" toLevel="3">
-				<amount>6</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus" fromLevel="3" toLevel="3">
-				<amount>6</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus" fromLevel="3" toLevel="3">
-				<amount>6</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus" fromLevel="3" toLevel="3">
-				<amount>6</amount>
-				<mode>PER</mode>
+			<effect name="AttackTrait" fromLevel="3" toLevel="3">
+				<SWORD>6</SWORD>
 			</effect>
 			<effect name="ResistDispelByCategory" fromLevel="3" toLevel="3">
-				<amount>-20</amount>
-				<slot>BUFF</slot>
-			</effect>
+ 				<amount>-20</amount>
+ 				<slot>BUFF</slot>
+ 			</effect>
 			<effect name="Reuse" fromLevel="3" toLevel="3">
 				<amount>-1</amount>
 				<mode>PER</mode>
@@ -3651,26 +3450,26 @@
 		</effects>
 	</skill>
 	<skill id="89187" toLevel="20" name="Katana Master">
-		<!-- Level 1: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +20 -->
-		<!-- Level 2: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +40 -->
-		<!-- Level 3: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +80 -->
-		<!-- Level 4: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +120 -->
-		<!-- Level 5: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +140 -->
-		<!-- Level 6: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +160 -->
-		<!-- Level 7: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +180 -->
-		<!-- Level 8: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +200 -->
-		<!-- Level 9: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +220 -->
-		<!-- Level 10: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +240 -->
-		<!-- Level 11: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +260 -->
-		<!-- Level 12: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +2%. P. Atk. +400 -->
-		<!-- Level 13: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +2%. P. Atk. +450 -->
-		<!-- Level 14: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +2%. P. Atk. +500 -->
-		<!-- Level 15: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +3%. P. Atk. +600 -->
-		<!-- Level 16: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +3%. P. Atk. +800 -->
-		<!-- Level 17: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +3%. P. Atk. +950 -->
-		<!-- Level 18: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +4%. P. Atk. +1100 -->
-		<!-- Level 19: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +4%. P. Atk. +1250 -->
-		<!-- Level 20: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +5%. P. Atk. +1400 -->
+		<!-- Level 1: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +20 -->
+		<!-- Level 2: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +40 -->
+		<!-- Level 3: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +80 -->
+		<!-- Level 4: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +120 -->
+		<!-- Level 5: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +140 -->
+		<!-- Level 6: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +160 -->
+		<!-- Level 7: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +180 -->
+		<!-- Level 8: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +200 -->
+		<!-- Level 9: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +220 -->
+		<!-- Level 10: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +240 -->
+		<!-- Level 11: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +260 -->
+		<!-- Level 12: When using <font color="00FF00">a one-handed sword</font>:. Damage +2%. P. Atk. +400 -->
+		<!-- Level 13: When using <font color="00FF00">a one-handed sword</font>:. Damage +2%. P. Atk. +450 -->
+		<!-- Level 14: When using <font color="00FF00">a one-handed sword</font>:. Damage +2%. P. Atk. +500 -->
+		<!-- Level 15: When using <font color="00FF00">a one-handed sword</font>:. Damage +3%. P. Atk. +600 -->
+		<!-- Level 16: When using <font color="00FF00">a one-handed sword</font>:. Damage +3%. P. Atk. +800 -->
+		<!-- Level 17: When using <font color="00FF00">a one-handed sword</font>:. Damage +3%. P. Atk. +950 -->
+		<!-- Level 18: When using <font color="00FF00">a one-handed sword</font>:. Damage +4%. P. Atk. +1100 -->
+		<!-- Level 19: When using <font color="00FF00">a one-handed sword</font>:. Damage +4%. P. Atk. +1250 -->
+		<!-- Level 20: When using <font color="00FF00">a one-handed sword</font>:. Damage +5%. P. Atk. +1400 -->
 		<icon>icon.s_crow_weapon_mastery</icon>
 		<operateType>P</operateType>
 		<passiveConditions>
@@ -3889,14 +3688,14 @@
 		</effects>
 	</skill>
 	<skill id="89191" toLevel="1" name="Fundamental Teaching Lv. 1">
-		<!-- <font color="FFFFFF">Skill upgrade</font> based on <font color="B39E7B">combat power</font>. Twist → <font color="FFFFFF">Full Twist</font>. <font color="B39E7B">Combat power</font> 0-499:. Attack area +20. Number of targets in PvP/ PvE: 4 -->
+		<!-- <font color="FFFFFF">Skill upgrade</font> <font color="B39E7B">based on combat power</font>. Twist â†’ <font color="FFFFFF">Full Twist</font>. <font color="B39E7B">Combat power</font> 0-500. Attack area +20. Number of targets in PvP/ PvE: up to 4. -->
 		<icon>icon.s_centripetal_training</icon>
 		<operateType>A5</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>-1</abnormalTime>
 		<abnormalType>POWER_STAT</abnormalType>
-		<affectScope>SINGLE</affectScope>
+		<affectScope>SINGLE</affectScope>	
 		<canBeDispelled>false</canBeDispelled>
 		<reuseDelay>10000</reuseDelay>
 		<effects>
@@ -3907,14 +3706,14 @@
 		</effects>
 	</skill>
 	<skill id="89192" toLevel="1" name="Fundamental Teaching Lv. 2">
-		<!-- <font color="FFFFFF">Skill upgrade</font> based on <font color="B39E7B">combat power</font>. Twist → <font color="FFFFFF">Full Twist</font>. <font color="B39E7B">Combat power</font> 500-999:. Attack area +40. Number of targets in PvP/ PvE: 6 -->
+		<!-- <font color="FFFFFF">Skill upgrade</font> <font color="B39E7B">based on combat power</font>. Twist â†’ <font color="FFFFFF">Full Twist</font>. <font color="B39E7B">Combat power</font> 501-1000. Attack area +40. Number of targets in PvP/ PvE: up to 6. -->
 		<icon>icon.s_centripetal_training</icon>
 		<operateType>A5</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>-1</abnormalTime>
 		<abnormalType>POWER_STAT</abnormalType>
-		<affectScope>SINGLE</affectScope>
+		<affectScope>SINGLE</affectScope>	
 		<canBeDispelled>false</canBeDispelled>
 		<reuseDelay>10000</reuseDelay>
 		<effects>
@@ -3925,14 +3724,14 @@
 		</effects>
 	</skill>
 	<skill id="89193" toLevel="1" name="Fundamental Teaching Lv. 3">
-		<!-- <font color="FFFFFF">Skill upgrade</font> based on <font color="B39E7B">combat power</font>. Twist → <font color="FFFFFF">Full Twist</font>. <font color="B39E7B">Combat power</font> 1000-1499:. Attack area +60. Number of targets in PvP/ PvE: 8 -->
+		<!-- <font color="FFFFFF">Skill upgrade</font> <font color="B39E7B">based on combat power</font>. Twist â†’ <font color="FFFFFF">Full Twist</font>. <font color="B39E7B">Combat power</font> 1001-1500. Attack area +60. Number of targets in PvP/ PvE: up to 8. -->
 		<icon>icon.s_centripetal_training</icon>
 		<operateType>A5</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>-1</abnormalTime>
 		<abnormalType>POWER_STAT</abnormalType>
-		<affectScope>SINGLE</affectScope>
+		<affectScope>SINGLE</affectScope>	
 		<canBeDispelled>false</canBeDispelled>
 		<reuseDelay>10000</reuseDelay>
 		<effects>
@@ -3943,14 +3742,14 @@
 		</effects>
 	</skill>
 	<skill id="89194" toLevel="1" name="Fundamental Teaching Lv. 4">
-		<!-- <font color="FFFFFF">Skill upgrade</font> based on <font color="B39E7B">combat power</font>. Twist → <font color="FFFFFF">Full Twist</font>. <font color="B39E7B">Combat power</font> 1500-1999:. Attack area +80. Number of targets in PvP/ PvE: 10 -->
+		<!-- <font color="FFFFFF">Skill upgrade</font> <font color="B39E7B">based on combat power</font>. Twist â†’ <font color="FFFFFF">Full Twist</font>. <font color="B39E7B">Combat power</font> 1501-2000. Attack area +80. Number of targets in PvP/ PvE: up to 10. -->
 		<icon>icon.s_centripetal_training</icon>
 		<operateType>A5</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>-1</abnormalTime>
 		<abnormalType>POWER_STAT</abnormalType>
-		<affectScope>SINGLE</affectScope>
+		<affectScope>SINGLE</affectScope>	
 		<canBeDispelled>false</canBeDispelled>
 		<reuseDelay>10000</reuseDelay>
 		<effects>
@@ -3961,14 +3760,14 @@
 		</effects>
 	</skill>
 	<skill id="89195" toLevel="1" name="Fundamental Teaching Lv. 5">
-		<!-- <font color="FFFFFF">Skill upgrade</font> based on <font color="B39E7B">combat power</font>. Twist → <font color="FFFFFF">Full Twist</font>. <font color="B39E7B">Combat power</font> 2000+:. Attack area +100. Number of targets in PvP/ PvE: 12 -->
+		<!-- <font color="FFFFFF">Enhances the skill</font> <font color="B39E7B">based on combat power.</font>. Twist â†’ <font color="FFFFFF">Full Twist</font>. <font color="B39E7B">Combat power</font> 2001+. Attack area +100. Number of targets in PvP/ PvE: up to 12. -->
 		<icon>icon.s_centripetal_training</icon>
 		<operateType>A5</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>-1</abnormalTime>
 		<abnormalType>POWER_STAT</abnormalType>
-		<affectScope>SINGLE</affectScope>
+		<affectScope>SINGLE</affectScope>	
 		<canBeDispelled>false</canBeDispelled>
 		<reuseDelay>10000</reuseDelay>
 		<effects>
@@ -3988,14 +3787,14 @@
 		<effectPoint>-1000</effectPoint>
 	</skill>
 	<skill id="89198" toLevel="8" name="Disastrous Shriek">
-		<!-- Level 1: <Knockdown skill>. Attacks the target and nearby enemies twice knocking them down. Power 2731. On using Twist/ Full Twist, increases number of attacks for 3 sec. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
-		<!-- Level 2: <Knockdown skill>. Attacks the target and nearby enemies twice knocking them down. Power 3035. On using Twist/ Full Twist, increases number of attacks for 3 sec. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
-		<!-- Level 3: <Knockdown skill>. Attacks the target and nearby enemies twice knocking them down. Power 3518. On using Twist/ Full Twist, increases number of attacks for 3 sec. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
-		<!-- Level 4: <Knockdown skill>. Attacks the target and nearby enemies twice knocking them down. Power 3830. On using Twist/ Full Twist, increases number of attacks for 3 sec. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
-		<!-- Level 5: <Knockdown skill>. Attacks the target and nearby enemies twice knocking them down. Power 5154. On using Twist/ Full Twist, increases number of attacks for 3 sec. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
-		<!-- Level 6: <Knockdown skill>. Attacks the target and nearby enemies twice knocking them down. Power 5412. On using Twist/ Full Twist, increases number of attacks for 3 sec. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
-		<!-- Level 7: <Knockdown skill>. Attacks the target and nearby enemies twice knocking them down. Power 5683. On using Twist/ Full Twist, increases number of attacks for 3 sec. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
-		<!-- Level 8: <Knockdown skill>. Attacks the target and nearby enemies twice knocking them down. Power 5967. On using Twist/ Full Twist, increases number of attacks for 3 sec. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 1: <Knockdown skill>. Attacks the target and nearby enemies twice, knocks down. Power 2731. After use of Twist/ Full Twist increases number of attacks for 3 sec. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 2: <Knockdown skill>. Attacks the target and nearby enemies twice, knocks down. Power 3035. After use of Twist/ Full Twist increases number of attacks for 3 sec. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 3: <Knockdown skill>. Attacks the target and nearby enemies twice, knocks down. Power 3518. After use of Twist/ Full Twist increases number of attacks for 3 sec. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 4: <Knockdown skill>. Attacks the target and nearby enemies twice, knocks down. Power 3830. After use of Twist/ Full Twist increases number of attacks for 3 sec. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 5: <Knockdown skill>. Attacks the target and nearby enemies twice, knocks down. Power 5154. After use of Twist/ Full Twist increases number of attacks for 3 sec. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 6: <Knockdown skill>. Attacks the target and nearby enemies twice, knocks down. Power 5412. After use of Twist/ Full Twist increases number of attacks for 3 sec. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 7: <Knockdown skill>. Attacks the target and nearby enemies twice, knocks down. Power 5683. After use of Twist/ Full Twist increases number of attacks for 3 sec. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 8: <Knockdown skill>. Attacks the target and nearby enemies twice, knocks down. Power 5967. After use of Twist/ Full Twist increases number of attacks for 3 sec. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
 		<icon>icon.s_crow_reverse_strike</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -4069,7 +3868,7 @@
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<abnormalTime>3</abnormalTime>
-		<affectScope>SINGLE</affectScope>
+		<affectScope>SINGLE</affectScope>	
 		<effects>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>89139</existingSkillId> <!-- Disastrous Shriek -->

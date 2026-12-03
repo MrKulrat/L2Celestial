@@ -242,6 +242,17 @@
 					<value level="9">18</value>
 				</KNOCKDOWN>
 			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<targetType>TARGET</targetType>
+				<isCritical>false</isCritical>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>51508</skillId> <!-- Tempest Doll Presentation -->
+				<skillLevel>1</skillLevel>
+				<chance>10</chance>
+			</effect>
 		</effects>
 	</skill>
 	<skill id="51508" toLevel="1" name="Tempest Doll Presentation">

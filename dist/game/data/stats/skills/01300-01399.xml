@@ -2498,24 +2498,10 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>
-					<value level="1">15</value>
-					<value level="2">20</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">15</value>
-					<value level="2">20</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">15</value>
-					<value level="2">20</value>
+					<value level="1">20</value>
+					<value level="2">25</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -2633,31 +2619,17 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">15</value>
-					<value level="2">20</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">15</value>
-					<value level="2">20</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">15</value>
-					<value level="2">20</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
 			<effect name="CriticalRate">
 				<amount>
 					<value level="1">25</value>
 					<value level="2">30</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveDamageBonus">
+				<amount>
+					<value level="1">15</value>
+					<value level="2">20</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>

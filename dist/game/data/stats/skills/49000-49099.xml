@@ -6,7 +6,7 @@
 		<effectPoint>100</effectPoint>
 		<isMagic>5</isMagic>
 	</skill>
-	<skill id="49001" toLevel="8" name="Pet: Kookaburra">
+	<skill id="49001" toLevel="8" name="Pet: Red Kookaburra">
 		<!-- Level 1: <Features>. A pet that attacks enemies with magic. <Base stats>. Max HP +5%. Max MP +5%. P. Def. +5%. M. Def. +5%. M. Atk. +10%. Deals M. skill damage on the pet's attack. <font color="00FF00">When using a rapier or a magic blunt weapon:</font>. M. Atk. +10% -->
 		<!-- Level 2: <Features>. A pet that attacks enemies with magic. <Base stats>. Max HP +50. Max HP +15%. Max MP +10%. P. Def. +50. P. Def. +15%. M. Def. +50. M. Def. +15%. M. Atk. +20%. Deals M. skill damage on the pet's attack. <font color="00FF00">When using a rapier or a magic blunt weapon:</font>. M. Atk. +10% -->
 		<!-- Level 3: <Features>. A pet that attacks enemies with magic. <Base stats>. Max HP +75. Max HP +30%. Max MP +15%. P. Def. +75. P. Def. +30%. M. Def. +75. M. Def. +30%. M. Atk. +30%. Deals M. skill damage on the pet's attack. <font color="00FF00">When using a rapier or a magic blunt weapon:</font>. M. Atk. +10% -->
@@ -139,7 +139,7 @@
 				</weaponType>
 				<mode>PER</mode>
 			</effect>
-			<!-- Missing Effect Deals M. Skill Damage on Pet's Attack, not enough info about this skill -->
+			<!--Missing Effect Deals M. Skill Damage on Pet's Attack, not enough info about this skill-->
 		</effects>
 	</skill>
 	<skill id="49002" toLevel="20" name="Magic Missile">
@@ -165,12 +165,10 @@
 		<!-- Level 20: <Attack skill>. Attacks with a magic missile. The guardian deals M. damage. Power 220. -->
 		<icon>icon.pet_magic_missile</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
 		<basicProperty>MAGIC</basicProperty>
-		<isMagic>1</isMagic>
 		<castRange>700</castRange>
-		<effectRange>1200</effectRange>
-		<hitTime>1500</hitTime>
-		<reuseDelay>1000</reuseDelay>
 		<effectPoint>
 			<value level="1">-100</value>
 			<value level="2">-200</value>
@@ -193,6 +191,9 @@
 			<value level="19">-890</value>
 			<value level="20">-900</value>
 		</effectPoint>
+		<effectRange>1200</effectRange>
+		<hitTime>1500</hitTime>
+		<isMagic>1</isMagic>
 		<mpConsume>
 			<value level="1">6</value>
 			<value level="2">8</value>
@@ -215,9 +216,7 @@
 			<value level="19">26</value>
 			<value level="20">27</value>
 		</mpConsume>
-		<magicCriticalRate>5</magicCriticalRate>
-		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
+		<reuseDelay>1000</reuseDelay>
 		<effects>
 			<effect name="MagicalDamage">
 				<power>
@@ -372,11 +371,11 @@
 		</effects>
 	</skill>
 	<skill id="49004" toLevel="5" name="Entrenching">
-		<!-- Level 1: <Buff skill>. The pet takes up a position to fire. The pet cannot move or attack. The skill is cancelled automatically if the owner is too far. <font color="FFFF00"><Effect></font>. P. Def. +30%. M. Def. +15%. <font color="FFFF00"><Skill upgrade></font>. Magic Missile → Energy Burst. Changes to a massive AoE attack. In transcendent instance zones, Magic Missile does not turn into Energy Burst. -->
-		<!-- Level 2: <Buff skill>. The pet takes up a position to fire. The pet cannot move or attack. The skill is cancelled automatically if the owner is too far. <font color="FFFF00"><Effect></font>. P. Def. +40%. M. Def. +20%. <font color="FFFF00"><Skill upgrade></font>. Magic Missile → Energy Burst. Changes to a massive AoE attack. In transcendent instance zones, Magic Missile does not turn into Energy Burst. -->
-		<!-- Level 3: <Buff skill>. The pet takes up a position to fire. The pet cannot move or attack. The skill is cancelled automatically if the owner is too far. <font color="FFFF00"><Effect></font>. P. Def. +50%. M. Def. +30%. <font color="FFFF00"><Skill upgrade></font>. Magic Missile → Energy Burst. Changes to a massive AoE attack. In transcendent instance zones, Magic Missile does not turn into Energy Burst. -->
-		<!-- Level 4: <Buff skill>. The pet takes up a position to fire. The pet cannot move or attack. The skill is cancelled automatically if the owner is too far. <font color="FFFF00"><Effect></font>. P. Def. +70%. M. Def. +50%. <font color="FFFF00"><Skill upgrade></font>. Magic Missile → Energy Burst. Changes to a massive AoE attack. In transcendent instance zones, Magic Missile does not turn into Energy Burst. -->
-		<!-- Level 5: <Buff skill>. The pet takes up a position to fire. The pet cannot move or attack. The skill is cancelled automatically if the owner is too far. <font color="FFFF00"><Effect></font>. P. Def. +100%. M. Def. +70%. <font color="FFFF00"><Skill upgrade></font>. Magic Missile → Energy Burst. Changes to a massive AoE attack. In transcendent instance zones, Magic Missile does not turn into Energy Burst. -->
+		<!-- Level 1: <Buff skill>. The pet takes up a position to fire. The pet cannot move or attack. The skill is cancelled automatically if the owner is too far. <font color="FFFF00"><Effect></font>. P. Def. +30%. M. Def. +15%. <font color="FFFF00"><Skill upgrade></font>. Magic Missile â†’ Energy Burst. Changes to a massive AoE attack. In transcendent instance zones, Magic Missile doesn't turn into Energy Burst. -->
+		<!-- Level 2: <Buff skill>. The pet takes up a position to fire. The pet cannot move or attack. The skill is cancelled automatically if the owner is too far. <font color="FFFF00"><Effect></font>. P. Def. +40%. M. Def. +20%. <font color="FFFF00"><Skill upgrade></font>. Magic Missile â†’ Energy Burst. Changes to a massive AoE attack. In transcendent instance zones, Magic Missile doesn't turn into Energy Burst. -->
+		<!-- Level 3: <Buff skill>. The pet takes up a position to fire. The pet cannot move or attack. The skill is cancelled automatically if the owner is too far. <font color="FFFF00"><Effect></font>. P. Def. +50%. M. Def. +30%. <font color="FFFF00"><Skill upgrade></font>. Magic Missile â†’ Energy Burst. Changes to a massive AoE attack. In transcendent instance zones, Magic Missile doesn't turn into Energy Burst. -->
+		<!-- Level 4: <Buff skill>. The pet takes up a position to fire. The pet cannot move or attack. The skill is cancelled automatically if the owner is too far. <font color="FFFF00"><Effect></font>. P. Def. +70%. M. Def. +50%. <font color="FFFF00"><Skill upgrade></font>. Magic Missile â†’ Energy Burst. Changes to a massive AoE attack. In transcendent instance zones, Magic Missile doesn't turn into Energy Burst. -->
+		<!-- Level 5: <Buff skill>. The pet takes up a position to fire. The pet cannot move or attack. The skill is cancelled automatically if the owner is too far. <font color="FFFF00"><Effect></font>. P. Def. +100%. M. Def. +70%. <font color="FFFF00"><Skill upgrade></font>. Magic Missile â†’ Energy Burst. Changes to a massive AoE attack. In transcendent instance zones, Magic Missile doesn't turn into Energy Burst. -->
 		<icon>icon.pet_siege_mode</icon>
 		<operateType>A2</operateType>
 		<targetType>PET</targetType>
@@ -753,13 +752,11 @@
 		<!-- Level 20: <Attack skill>. Attacks with claws tearing at the enemy. Strikes at the target's vital points dealing damage based on the guardian's P. Atk. Power 10,570. -->
 		<icon>icon.pet_tearing_blow</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
-		<isMagic>0</isMagic>
 		<castRange>100</castRange>
-		<effectRange>400</effectRange>
-		<hitTime>1000</hitTime>
 		<coolTime>500</coolTime>
-		<reuseDelay>1000</reuseDelay>
 		<effectPoint>
 			<value level="1">-100</value>
 			<value level="2">-200</value>
@@ -782,6 +779,9 @@
 			<value level="19">-890</value>
 			<value level="20">-900</value>
 		</effectPoint>
+		<effectRange>400</effectRange>
+		<hitTime>1000</hitTime>
+		<isMagic>0</isMagic>
 		<mpConsume>
 			<value level="1">6</value>
 			<value level="2">14</value>
@@ -804,8 +804,8 @@
 			<value level="19">68</value>
 			<value level="20">70</value>
 		</mpConsume>
-		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
+		<nextAction>ATTACK</nextAction>
+		<reuseDelay>1000</reuseDelay>
 		<effects>
 			<effect name="FatalBlow">
 				<power>
@@ -830,7 +830,7 @@
 					<value level="19">10416</value>
 					<value level="20">10570</value>
 				</power>
-				<chanceBoost>1000</chanceBoost>
+				<chanceBoost>200</chanceBoost>
 			</effect>
 		</effects>
 	</skill>
@@ -1384,13 +1384,11 @@
 		<!-- Level 20: <Attack skill>. Attacks with sharp wolf claws. Deals damage equal to 140% of the guardian's P. Atk. Power 6544. -->
 		<icon>icon.pet_savage_claw</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
-		<isMagic>0</isMagic>
 		<castRange>100</castRange>
-		<effectRange>400</effectRange>
-		<hitTime>1000</hitTime>
 		<coolTime>500</coolTime>
-		<reuseDelay>1000</reuseDelay>
 		<effectPoint>
 			<value level="1">-100</value>
 			<value level="2">-250</value>
@@ -1413,6 +1411,8 @@
 			<value level="19">-850</value>
 			<value level="20">-900</value>
 		</effectPoint>
+		<hitTime>1000</hitTime>
+		<isMagic>0</isMagic>
 		<mpConsume>
 			<value level="1">6</value>
 			<value level="2">14</value>
@@ -1435,8 +1435,7 @@
 			<value level="19">68</value>
 			<value level="20">70</value>
 		</mpConsume>
-		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
+		<reuseDelay>1000</reuseDelay>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
@@ -1461,7 +1460,6 @@
 					<value level="19">6485</value>
 					<value level="20">6544</value>
 				</power>
-				<criticalChance>15</criticalChance>
 			</effect>
 		</effects>
 	</skill>
@@ -1861,13 +1859,11 @@
 		<!-- Level 20: <Attack skill>. Attacks the enemy with horns. Deals damage equal to 136% of the guardian's P. Atk. Power 6133. -->
 		<icon>icon.pet_horn_pierce</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
-		<isMagic>0</isMagic>
 		<castRange>100</castRange>
-		<effectRange>400</effectRange>
-		<hitTime>1500</hitTime>
 		<coolTime>500</coolTime>
-		<reuseDelay>1000</reuseDelay>
 		<effectPoint>
 			<value level="1">-100</value>
 			<value level="2">-250</value>
@@ -1890,6 +1886,9 @@
 			<value level="19">-900</value>
 			<value level="20">-900</value>
 		</effectPoint>
+		<effectRange>400</effectRange>
+		<hitTime>1500</hitTime>
+		<isMagic>0</isMagic>
 		<mpConsume>
 			<value level="1">6</value>
 			<value level="2">14</value>
@@ -1912,8 +1911,8 @@
 			<value level="19">68</value>
 			<value level="20">70</value>
 		</mpConsume>
-		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
+		<nextAction>ATTACK</nextAction>
+		<reuseDelay>1000</reuseDelay>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
@@ -1938,7 +1937,6 @@
 					<value level="19">6080</value>
 					<value level="20">6133</value>
 				</power>
-				<criticalChance>15</criticalChance>
 			</effect>
 		</effects>
 	</skill>
@@ -2045,7 +2043,7 @@
 				<delay>600</delay>
 			</effect>
 			<effect name="BlockActions">
-				<allowedSkills>35016</allowedSkills>
+				<allowedSkills>35016;716;717</allowedSkills>
 			</effect>
 		</effects>
 		<selfEffects>
@@ -2099,7 +2097,6 @@
 		<hitTime>1000</hitTime>
 		<isMagic>0</isMagic>
 		<reuseDelay>3000</reuseDelay>
-		<trait>HATE</trait>
 		<effects>
 			<effect name="GetAgro" />
 			<effect name="AddHate">
@@ -2124,7 +2121,6 @@
 		<affectScope>POINT_BLANK</affectScope>
 		<effectPoint>-400</effectPoint>
 		<isDebuff>true</isDebuff>
-		<trait>SHOCK</trait>
 		<effects>
 			<effect name="BlockActions" />
 		</effects>
@@ -2164,7 +2160,7 @@
 		</effects>
 	</skill>
 	<skill id="49039" toLevel="1" name="Pulling Defense">
-		<!-- When Pulling Body is used:. Creates a barrier with 2000 HP for 10 sec. -->
+		<!-- When Pulling Body is used:. Creates a protective barrier with 2000 HP for 10 sec. -->
 		<icon>icon.skill10755</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -2346,14 +2342,12 @@
 		<!-- Level 20: <Attack skill>. Shoots a feather at the target. Deals damage equal to 148% of the guardian's P. Atk. Power 7353. Blocks the target's invisibility skills. -->
 		<icon>icon.pet_feather_arrow</icon>
 		<operateType>A2</operateType>
-		<basicProperty>PHYSICAL</basicProperty>
-		<isMagic>0</isMagic>
+		<targetType>ENEMY</targetType>
 		<abnormalTime>5</abnormalTime>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>700</castRange>
-		<effectRange>1200</effectRange>
-		<hitTime>1500</hitTime>
 		<coolTime>500</coolTime>
-		<reuseDelay>1000</reuseDelay>
 		<effectPoint>
 			<value level="1">-100</value>
 			<value level="2">-250</value>
@@ -2376,6 +2370,9 @@
 			<value level="19">-900</value>
 			<value level="20">-900</value>
 		</effectPoint>
+		<effectRange>1200</effectRange>
+		<hitTime>1500</hitTime>
+		<isMagic>0</isMagic>
 		<mpConsume>
 			<value level="1">6</value>
 			<value level="2">14</value>
@@ -2398,41 +2395,37 @@
 			<value level="19">68</value>
 			<value level="20">70</value>
 		</mpConsume>
-		<isDebuff>true</isDebuff>
-		<activateRate>-1</activateRate>
-		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
+		<reuseDelay>1000</reuseDelay>
 		<effects>
 			<effect name="DispelBySlot">
-				<dispel>INVINCIBILITY_SPECIAL,-99;HIDE,-99;DANCE_OF_SHADOW,-99</dispel>
+				<dispel>INVINCIBILITY_SPECIAL,-1;HIDE,-1;DANCE_OF_SHADOW,-1</dispel>
 			</effect>
 			<effect name="BlockAbnormalSlot">
 				<slot>INVINCIBILITY_SPECIAL;HIDE;DANCE_OF_SHADOW</slot>
 			</effect>
 			<effect name="PhysicalDamage">
 				<power>
-					<value level="1">2557</value>
-					<value level="2">2723</value>
-					<value level="3">2809</value>
-					<value level="4">3211</value>
-					<value level="5">3821</value>
-					<value level="6">4900</value>
-					<value level="7">5268</value>
-					<value level="8">5646</value>
-					<value level="9">6038</value>
-					<value level="10">6653</value>
-					<value level="11">6721</value>
-					<value level="12">6789</value>
-					<value level="13">6861</value>
-					<value level="14">6930</value>
-					<value level="15">6999</value>
-					<value level="16">7068</value>
-					<value level="17">7141</value>
-					<value level="18">7211</value>
-					<value level="19">7282</value>
-					<value level="20">7353</value>
+					<value level="1">115</value>
+					<value level="2">446</value>
+					<value level="3">619</value>
+					<value level="4">1422</value>
+					<value level="5">2642</value>
+					<value level="6">4801</value>
+					<value level="7">5536</value>
+					<value level="8">6293</value>
+					<value level="9">7076</value>
+					<value level="10">8306</value>
+					<value level="11">8442</value>
+					<value level="12">8578</value>
+					<value level="13">8722</value>
+					<value level="14">8860</value>
+					<value level="15">8998</value>
+					<value level="16">9136</value>
+					<value level="17">9283</value>
+					<value level="18">9422</value>
+					<value level="19">9564</value>
+					<value level="20">9706</value>
 				</power>
-				<criticalChance>15</criticalChance>
 			</effect>
 		</effects>
 	</skill>
@@ -2522,7 +2515,6 @@
 		</mpConsume>
 		<nextAction>ATTACK</nextAction>
 		<reuseDelay>20000</reuseDelay>
-		<trait>SHOCK</trait>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
@@ -2546,21 +2538,21 @@
 		</effects>
 	</skill>
 	<skill id="49045" toLevel="15" name="Feather Storm">
-		<!-- Level 1: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 3881. With a certain chance, the target's Speed -50%. -->
-		<!-- Level 2: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 3946. With a certain chance, the target's Speed -50%. -->
-		<!-- Level 3: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4016. With a certain chance, the target's Speed -50%. -->
-		<!-- Level 4: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4082. With a certain chance, the target's Speed -50%. -->
-		<!-- Level 5: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4153. With a certain chance, the target's Speed -50%. -->
-		<!-- Level 6: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4222. With a certain chance, the target's Speed -50%. -->
-		<!-- Level 7: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4289. With a certain chance, the target's Speed -50%. -->
-		<!-- Level 8: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4361. With a certain chance, the target's Speed -50%. -->
-		<!-- Level 9: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4430. With a certain chance, the target's Speed -50%. -->
-		<!-- Level 10: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4499. With a certain chance, the target's Speed -50%. -->
-		<!-- Level 11: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4568. With a certain chance, the target's Speed -50%. -->
-		<!-- Level 12: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4642. With a certain chance, the target's Speed -50%. -->
-		<!-- Level 13: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4711. With a certain chance, the target's Speed -50%. -->
-		<!-- Level 14: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4782. With a certain chance, the target's Speed -50%. -->
-		<!-- Level 15: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4853. With a certain chance, the target's Speed -50%. -->
+		<!-- Level 1: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 3881. With a certain chance, the target's Speed -50%. -->
+		<!-- Level 2: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 3946. With a certain chance, the target's Speed -50%. -->
+		<!-- Level 3: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4016. With a certain chance, the target's Speed -50%. -->
+		<!-- Level 4: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4082. With a certain chance, the target's Speed -50%. -->
+		<!-- Level 5: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4153. With a certain chance, the target's Speed -50%. -->
+		<!-- Level 6: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4222. With a certain chance, the target's Speed -50%. -->
+		<!-- Level 7: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4289. With a certain chance, the target's Speed -50%. -->
+		<!-- Level 8: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4361. With a certain chance, the target's Speed -50%. -->
+		<!-- Level 9: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4430. With a certain chance, the target's Speed -50%. -->
+		<!-- Level 10: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4499. With a certain chance, the target's Speed -50%. -->
+		<!-- Level 11: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4568. With a certain chance, the target's Speed -50%. -->
+		<!-- Level 12: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4642. With a certain chance, the target's Speed -50%. -->
+		<!-- Level 13: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4711. With a certain chance, the target's Speed -50%. -->
+		<!-- Level 14: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4782. With a certain chance, the target's Speed -50%. -->
+		<!-- Level 15: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4853. With a certain chance, the target's Speed -50%. -->
 		<icon>icon.pet_feather_trap</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -2625,7 +2617,7 @@
 					<value level="12">12</value>
 					<value level="13">13</value>
 					<value level="14">14</value>
-					<value level="15">15</value>
+					<value level="15">15</value> 
 				</skillLevel>
 			</effect>
 		</effects>
@@ -2683,21 +2675,21 @@
 		</effects>
 	</skill>
 	<skill id="49048" toLevel="15" name="Feather Storm - Explosion">
-		<!-- Level 1: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 3881. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
-		<!-- Level 2: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 3946. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
-		<!-- Level 3: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4016. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
-		<!-- Level 4: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4082. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
-		<!-- Level 5: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4153. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
-		<!-- Level 6: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4222. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
-		<!-- Level 7: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4289. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
-		<!-- Level 8: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4361. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
-		<!-- Level 9: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4430. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
-		<!-- Level 10: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4499. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
-		<!-- Level 11: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4568. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
-		<!-- Level 12: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4642. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
-		<!-- Level 13: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4711. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
-		<!-- Level 14: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4782. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
-		<!-- Level 15: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and nearby enemies based on the guardian's P. Atk. Power 4853. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
+		<!-- Level 1: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 3881. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
+		<!-- Level 2: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 3946. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
+		<!-- Level 3: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4016. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
+		<!-- Level 4: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4082. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
+		<!-- Level 5: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4153. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
+		<!-- Level 6: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4222. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
+		<!-- Level 7: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4289. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
+		<!-- Level 8: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4361. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
+		<!-- Level 9: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4430. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
+		<!-- Level 10: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4499. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
+		<!-- Level 11: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4568. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
+		<!-- Level 12: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4642. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
+		<!-- Level 13: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4711. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
+		<!-- Level 14: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4782. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
+		<!-- Level 15: <Suppression skill>. Attacks with several feathers. Deals P. damage to the target and surrounding enemies based on the guardian's P. Atk. Power 4853. With a certain chance, the target's Speed -50%. Additionally, triggers <font color="FF8000">Explosion Attack</font>. <font color="FF8000">Explosion Attack</font>. Attacks the target dealing damage equal to 150% of the guardian's P. Atk. -->
 		<icon>icon.pet_feather_trap</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -2754,7 +2746,7 @@
 					<value level="4">4</value>
 					<value level="5">5</value>
 					<value level="6">6</value>
-					<value level="7">7</value>
+					<value level="7">7</value> 
 					<value level="8">8</value>
 					<value level="9">9</value>
 					<value level="10">10</value>
@@ -2932,7 +2924,7 @@
 					<value level="3">10</value>
 					<value level="4">10</value>
 					<value level="5">10</value>
-					<value level="6">10</value>
+					<value level="6">10</value> 
 					<value level="7">10</value>
 					<value level="8">10</value>
 				</amount>
@@ -2945,7 +2937,7 @@
 					<value level="3">150</value>
 					<value level="4">180</value>
 					<value level="5">200</value>
-					<value level="6">200</value>
+					<value level="6">200</value> 
 					<value level="7">200</value>
 					<value level="8">200</value>
 				</amount>
@@ -3028,13 +3020,11 @@
 		<!-- Level 20: <Attack/ Pull skill>. Bites the target ferociously. Attacks the target dealing damage equal to 148% of the guardian's P. Atk. Power 7353. If the target is a character, pulls them to Dragon. <font color="FFFF00">Special effect</font>. With a certain chance on attack, the skill is changed into <font color="FFFFFF">Double Crippling Bite</font> attacking the target twice. In transcendent instance zones the skill is not changed into Double Crippling Bite. -->
 		<icon>icon.pet_bite_crush</icon>
 		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
-		<isMagic>0</isMagic>
 		<castRange>100</castRange>
-		<effectRange>400</effectRange>
-		<hitTime>1000</hitTime>
 		<coolTime>500</coolTime>
-		<reuseDelay>1000</reuseDelay>
 		<effectPoint>
 			<value level="1">-100</value>
 			<value level="2">-250</value>
@@ -3057,6 +3047,10 @@
 			<value level="19">-900</value>
 			<value level="20">-900</value>
 		</effectPoint>
+		<effectRange>400</effectRange>
+		<hitTime>1000</hitTime>
+		<isDebuff>true</isDebuff>
+		<isMagic>0</isMagic>
 		<mpConsume>
 			<value level="1">6</value>
 			<value level="2">14</value>
@@ -3079,8 +3073,14 @@
 			<value level="19">68</value>
 			<value level="20">70</value>
 		</mpConsume>
-		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
+		<reuseDelay>1000</reuseDelay>
+		<trait>PULL</trait>
+		<pvpEffects>
+			<effect name="PullBack">
+				<speed>600</speed>
+				<delay>600</delay>
+			</effect>
+		</pvpEffects>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
@@ -3105,10 +3105,8 @@
 					<value level="19">7282</value>
 					<value level="20">7353</value>
 				</power>
-				<criticalChance>15</criticalChance>
+				<repeatCount>2</repeatCount>
 			</effect>
-		</effects>
-		<pvpEffects>
 			<effect name="CallSkill">
 				<skillId>49303</skillId> <!-- Crippling Bite -->
 				<skillLevel>
@@ -3133,8 +3131,9 @@
 					<value level="19">19</value>
 					<value level="20">20</value>
 				</skillLevel>
+				<chance>30</chance>
 			</effect>
-		</pvpEffects>
+		</effects>
 	</skill>
 	<skill id="49053" toLevel="20" name="Double Crippling Bite">
 		<!-- Level 1: <Attack/ Pull skill>. Bites the target ferociously twice. Attacks the target dealing damage equal to 100% of the guardian's P. Atk. Power 2557. If the target is a character, pulls them forward. -->
@@ -3374,12 +3373,12 @@
 		<trait>SHOCK</trait>
 		<effects>
 			<effect name="BlockActions">
-				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045</allowedSkills>
+				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045;716;717</allowedSkills>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="49058" toLevel="1" name="Perfect Bite">
-		<!-- <font color="FFFF00"><Skill upgrade></font>. Crippling Bite → Double Crippling Bite. The skill cannot be upgraded in transcendent instance zones. -->
+		<!-- <font color="FFFF00"><Skill upgrade></font>. Crippling Bite â†’ Double Crippling Bite. The skill cannot be upgraded in transcendent instance zones. -->
 		<icon>icon.skill0325</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -3547,12 +3546,10 @@
 		<!-- Level 20: <<font color="00FF00">Changing attack skill</font>>. The attack type is based on the distance to the target. Melee: Attacks with fox fire enhanced by powerful spells. Ranged: Shoots fox fire that tracks the target. Attacks the target dealing damage equal to 148% of the guardian's P. Atk. Power 19,800. -->
 		<icon>icon.pet_fox_fire</icon>
 		<operateType>A1</operateType>
-		<basicProperty>PHYSICAL</basicProperty>
-		<isMagic>0</isMagic>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
 		<castRange>400</castRange>
-		<effectRange>600</effectRange>
-		<hitTime>1000</hitTime>
-		<reuseDelay>1000</reuseDelay>
+		<coolTime>500</coolTime>
 		<effectPoint>
 			<value level="1">-100</value>
 			<value level="2">-200</value>
@@ -3575,26 +3572,66 @@
 			<value level="19">-890</value>
 			<value level="20">-900</value>
 		</effectPoint>
-		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
+		<effectRange>1100</effectRange>
+		<hitTime>1000</hitTime>
+		<mpConsume>
+			<value level="1">11</value>
+			<value level="2">19</value>
+			<value level="3">27</value>
+			<value level="4">35</value>
+			<value level="5">43</value>
+			<value level="6">51</value>
+			<value level="7">55</value>
+			<value level="8">59</value>
+			<value level="9">63</value>
+			<value level="10">67</value>
+			<value level="11">67</value>
+			<value level="12">68</value>
+			<value level="13">69</value>
+			<value level="14">70</value>
+			<value level="15">71</value>
+			<value level="16">71</value>
+			<value level="17">72</value>
+			<value level="18">73</value>
+			<value level="19">74</value>
+			<value level="20">75</value>
+		</mpConsume>
+		<nextAction>ATTACK</nextAction>
+		<reuseDelay>1000</reuseDelay>
 		<effects>
-			<effect name="TriggerSkillByDualRange">
-				<closeSkill>49064</closeSkill>
-				<rangeSkill>49065</rangeSkill>
-				<distance>120</distance>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">2750</value>
+					<value level="2">2875</value>
+					<value level="3">3000</value>
+					<value level="4">3250</value>
+					<value level="5">3500</value>
+					<value level="6">3750</value>
+					<value level="7">4000</value>
+					<value level="8">4250</value>
+					<value level="9">4500</value>
+					<value level="10">4750</value>
+					<value level="11">5000</value>
+					<value level="12">5125</value>
+					<value level="13">5250</value>
+					<value level="14">5375</value>
+					<value level="15">5500</value>
+					<value level="16">5575</value>
+					<value level="17">5650</value>
+					<value level="18">5750</value>
+					<value level="19">5875</value>
+					<value level="20">6000</value>
+				</power>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="49064" toLevel="20" name="Fox Fire">
 		<icon>icon.pet_fox_fire</icon>
-		<isHidingMessages>true</isHidingMessages>
 		<operateType>A1</operateType>
-		<basicProperty>PHYSICAL</basicProperty>
-		<isMagic>0</isMagic>
-		<castRange>120</castRange>
-		<effectRange>400</effectRange>
-		<hitTime>1000</hitTime>
-		<reuseDelay>1000</reuseDelay>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<castRange>400</castRange>
+		<coolTime>500</coolTime>
 		<effectPoint>
 			<value level="1">-100</value>
 			<value level="2">-200</value>
@@ -3617,6 +3654,8 @@
 			<value level="19">-890</value>
 			<value level="20">-900</value>
 		</effectPoint>
+		<effectRange>1100</effectRange>
+		<hitTime>1000</hitTime>
 		<mpConsume>
 			<value level="1">11</value>
 			<value level="2">19</value>
@@ -3639,46 +3678,42 @@
 			<value level="19">74</value>
 			<value level="20">75</value>
 		</mpConsume>
-		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
+		<nextAction>ATTACK</nextAction>
+		<reuseDelay>1000</reuseDelay>
 		<effects>
 			<effect name="PhysicalDamage">
-				<power>
-					<value level="1">2196</value>
-					<value level="2">2744</value>
-					<value level="3">3430</value>
-					<value level="4">4288</value>
-					<value level="5">5360</value>
-					<value level="6">6306</value>
-					<value level="7">7418</value>
-					<value level="8">8727</value>
-					<value level="9">10267</value>
-					<value level="10">11408</value>
-					<value level="11">12676</value>
-					<value level="12">14084</value>
-					<value level="13">15649</value>
-					<value level="14">16472</value>
-					<value level="15">17339</value>
-					<value level="16">18252</value>
-					<value level="17">19212</value>
-					<value level="18">19406</value>
-					<value level="19">19602</value>
-					<value level="20">19800</value>
-				</power>
-				<criticalChance>15</criticalChance>
+				<pAtkMod>
+					<value level="1">110</value>
+					<value level="2">115</value>
+					<value level="3">120</value>
+					<value level="4">130</value>
+					<value level="5">140</value>
+					<value level="6">150</value>
+					<value level="7">160</value>
+					<value level="8">170</value>
+					<value level="9">180</value>
+					<value level="10">190</value>
+					<value level="11">200</value>
+					<value level="12">205</value>
+					<value level="13">210</value>
+					<value level="14">215</value>
+					<value level="15">220</value>
+					<value level="16">223</value>
+					<value level="17">226</value>
+					<value level="18">230</value>
+					<value level="19">235</value>
+					<value level="20">240</value>
+				</pAtkMod>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="49065" toLevel="20" name="Fox Fire">
 		<icon>icon.pet_fox_fire</icon>
-		<isHidingMessages>true</isHidingMessages>
 		<operateType>A1</operateType>
-		<basicProperty>PHYSICAL</basicProperty>
-		<isMagic>0</isMagic>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
 		<castRange>400</castRange>
-		<effectRange>900</effectRange>
-		<hitTime>1000</hitTime>
-		<reuseDelay>1000</reuseDelay>
+		<coolTime>500</coolTime>
 		<effectPoint>
 			<value level="1">-100</value>
 			<value level="2">-200</value>
@@ -3701,6 +3736,8 @@
 			<value level="19">-890</value>
 			<value level="20">-900</value>
 		</effectPoint>
+		<effectRange>1100</effectRange>
+		<hitTime>1000</hitTime>
 		<mpConsume>
 			<value level="1">11</value>
 			<value level="2">19</value>
@@ -3723,33 +3760,32 @@
 			<value level="19">74</value>
 			<value level="20">75</value>
 		</mpConsume>
-		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
+		<nextAction>ATTACK</nextAction>
+		<reuseDelay>1000</reuseDelay>
 		<effects>
 			<effect name="PhysicalDamage">
-				<power>
-					<value level="1">2196</value>
-					<value level="2">2744</value>
-					<value level="3">3430</value>
-					<value level="4">4288</value>
-					<value level="5">5360</value>
-					<value level="6">6306</value>
-					<value level="7">7418</value>
-					<value level="8">8727</value>
-					<value level="9">10267</value>
-					<value level="10">11408</value>
-					<value level="11">12676</value>
-					<value level="12">14084</value>
-					<value level="13">15649</value>
-					<value level="14">16472</value>
-					<value level="15">17339</value>
-					<value level="16">18252</value>
-					<value level="17">19212</value>
-					<value level="18">19406</value>
-					<value level="19">19602</value>
-					<value level="20">19800</value>
-				</power>
-				<criticalChance>15</criticalChance>
+				<pAtkMod>
+					<value level="1">1.10</value>
+					<value level="2">1.15</value>
+					<value level="3">1.20</value>
+					<value level="4">1.30</value>
+					<value level="5">1.40</value>
+					<value level="6">1.50</value>
+					<value level="7">1.60</value>
+					<value level="8">1.70</value>
+					<value level="9">1.80</value>
+					<value level="10">1.90</value>
+					<value level="11">2.00</value>
+					<value level="12">2.05</value>
+					<value level="13">2.10</value>
+					<value level="14">2.15</value>
+					<value level="15">2.20</value>
+					<value level="16">2.23</value>
+					<value level="17">2.26</value>
+					<value level="18">2.30</value>
+					<value level="19">2.35</value>
+					<value level="20">2.40</value>
+				</pAtkMod>
 			</effect>
 		</effects>
 	</skill>
@@ -3863,11 +3899,11 @@
 		</effects>
 	</skill>
 	<skill id="49068" toLevel="5" name="Fox Call">
-		<!-- Level 1: <Special skill>. Summons foxes. Summoned foxes cast <Powerful Spell> that decreases all types of speed of nearby enemies. <Powerful Spell>. Duration: 3 sec. Atk. Spd. -200. Casting Spd. -200. Speed -200. Foxes summoned: 3 to 5 -->
-		<!-- Level 2: <Special skill>. Summons foxes. Summoned foxes cast <Powerful Spell> that decreases all types of speed of nearby enemies. <Powerful Spell>. Duration: 3 sec. Atk. Spd. -200. Casting Spd. -200. Speed -200. Foxes summoned: 3 to 6 -->
-		<!-- Level 3: <Special skill>. Summons foxes. Summoned foxes cast <Powerful Spell> that decreases all types of speed of nearby enemies. <Powerful Spell>. Duration: 3 sec. Atk. Spd. -200. Casting Spd. -200. Speed -200. Foxes summoned: 3 to 7 -->
-		<!-- Level 4: <Special skill>. Summons foxes. Summoned foxes cast <Powerful Spell> that decreases all types of speed of nearby enemies. <Powerful Spell>. Duration: 3 sec. Atk. Spd. -200. Casting Spd. -200. Speed -200. Foxes summoned: 3 to 8 -->
-		<!-- Level 5: <Special skill>. Summons foxes. Summoned foxes cast <Powerful Spell> that decreases all types of speed of nearby enemies. <Powerful Spell>. Duration: 3 sec. Atk. Spd. -200. Casting Spd. -200. Speed -200. Foxes summoned: 3 to 9 -->
+		<!-- Level 1: <Special skill>. Summons foxes. Summoned foxes cast <Powerful Spell> that decreases all types of speed of surrounding enemies. <Powerful Spell>. Duration: 3 sec. Atk. Spd. -200. Casting Spd. -200. Speed -200. Foxes summoned: 3 to 5 -->
+		<!-- Level 2: <Special skill>. Summons foxes. Summoned foxes cast <Powerful Spell> that decreases all types of speed of surrounding enemies. <Powerful Spell>. Duration: 3 sec. Atk. Spd. -200. Casting Spd. -200. Speed -200. Foxes summoned: 3 to 6 -->
+		<!-- Level 3: <Special skill>. Summons foxes. Summoned foxes cast <Powerful Spell> that decreases all types of speed of surrounding enemies. <Powerful Spell>. Duration: 3 sec. Atk. Spd. -200. Casting Spd. -200. Speed -200. Foxes summoned: 3 to 7 -->
+		<!-- Level 4: <Special skill>. Summons foxes. Summoned foxes cast <Powerful Spell> that decreases all types of speed of surrounding enemies. <Powerful Spell>. Duration: 3 sec. Atk. Spd. -200. Casting Spd. -200. Speed -200. Foxes summoned: 3 to 8 -->
+		<!-- Level 5: <Special skill>. Summons foxes. Summoned foxes cast <Powerful Spell> that decreases all types of speed of surrounding enemies. <Powerful Spell>. Duration: 3 sec. Atk. Spd. -200. Casting Spd. -200. Speed -200. Foxes summoned: 3 to 9 -->
 		<icon>icon.pet_fox_field</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
@@ -3895,7 +3931,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="49069" toLevel="3" name="Pet's Protection - Master Blessing">
+	<skill id="49069" toLevel="2" name="Pet's Protection - Master Blessing">
 		<!-- Level 1: <Pet's Protection>. Increases the owner's stats. <font color="FFFF00">Buff</font>. Damage +0.5%. Note!. Does not stack with other Pet's Protection effects. While one Pet's Protection is active, you cannot get another. -->
 		<!-- Level 2: <Pet's Protection>. Increases the owner's stats. <font color="FFFF00">Buff</font>. Damage +1%. Note!. Does not stack with other Pet's Protection effects. While one Pet's Protection is active, you cannot get another. -->
 		<!-- Level 3: <Pet's Protection>. Increases the owner's stats. <font color="FFFF00">Buff</font>. Damage +1.5%. Note!. Does not stack with other Pet's Protection effects. While one Pet's Protection is active, you cannot get another. -->
@@ -3905,12 +3941,10 @@
 		<abnormalLevel>
 			<value level="1">1</value>
 			<value level="2">2</value>
-			<value level="3">3</value>
 		</abnormalLevel>
 		<abnormalTime>
 			<value level="1">120</value>
 			<value level="2">180</value>
-			<value level="3">180</value>
 		</abnormalTime>
 		<abnormalType>PET_PROTECTION</abnormalType>
 		<affectScope>SINGLE</affectScope>
@@ -3924,7 +3958,6 @@
 				<amount>
 					<value level="1">0.5</value>
 					<value level="2">1</value>
-					<value level="3">1.5</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3932,7 +3965,6 @@
 				<amount>
 					<value level="1">0.5</value>
 					<value level="2">1</value>
-					<value level="3">1.5</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3940,7 +3972,6 @@
 				<amount>
 					<value level="1">0.5</value>
 					<value level="2">1</value>
-					<value level="3">1.5</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3948,7 +3979,6 @@
 				<amount>
 					<value level="1">0.5</value>
 					<value level="2">1</value>
-					<value level="3">1.5</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3956,7 +3986,6 @@
 				<amount>
 					<value level="1">0.5</value>
 					<value level="2">1</value>
-					<value level="3">1.5</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3964,14 +3993,13 @@
 				<amount>
 					<value level="1">0.5</value>
 					<value level="2">1</value>
-					<value level="3">1.5</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="49070" toLevel="1" name="Magic Power Boost">
-		<!-- Increases the Fox's magic power. <font color="FFFF00"><Skill upgrade></font>. Number of 'Fox Fire' attacks: 1 → 2. The skill cannot be upgraded in transcendent instance zones. -->
+		<!-- Increases the Fox's magic power. <font color="FFFF00"><Skill upgrade></font>. Number of 'Fox Fire' attacks: 1 â†’ 2. The skill cannot be upgraded in transcendent instance zones. -->
 		<icon>icon.skill8905</icon>
 		<operateType>A2</operateType>
 	</skill>
@@ -4045,13 +4073,10 @@
 		<!-- Level 12: <Attack skill>. Attacks the target dealing damage equal to 148% of the guardian's P. Atk. Power 30,090. -->
 		<icon>icon.s_raven_javelin_throw_high</icon>
 		<operateType>A1</operateType>
-		<basicProperty>PHYSICAL</basicProperty>
-		<isMagic>0</isMagic>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
 		<castRange>600</castRange>
-		<effectRange>900</effectRange>
-		<hitTime>800</hitTime>
 		<coolTime>200</coolTime>
-		<reuseDelay>1000</reuseDelay>
 		<effectPoint>
 			<value level="1">-9</value>
 			<value level="2">-90</value>
@@ -4066,6 +4091,8 @@
 			<value level="11">-792</value>
 			<value level="12">-810</value>
 		</effectPoint>
+		<hitTime>800</hitTime>
+		<magicCriticalRate>5</magicCriticalRate>
 		<mpConsume>
 			<value level="1">11</value>
 			<value level="2">16</value>
@@ -4080,8 +4107,7 @@
 			<value level="11">66</value>
 			<value level="12">71</value>
 		</mpConsume>
-		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
+		<reuseDelay>1000</reuseDelay>
 		<conditions>
 			<condition name="EquipWeapon">
 				<weaponType>
@@ -4092,20 +4118,19 @@
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
-					<value level="1">4691</value>
-					<value level="2">5863</value>
-					<value level="3">7329</value>
-					<value level="4">9161</value>
-					<value level="5">11451</value>
-					<value level="6">13472</value>
-					<value level="7">15849</value>
-					<value level="8">18646</value>
-					<value level="9">21936</value>
-					<value level="10">24373</value>
-					<value level="11">27081</value>
-					<value level="12">30090</value>
+					<value level="1">1295</value>
+					<value level="2">2590</value>
+					<value level="3">3886</value>
+					<value level="4">5181</value>
+					<value level="5">6476</value>
+					<value level="6">7772</value>
+					<value level="7">9067</value>
+					<value level="8">10362</value>
+					<value level="9">11658</value>
+					<value level="10">12953</value>
+					<value level="11">14248</value>
+					<value level="12">15544</value>
 				</power>
-				<criticalChance>15</criticalChance>
 			</effect>
 		</effects>
 	</skill>
@@ -4233,7 +4258,7 @@
 		<trait>SHOCK</trait>
 		<effects>
 			<effect name="BlockActions">
-				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045</allowedSkills>
+				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045;716;717</allowedSkills>
 			</effect>
 		</effects>
 	</skill>
@@ -4355,13 +4380,10 @@
 		<!-- Level 12: <Attack skill>. Attacks the target dealing damage equal to 148% of the guardian's P. Atk. Power 33,950. -->
 		<icon>icon.s_vulkan_blunt_batting_high</icon>
 		<operateType>A1</operateType>
-		<basicProperty>PHYSICAL</basicProperty>
-		<isMagic>0</isMagic>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
 		<castRange>300</castRange>
-		<effectRange>600</effectRange>
-		<hitTime>300</hitTime>
 		<coolTime>200</coolTime>
-		<reuseDelay>1000</reuseDelay>
 		<effectPoint>
 			<value level="1">-9</value>
 			<value level="2">-90</value>
@@ -4376,6 +4398,8 @@
 			<value level="11">-792</value>
 			<value level="12">-810</value>
 		</effectPoint>
+		<hitTime>300</hitTime>
+		<magicCriticalRate>5</magicCriticalRate>
 		<mpConsume>
 			<value level="1">11</value>
 			<value level="2">16</value>
@@ -4390,32 +4414,24 @@
 			<value level="11">66</value>
 			<value level="12">71</value>
 		</mpConsume>
-		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
-		<conditions>
-			<condition name="EquipWeapon">
-				<weaponType>
-					<item>BLUNT</item>
-				</weaponType>
-			</condition>
-		</conditions>
+		<reuseDelay>1000</reuseDelay>
 		<effects>
-			<effect name="PhysicalDamage">
-				<power>
-					<value level="1">5291</value>
-					<value level="2">6614</value>
-					<value level="3">8268</value>
-					<value level="4">10335</value>
-					<value level="5">12919</value>
-					<value level="6">15199</value>
-					<value level="7">17881</value>
-					<value level="8">21037</value>
-					<value level="9">24749</value>
-					<value level="10">27499</value>
-					<value level="11">30555</value>
-					<value level="12">33950</value>
-				</power>
-				<criticalChance>15</criticalChance>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">1554</value>
+					<value level="2">3108</value>
+					<value level="3">4663</value>
+					<value level="4">6217</value>
+					<value level="5">7772</value>
+					<value level="6">9326</value>
+					<value level="7">10880</value>
+					<value level="8">12435</value>
+					<value level="9">13989</value>
+					<value level="10">15544</value>
+					<value level="11">17098</value>
+					<value level="12">18652</value>
+				</amount>
+				<mode>PER</mode>
 			</effect>
 		</effects>
 	</skill>
@@ -4615,7 +4631,13 @@
 				<knockDown>true</knockDown>
 			</effect>
 			<effect name="BlockActions">
-				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045</allowedSkills>
+				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045;716;717</allowedSkills>
+			</effect>
+			<effect name="DefenceTrait">
+				<DERANGEMENT>100</DERANGEMENT>
+				<SLEEP>100</SLEEP>
+				<HOLD>100</HOLD>
+				<SHOCK>100</SHOCK>
 			</effect>
 		</effects>
 	</skill>
@@ -5350,3 +5372,4 @@
 		<isMagic>5</isMagic>
 	</skill>
 </list>
+

@@ -34,6 +34,7 @@ import org.l2jmobius.gameserver.entity.zone.ZoneId;
 import org.l2jmobius.gameserver.managers.CastleManager;
 import org.l2jmobius.gameserver.managers.CursedWeaponsManager;
 import org.l2jmobius.gameserver.managers.RankManager;
+import org.l2jmobius.gameserver.mechanics.stats.Stat;
 import org.l2jmobius.gameserver.mechanics.variables.PlayerVariables;
 import org.l2jmobius.gameserver.network.GameClient;
 import org.l2jmobius.gameserver.network.ServerPackets;
@@ -504,7 +505,7 @@ public class UserInfo extends AbstractComponentPacket<UserInfoType>
 		if (containsMask(UserInfoType.STAT_POINTS)) // 235
 		{
 			buffer.writeShort(28);
-			buffer.writeShort(_player.getLevel() < 76 ? 0 : (_player.getLevel() - 75) + _variables.getInt(PlayerVariables.ELIXIRS_AVAILABLE, 0)); // Usable points
+			buffer.writeShort(_player.getLevel() < 76 ? 0 : (_player.getLevel() - 75) + _variables.getInt(PlayerVariables.ELIXIRS_AVAILABLE, 0) + (int) _player.getStat().getValue(Stat.ELIXIR_USAGE_LIMIT, 0)); // Usable points
 			
 			buffer.writeShort(_variables.getInt(PlayerVariables.STAT_STR, 0)); // 493
 			buffer.writeShort(_variables.getInt(PlayerVariables.STAT_DEX, 0)); // 493

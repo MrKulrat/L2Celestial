@@ -187,7 +187,7 @@
 		<operateType>A1</operateType>
 	</skill>
 	<skill id="49621" toLevel="1" name="Blue Dragon's Magic Energy - Recovery">
-		<!-- The Blue Dragon's magic energy will make the new year very special for you!. P. Atk. +202. M. Atk. +202. P. Def. +202. M. Def. +202. Atk. Spd. +4. Casting Spd. +4. PvE damage bonus +2%. Acquired XP/ SP +4%. <Blue Dragon's Recovery>. With a 2% chance, recovers 4% HP/ 1% MP on attack. (Trigger cooldown: 24 sec.). <font color="FF0000">Note!</font>. You cannot get Blue Dragon's Energy if you already have Blue Dragon's Magic Energy. The effect remains after death. You can cancel the effect by yourself. -->
+		<!-- The Blue Dragon's magic energy will make the new year very special for you!. P. Atk. +202. M. Atk. +202. P. Def. +202. M. Def. +202. Atk. Spd. +4. Casting Spd. +4. PvE damage +2%. Acquired XP/ SP +4%. <Blue Dragon's Recovery>. With a 2% chance, recovers 4% HP/ 1% MP on attack. (Trigger cooldown: 24 sec.). <font color="FF0000">Note!</font>. You cannot get Blue Dragon's Energy, if you already have Blue Dragon's Magic Energy. The effect remains after death. You can cancel the effect by yourself. -->
 		<icon>icon.s_npc_ev_newyear_dragon_buff</icon>
 		<operateType>A1</operateType>
 		<effectPoint>1</effectPoint>
@@ -202,7 +202,7 @@
 		<reuseDelay>24000</reuseDelay>
 	</skill>
 	<skill id="49623" toLevel="1" name="Blue Dragon's Magic Energy - Defense">
-		<!-- The Blue Dragon's magic energy will make the new year very special for you!. P. Atk. +202. M. Atk. +202. P. Def. +202. M. Def. +202. Atk. Spd. +4. Casting Spd. +4. PvE damage bonus +2%. Acquired XP/ SP +4%. <Blue Dragon's Defense>. With a 2% chance, received damage -4% when hit. (Trigger cooldown: 24 sec.). <font color="FF0000">Note!</font>. You cannot get Blue Dragon's Energy if you already have Blue Dragon's Magic Energy. The effect remains after death. You can cancel the effect by yourself. -->
+		<!-- The Blue Dragon's magic energy will make the new year very special for you!. P. Atk. +202. M. Atk. +202. P. Def. +202. M. Def. +202. Atk. Spd. +4. Casting Spd. +4. PvE damage +2%. Acquired XP/ SP +4%. <Blue Dragon's Defense>. With a 2% chance, received damage -4% when hit. (Trigger cooldown: 24 sec.). <font color="FF0000">Note!</font>. You cannot get Blue Dragon's Energy, if you already have Blue Dragon's Magic Energy. The effect remains after death. You can cancel the effect by yourself. -->
 		<icon>icon.s_npc_ev_newyear_dragon_buff</icon>
 		<operateType>A1</operateType>
 		<effectPoint>1</effectPoint>
@@ -217,7 +217,7 @@
 		<reuseDelay>24000</reuseDelay>
 	</skill>
 	<skill id="49625" toLevel="1" name="Blue Dragon's Magic Energy - Attack">
-		<!-- The Blue Dragon's magic energy will make the new year very special for you!. P. Atk. +202. M. Atk. +202. P. Def. +202. M. Def. +202. Atk. Spd. +4. Casting Spd. +4. PvE damage bonus +2%. Acquired XP/ SP +4%. <Blue Dragon's Beat>. With a 2% chance, on attack:. Makes an additional attack based on your attack type. - P. attack: Power 6000. - M. attack: Power 130. (Trigger cooldown: 24 sec.). <font color="FF0000">Note!</font>. You cannot get Blue Dragon's Energy if you already have Blue Dragon's Magic Energy. The effect remains after death. You can cancel the effect by yourself. -->
+		<!-- The Blue Dragon's magic energy will make the new year very special for you!. P. Atk. +202. M. Atk. +202. P. Def. +202. M. Def. +202. Atk. Spd. +4. Casting Spd. +4. PvE damage +2%. Acquired XP/ SP +4%. <Blue Dragon's Beat>. With a 2% chance, on attack:. Makes an additional attack based on your attack type. -P. attack: power 6000. -M. attack: power 130. (Trigger cooldown: 24 sec.). <font color="FF0000">Note!</font>. You cannot get Blue Dragon's Energy, if you already have Blue Dragon's Magic Energy. The effect remains after death. You can cancel the effect by yourself. -->
 		<icon>icon.s_npc_ev_newyear_dragon_buff</icon>
 		<operateType>A1</operateType>
 		<effectPoint>1</effectPoint>
@@ -417,7 +417,7 @@
 		<isDebuff>true</isDebuff>
 		<lvlBonusRate>20</lvlBonusRate>
 		<magicCriticalRate>5</magicCriticalRate>
-		<trait>KNOCKBACK</trait>
+		<trait>KNOCKDOWN</trait>
 		<effects>
 			<effect name="KnockBack">
 				<distance>0</distance>
@@ -425,6 +425,12 @@
 				<knockDown>true</knockDown>
 			</effect>
 			<effect name="BlockActions" />
+			<effect name="DefenceTrait">
+				<DERANGEMENT>100</DERANGEMENT>
+				<SLEEP>100</SLEEP>
+				<HOLD>100</HOLD>
+				<SHOCK>100</SHOCK>
+			</effect>
 		</effects>
 	</skill>
 	<skill id="49647" toLevel="2" name="Armeria's Bleed">
@@ -670,7 +676,7 @@
 		<isMagic>6</isMagic>
 	</skill>
 	<skill id="49670" toLevel="1" name="Burial Beetle's AoE Attack">
-		<!-- Deals massive damage to nearby enemies. -->
+		<!-- Deals heavy damage to surrounding enemies. -->
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
 		<coolTime>500</coolTime>
@@ -722,7 +728,7 @@
 		<isDebuff>true</isDebuff>
 	</skill>
 	<skill id="49676" toLevel="1" name="Harp's Sweeping Blow">
-		<!-- Deals massive damage to nearby enemies. -->
+		<!-- Deals heavy damage to surrounding enemies. -->
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
 		<coolTime>500</coolTime>

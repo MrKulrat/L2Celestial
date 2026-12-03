@@ -97,7 +97,7 @@
 		<reuseDelay>2500</reuseDelay>
 	</skill>
 	<skill id="50107" toLevel="1" name="Pirate's Slash">
-		<!-- Attacks the enemy. Power 2112. -->
+		<!-- Attacks the enemy with 2112 power. -->
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
 		<castRange>40</castRange>
@@ -106,7 +106,7 @@
 		<reuseDelay>2500</reuseDelay>
 	</skill>
 	<skill id="50108" toLevel="1" name="Pirate's Drain HP">
-		<!-- Deals M. damage to the enemy. Power 116. The power equals that of Gust Lv. 80. -->
+		<!-- Inflicts magic damage on the enemy with 116 Power added to M. Atk. Power equals to that of Gust Lv. 80 skill. -->
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
 		<castRange>600</castRange>
@@ -126,7 +126,7 @@
 		<reuseDelay>5000</reuseDelay>
 	</skill>
 	<skill id="50110" toLevel="1" name="Pirate's Aqua Splash">
-		<!-- Attacks the target and nearby enemies. Power 1876. -->
+		<!-- Inflicts damage on the target and enemies around them with 1876 power. -->
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
 		<coolTime>500</coolTime>
@@ -134,7 +134,7 @@
 		<hitTime>2000</hitTime>
 	</skill>
 	<skill id="50111" toLevel="1" name="Pirate's Burst">
-		<!-- Deals M. damage to the enemy. Power 116. The power equals that of Gust Lv. 80. -->
+		<!-- Inflicts magic damage on the enemy with 116 Power added to M. Atk. Power equals to that of Gust Lv. 80 skill. -->
 		<icon>icon.skill0003</icon>
 		<operateType>A1</operateType>
 		<castRange>200</castRange>
@@ -293,7 +293,7 @@
 			</effect>
 			<effect name="Speed">
 				<amount>10</amount>
-				<mode>DIFF</mode>
+			<mode>DIFF</mode>
 			</effect>
 		</effects>
 	</skill>
@@ -679,14 +679,14 @@
 		<hitCancelTime>0</hitCancelTime>
 		<isMagic>2</isMagic>
 		<itemConsumeCount>1</itemConsumeCount>
-		<itemConsumeId>91858</itemConsumeId>
+		<itemConsumeId>93068</itemConsumeId> <!-- Red Lantern -->
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
 		<reuseDelay>500</reuseDelay>
 		<effects>
 			<effect name="GiveExpAndSp">
 				<xp>1000000</xp>
-				<sp>2700</sp>
+				<sp>27000</sp>
 			</effect>
 		</effects>
 	</skill>
@@ -698,14 +698,14 @@
 		<hitCancelTime>0</hitCancelTime>
 		<isMagic>2</isMagic>
 		<itemConsumeCount>1</itemConsumeCount>
-		<itemConsumeId>91859</itemConsumeId>
+		<itemConsumeId>93069</itemConsumeId> <!-- Purple Lantern -->
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
 		<reuseDelay>500</reuseDelay>
 		<effects>
 			<effect name="GiveExpAndSp">
 				<xp>300000</xp>
-				<sp>810</sp>
+				<sp>8100</sp>
 			</effect>
 		</effects>
 	</skill>
@@ -717,14 +717,14 @@
 		<hitCancelTime>0</hitCancelTime>
 		<isMagic>2</isMagic>
 		<itemConsumeCount>1</itemConsumeCount>
-		<itemConsumeId>91860</itemConsumeId>
+		<itemConsumeId>93070</itemConsumeId> <!-- Blue Lantern -->
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
 		<reuseDelay>500</reuseDelay>
 		<effects>
 			<effect name="GiveExpAndSp">
 				<xp>100000</xp>
-				<sp>270</sp>
+				<sp>2700</sp>
 			</effect>
 		</effects>
 	</skill>
@@ -736,14 +736,14 @@
 		<hitCancelTime>0</hitCancelTime>
 		<isMagic>2</isMagic>
 		<itemConsumeCount>1</itemConsumeCount>
-		<itemConsumeId>91861</itemConsumeId>
+		<itemConsumeId>93071</itemConsumeId> <!-- Green Lantern -->
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>1</magicLevel>
 		<reuseDelay>500</reuseDelay>
 		<effects>
 			<effect name="GiveExpAndSp">
 				<xp>50000</xp>
-				<sp>135</sp>
+				<sp>1350</sp>
 			</effect>
 		</effects>
 	</skill>
@@ -847,92 +847,8 @@
 	<skill id="50150" toLevel="1" name="Sayha's Buff Scroll - Event">
 		<!-- A magic scroll which allows getting various buffs. -->
 		<icon>icon.etc_ssq_i00</icon>
-		<operateType>A2</operateType>
-		<targetType>SELF</targetType>
-		<abnormalLevel>1</abnormalLevel>
-		<abnormalTime>1200</abnormalTime>
-		<abnormalType>MULTI_BUFF</abnormalType>
-		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
-		<canBeDispelled>false</canBeDispelled>
-		<hitTime>0</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
-		<itemConsumeCount>1</itemConsumeCount>
-		<itemConsumeId>91911</itemConsumeId>
-		<magicCriticalRate>5</magicCriticalRate>
-		<magicLevel>1</magicLevel>
+		<operateType>A1</operateType>
 		<reuseDelay>60000</reuseDelay>
-		<stayAfterDeath>true</stayAfterDeath>
-		<selfEffects>
-			<effect name="CallSkill">
-				<skillId>54100</skillId> <!-- Sayha's Shield -->
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>54101</skillId> <!-- Sayha's Magic Barrier -->
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>54103</skillId> <!-- Sayha's Decrease Weight -->
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>54112</skillId> <!-- Sayha's Clarity -->
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>54104</skillId> <!-- Sayha's Berserker Spirit -->
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>54105</skillId> <!-- Sayha's Wind Walk -->
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>54106</skillId> <!-- Sayha's Might -->
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>54108</skillId> <!-- Sayha's Focus -->
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>54109</skillId> <!-- Sayha's Haste -->
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>54110</skillId> <!-- Sayha's Death Whisper -->
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>54111</skillId> <!-- Sayha's Empower -->
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>54113</skillId> <!-- Sayha's Wild Magic -->
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>54114</skillId> <!-- Sayha's Acumen -->
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>54115</skillId> <!-- Sayha's Concentration -->
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>54116</skillId> <!-- Sayha's Victory -->
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>54117</skillId> <!-- Sayha's Recover HP -->
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>54118</skillId> <!-- Sayha's MP Recovery -->
-				<skillLevel>1</skillLevel>
-			</effect>
-		</selfEffects>
 	</skill>
 	<skill id="50151" toLevel="1" name="HP Potion">
 		<icon>icon.skill0000</icon>
@@ -1546,17 +1462,6 @@
 	<skill id="50171" toLevel="1" name="HP Potion">
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
-		<targetType>SELF</targetType>
-		<affectScope>SINGLE</affectScope>
-		<isMagic>2</isMagic> <!-- Static Skill -->
-		<itemConsumeCount>1</itemConsumeCount>
-		<itemConsumeId>91974</itemConsumeId> <!-- HP Recovery Potion (Time-limited) - Sealed -->
-		<magicLevel>1</magicLevel>
-		<effects>
-			<effect name="HpCpHeal">
-				<power>50</power>
-			</effect>
-		</effects>
 	</skill>
 	<skill id="50172" toLevel="1" name="Combat Scroll">
 		<!-- For 20 min., Max HP/ MP/ CP +300, P./ M. Atk. +200, Atk. Spd./ Casting Spd. +60, P. Critical Rate/ M. Skill Critical Rate +20, P. Critical Damage/ M. Skill Critical Damage +10%. The effect remains after death. You can cancel the effect by yourself. -->
@@ -3101,16 +3006,16 @@
 		</effects>
 	</skill>
 	<skill id="50194" toLevel="10" name="Amber - Special Property">
-		<!-- Level 1: <PvP effect>. Deals 500 of fixed damage. Ignores barriers and CP. -->
-		<!-- Level 2: <PvP effect>. Deals 700 of fixed damage. Ignores barriers and CP. -->
-		<!-- Level 3: <PvP effect>. Deals 1000 of fixed damage. Ignores barriers and CP. -->
-		<!-- Level 4: <PvP effect>. Deals 1500 of fixed damage. Ignores barriers and CP. -->
-		<!-- Level 5: <PvP effect>. Deals 2000 of fixed damage. Ignores barriers and CP. -->
-		<!-- Level 6: <PvP effect>. Deals 2500 of fixed damage. Ignores barriers and CP. P./ M. Def. -4%. With a 20% chance, removes debuffs and anomalies. <PvE effect>. P./ M. Def. -10% -->
-		<!-- Level 7: <PvP effect>. Deals 3000 of fixed damage. Ignores barriers and CP. P./ M. Def. -8%. With a 30% chance, removes debuffs and anomalies. <PvE effect>. P./ M. Def. -15% -->
-		<!-- Level 8: <PvP effect>. Deals 3500 of fixed damage. Ignores barriers and CP. P./ M. Def. -15%. With a 50% chance, removes debuffs and anomalies. <PvE effect>. P./ M. Def. -20% -->
-		<!-- Level 9: <PvP effect>. Deals 5000 of fixed damage. Ignores barriers and CP. P./ M. Def. -20%. With a 50% chance, removes debuffs and anomalies. <PvE effect>. P./ M. Def. -25% -->
-		<!-- Level 10: <PvP effect>. Deals 7000 of fixed damage. Ignores barriers and CP. P./ M. Def. -30%. With a 50% chance, removes debuffs and anomalies. <PvE effect>. P./ M. Def. -30% -->
+		<!-- Level 1: Interrupts the target's skill casting. <PvP effect>. Deals 500 fixed damage. Ignores protective barriers and CP. -->
+		<!-- Level 2: Interrupts the target's skill casting. <PvP effect>. Deals 700 fixed damage. Ignores protective barriers and CP. -->
+		<!-- Level 3: Interrupts the target's skill casting. <PvP effect>. Deals 1000 fixed damage. Ignores protective barriers and CP. -->
+		<!-- Level 4: Interrupts the target's skill casting. <PvP effect>. Deals 1500 fixed damage. Ignores protective barriers and CP. -->
+		<!-- Level 5: Interrupts the target's skill casting. <PvP effect>. Deals 2000 fixed damage. Ignores protective barriers and CP. -->
+		<!-- Level 6: Interrupts the target's skill casting. <PvP effect>. Deals 2500 fixed damage. Ignores protective barriers and CP. P./ M. Def. -4%. With a 20% chance, removes debuffs and anomalies. <PvE effect>. P./ M. Def. -10% -->
+		<!-- Level 7: Interrupts the target's skill casting. <PvP effect>. Deals 3000 fixed damage. Ignores protective barriers and CP. P./ M. Def. -8%. With a 30% chance, removes debuffs and anomalies. <PvE effect>. P./ M. Def. -15% -->
+		<!-- Level 8: Interrupts the target's skill casting. <PvP effect>. Deals 3500 fixed damage. Ignores protective barriers and CP. P./ M. Def. -12%. With a 50% chance, removes debuffs and anomalies. <PvE effect>. P./ M. Def. -20% -->
+		<!-- Level 9: Interrupts the target's skill casting. <PvP effect>. Deals 3500 fixed damage. Ignores protective barriers and CP. P./ M. Def. -12%. With a 50% chance, removes debuffs and anomalies. <PvE effect>. P./ M. Def. -20% -->
+		<!-- Level 10: Interrupts the target's skill casting. <PvP effect>. Deals 3500 fixed damage. Ignores protective barriers and CP. P./ M. Def. -12%. With a 50% chance, removes debuffs and anomalies. <PvE effect>. P./ M. Def. -20% -->
 		<icon>icon.etc_bm_jewel_amber_i00</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
@@ -3133,7 +3038,6 @@
 		<effectPoint>-1000</effectPoint>
 		<hitTime>1000</hitTime>
 		<reuseDelay>30000</reuseDelay>
-		<staticReuse>true</staticReuse>
 		<effects>
 			<effect name="SkillTurning">
 				<chance>90</chance>
@@ -3150,27 +3054,29 @@
 					<value level="6">2500</value>
 					<value level="7">3000</value>
 					<value level="8">3500</value>
-					<value level="9">4000</value>
-					<value level="10">5000</value>
+					<value level="9">3500</value>
+					<value level="10">3500</value>
 				</power>
 			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
+					<value fromLevel="1" toLevel="5">0</value>
 					<value level="6">-4</value>
 					<value level="7">-8</value>
 					<value level="8">-12</value>
-					<value level="9">-12</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">-12</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="9">-12</value>
+					<value level="10">-12</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="MagicalDefence">
 				<amount>
+					<value fromLevel="1" toLevel="5">0</value>
 					<value level="6">-4</value>
 					<value level="7">-8</value>
 					<value level="8">-12</value>
-					<value level="9">-12</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">-12</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="9">-12</value>
+					<value level="10">-12</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3178,37 +3084,39 @@
 		<pveEffects>
 			<effect name="PhysicalDefence">
 				<amount>
+					<value fromLevel="1" toLevel="5">0</value>
 					<value level="6">-10</value>
 					<value level="7">-15</value>
 					<value level="8">-20</value>
-					<value level="9">-20</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">-20</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="9">-20</value>
+					<value level="10">-20</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="MagicalDefence">
 				<amount>
+					<value fromLevel="1" toLevel="5">0</value>
 					<value level="6">-10</value>
 					<value level="7">-15</value>
 					<value level="8">-20</value>
-					<value level="9">-20</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">-20</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="9">-20</value>
+					<value level="10">-20</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 		</pveEffects>
 	</skill>
 	<skill id="50195" toLevel="10" name="Opal">
-		<!-- Level 1: <<font color="00FF00">Base effect</font>>. Paralysis/ Shock/ Pull/ Fear/ Silence Resistance +3% -->
-		<!-- Level 2: <<font color="00FF00">Base effect</font>>. Paralysis/ Shock/ Pull/ Fear/ Silence Resistance +5% -->
-		<!-- Level 3: <<font color="00FF00">Base effect</font>>. Paralysis/ Shock/ Pull/ Fear/ Silence Resistance +8% -->
-		<!-- Level 4: <<font color="00FF00">Base effect</font>>. Paralysis/ Shock/ Pull/ Fear/ Silence Resistance +12%. <<font color="00FF00">Active skill</font>>. <font color="FF8000">Opal - Special Property</font>. Buff: Grants immunity to debuffs/ anomalies. Duration: 5 sec. -->
-		<!-- Level 5: <<font color="00FF00">Base effect</font>>. Paralysis/ Shock/ Pull/ Fear/ Silence Resistance +15%. Max HP/ MP +100. MP Recovery Rate +5. <<font color="00FF00">Active skill</font>>. <font color="FF8000">Opal - Special Property</font>. Buff: Grants immunity to debuffs/ anomalies. Duration: 10 sec. -->
-		<!-- Level 6: <<font color="00FF00">Base effect</font>>. Paralysis/ Shock/ Pull/ Fear/ Silence Resistance +20%. Max HP/ MP +200. MP Recovery Rate +10. <<font color="00FF00">Active skill</font>>. <font color="FF8000">Opal - Special Property</font>. Buff: Grants immunity to debuffs/ anomalies. Duration: 15 sec. -->
-		<!-- Level 7: <<font color="00FF00">Base effect</font>>. Paralysis/ Shock/ Pull/ Fear/ Silence Resistance +25%. Max HP/ MP +300. MP Recovery Rate +20. <<font color="00FF00">Active skill</font>>. <font color="FF8000">Opal - Special Property</font>. Buff: Grants immunity to debuffs/ anomalies. Duration: 20 sec. -->
-		<!-- Level 8: <<font color="00FF00">Base effect</font>>. Paralysis/ Shock/ Pull/ Fear/ Silence Resistance +30%. Max HP/ MP +500. MP Recovery Rate +30. <<font color="00FF00">Active skill</font>>. <font color="FF8000">Opal - Special Property</font>. Buff: Grants immunity to debuffs/ anomalies. Duration: 25 sec. -->
-		<!-- Level 9: <<font color="00FF00">Base effect</font>>. Paralysis/ Shock/ Pull/ Fear/ Silence Resistance +35%. Knockback/ Knockdown Resistance +5%. Max HP/ MP +1500. MP Recovery Rate +35. PvE damage +1%. <<font color="00FF00">Active skill</font>>. <font color="FF8000">Opal - Special Property</font>. Buff: Grants immunity to debuffs/ anomalies. Duration: 25 sec. -->
-		<!-- Level 10: <<font color="00FF00">Base effect</font>>. Paralysis/ Shock/ Pull/ Fear/ Silence Resistance +40%. Knockback/ Knockdown Resistance +15%. Max HP/ MP +3000. MP Recovery Rate +40. PvE damage +3%. <<font color="00FF00">Active skill</font>>. <font color="FF8000">Opal - Special Property</font>. Buff: Grants immunity to debuffs/ anomalies. Duration: 25 sec. -->
+		<!-- Level 1: <<font color="00FF00">Base effect</font>>. Paralysis Resistance +3%. Shock Resistance +3%. Pull Resistance +3%. Fear Resistance +3%. Silence Resistance +3% -->
+		<!-- Level 2: <<font color="00FF00">Base effect</font>>. Paralysis Resistance +5%. Shock Resistance +5%. Pull Resistance +5%. Fear Resistance +5%. Silence Resistance +5% -->
+		<!-- Level 3: <<font color="00FF00">Base effect</font>>. Paralysis Resistance +8%. Shock Resistance +8%. Pull Resistance +8%. Fear Resistance +8%. Silence Resistance +8% -->
+		<!-- Level 4: <<font color="00FF00">Base effect</font>>. Paralysis Resistance +12%. Shock Resistance +12%. Pull Resistance +12%. Fear Resistance +12%. Silence Resistance +12%. <<font color="00FF00">Active skill</font>>. <font color="FF8000">Opal - Special Property</font>. Buff effect: grants immunity to debuffs and anomalies. Duration: 5 sec. -->
+		<!-- Level 5: <<font color="00FF00">Base effect</font>>. Paralysis Resistance +15%. Shock Resistance +15%. Pull Resistance +15%. Fear Resistance +15%. Silence Resistance +15%. Max HP +100. Max MP +100. MP Recovery Rate +5. <<font color="00FF00">Active skill</font>>. <font color="FF8000">Opal - Special Property</font>. Buff effect: grant immunity to debuffs and anomalies. Duration: 10 sec. -->
+		<!-- Level 6: <<font color="00FF00">Base effect</font>>. Paralysis Resistance +20%. Shock Resistance +20%. Pull Resistance +20%. Fear Resistance +20%. Silence Resistance +20%. Max HP +200. Max MP +200. MP Recovery Rate +10. <<font color="00FF00">Active skill</font>>. <font color="FF8000">Opal - Special Property</font>. Buff effect: grant immunity to debuffs and anomalies. Duration: 15 sec. -->
+		<!-- Level 7: <<font color="00FF00">Base effect</font>>. Paralysis Resistance +25%. Shock Resistance +25%. Pull Resistance +25%. Fear Resistance +25%. Silence Resistance +25%. Max HP +300. Max MP +300. MP Recovery Rate +20. <<font color="00FF00">Active skill</font>>. <font color="FF8000">Opal - Special Property</font>. Buff effect: grant immunity to debuffs and anomalies. Duration: 20 sec. -->
+		<!-- Level 8: <<font color="00FF00">Base effect</font>>. Paralysis Resistance +30%. Shock Resistance +30%. Pull Resistance +30%. Fear Resistance +30%. Silence Resistance +30%. Max HP +500. Max MP +500. MP Recovery Rate +30. <<font color="00FF00">Active skill</font>>. <font color="FF8000">Opal - Special Property</font>. Buff effect: grant immunity to debuffs and anomalies. Duration: 25 sec. -->
+		<!-- Level 9: Not Used -->
+		<!-- Level 10: Not Used -->
 		<icon>icon.etc_bm_jewel_opal_i00</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -3307,7 +3215,7 @@
 		<!-- Level 6: For 15 sec., grants immunity to debuffs and anomaly states. -->
 		<!-- Level 7: For 20 sec., grants immunity to debuffs and anomaly states. -->
 		<!-- Level 8: For 25 sec., grants immunity to debuffs and anomaly states. -->
-		<!-- Level 9: For 25 sec., grants immunity to debuffs and anomaly states. -->
+		<!-- Level 9: For 20 sec., grants immunity to debuffs and anomaly states. -->
 		<!-- Level 10: For 25 sec., grants immunity to debuffs and anomaly states. -->
 		<icon>icon.etc_bm_jewel_opal_i00</icon>
 		<operateType>A2</operateType>

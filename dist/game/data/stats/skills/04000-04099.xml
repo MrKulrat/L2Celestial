@@ -2956,15 +2956,15 @@
 		</effects>
 	</skill>
 	<skill id="4075" toLevel="12" name="Stun">
-		<!-- Immobilizes and stuns the target. -->
+		<!-- Immobilizes and stuns the target. (Shield Stun) -->
 		<icon>icon.skill0092</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY_ONLY</targetType>
 		<abnormalLevel>1</abnormalLevel>
-		<abnormalTime>9</abnormalTime>
+		<abnormalTime>3</abnormalTime>
 		<abnormalType>STUN</abnormalType>
 		<abnormalVisualEffect>STUN</abnormalVisualEffect>
-		<activateRate>80</activateRate>
+		<activateRate>40</activateRate>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>40</castRange>
@@ -2973,7 +2973,7 @@
 		<effectRange>200</effectRange>
 		<hitTime>1000</hitTime>
 		<isDebuff>true</isDebuff>
-		<lvlBonusRate>2</lvlBonusRate>
+		<lvlBonusRate>1</lvlBonusRate>
 		<magicCriticalRate>-5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">10</value>
@@ -3003,7 +3003,7 @@
 			<value level="11">84</value>
 			<value level="12">85</value>
 		</mpConsume>
-		<reuseDelay>6000</reuseDelay>
+		<reuseDelay>12000</reuseDelay>
 		<trait>SHOCK</trait>
 		<effects>
 			<effect name="BlockActions" />

@@ -2352,41 +2352,9 @@
 				<amount>10</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalAttackDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpPhysicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvpMagicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
+			<effect name="AttackTrait">
+				<DUAL>15</DUAL>
+				<IMPRISON>20</IMPRISON>
 			</effect>
 			<effect name="MaxHp">
 				<amount>3000</amount>
@@ -2402,9 +2370,6 @@
 			<effect name="Speed">
 				<amount>20</amount>
 				<mode>DIFF</mode>
-			</effect>
-			<effect name="AttackTrait">
-				<IMPRISON>20</IMPRISON>
 			</effect>
 		</effects>
 	</skill>

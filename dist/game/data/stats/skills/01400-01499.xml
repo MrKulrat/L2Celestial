@@ -2780,7 +2780,7 @@
 	<skill id="1448" toLevel="1" name="Way Back">
 		<!-- Quickly transports you backwards. -->
 		<icon>icon.skill10774</icon>
-		<operateType>A1</operateType>
+		<operateType>DA3</operateType>
 		<magicLevel>80</magicLevel>
 		<mpConsume>100</mpConsume>
 		<castRange>400</castRange>
@@ -2788,21 +2788,15 @@
 		<coolTime>500</coolTime>
 		<reuseDelay>30000</reuseDelay>
 		<basicProperty>NONE</basicProperty>
-		<targetType>SELF</targetType>
+		<targetType>TARGET_OR_SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<conditions>
-			<condition name="OpBlink">
-				<direction>BACK</direction>
-				<range>600</range>
+			<condition name="EquipWeapon">
+				<weaponType>
+					<item>RAPIER</item>
+				</weaponType>
 			</condition>
 		</conditions>
-		<selfEffects>
-			<effect name="Blink">
-				<!-- Teleport to Back -->
-				<angle>0</angle>
-				<range>600</range>
-			</effect>
-		</selfEffects>
 	</skill>
 	<skill id="1449" toLevel="1" name="Transfer Soul">
 		<!-- Transfer a soul to the target. Only possible when the target is a Kamael. Consumes 1 Soul. -->

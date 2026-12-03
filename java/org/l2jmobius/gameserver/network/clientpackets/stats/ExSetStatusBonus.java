@@ -42,7 +42,6 @@ public class ExSetStatusBonus extends ClientPacket
 	@Override
 	protected void readImpl()
 	{
-		readShort(); // unk
 		readShort(); // totalBonus
 		_str = readShort();
 		_dex = readShort();
@@ -66,12 +65,17 @@ public class ExSetStatusBonus extends ClientPacket
 			return;
 		}
 		
-		final int usedPoints = player.getVariables().getInt(PlayerVariables.STAT_POINTS, 0);
+		final int usedPoints = player.getVariables().getInt(PlayerVariables.STAT_STR, 0)
+			+ player.getVariables().getInt(PlayerVariables.STAT_DEX, 0)
+			+ player.getVariables().getInt(PlayerVariables.STAT_CON, 0)
+			+ player.getVariables().getInt(PlayerVariables.STAT_INT, 0)
+			+ player.getVariables().getInt(PlayerVariables.STAT_WIT, 0)
+			+ player.getVariables().getInt(PlayerVariables.STAT_MEN, 0);
 		final int effectBonus = (int) player.getStat().getValue(Stat.ELIXIR_USAGE_LIMIT, 0);
 		final int elixirsAvailable = player.getVariables().getInt(PlayerVariables.ELIXIRS_AVAILABLE, 0) + effectBonus;
 		final int currentPoints = _str + _dex + _con + _int + _wit + _men;
 		final int level = player.getLevel();
-		final int possiblePoints = level < 76 ? 0 : ((level - 75) + elixirsAvailable) - usedPoints;
+		final int possiblePoints = (level < 76 ? 0 : (level - 75)) + elixirsAvailable - usedPoints;
 		if ((possiblePoints <= 0) || (currentPoints > possiblePoints))
 		{
 			return;

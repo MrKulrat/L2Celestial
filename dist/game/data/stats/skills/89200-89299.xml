@@ -1390,6 +1390,25 @@
 	<skill id="89232" toLevel="1" name="Spell Mastery">
 		<!-- The skill of spellmaking is a matter of habit. M. Atk. +3000. M. Atk. +15%. M. Skill Critical Rate +10%. Increases max M. Skill Critical Rate. -->
 		<icon>icon.skill1292</icon>
-		<operateType>A2</operateType>
+		<operateType>P</operateType>
+		<magicLevel>76</magicLevel>
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>3000</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalRate">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="AddMaxMagicCriticalRate">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 </list>

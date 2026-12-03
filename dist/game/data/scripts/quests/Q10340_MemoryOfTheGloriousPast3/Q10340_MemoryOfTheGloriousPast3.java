@@ -38,6 +38,8 @@ import org.l2jmobius.gameserver.mechanics.script.newquestdata.QuestCondType;
 import org.l2jmobius.gameserver.network.serverpackets.quest.ExQuestDialog;
 import org.l2jmobius.gameserver.network.serverpackets.quest.ExQuestNotification;
 
+import quests.Q10341_MemoryOfTheGloriousPast4.Q10341_MemoryOfTheGloriousPast4;
+
 /**
  * @author Magik
  */
@@ -146,12 +148,11 @@ public class Q10340_MemoryOfTheGloriousPast3 extends Quest
 					rewardPlayer(player);
 				}
 				
-				// Removed with High Elves update.
-				// final QuestState nextQuestState = player.getQuestState(Q19902_LevelUpTo64.class.getSimpleName());
-				// if ((nextQuestState == null) || nextQuestState.getQuest().canStartQuest(player))
-				// {
-				// player.sendPacket(new ExQuestDialog(19902, QuestDialogType.ACCEPT));
-				// }
+				final QuestState nextQuestState = player.getQuestState(Q10341_MemoryOfTheGloriousPast4.class.getSimpleName());
+				if (nextQuestState == null)
+				{
+					player.sendPacket(new ExQuestDialog(10341, QuestDialogType.ACCEPT));
+				}
 				break;
 			}
 		}

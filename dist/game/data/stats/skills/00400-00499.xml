@@ -2255,88 +2255,101 @@
 		</effects>
 	</skill>
 	<skill id="431" toLevel="1" name="Lightning Wings">
-		<!-- Test skill. -->
-		<operateType>P</operateType>
-		<magicCriticalRate>5</magicCriticalRate>
+		<!-- On using the skill, applies Lightning Wings. PvP damage +10%. For 8 sec., enables Lightning of Judgment. -->
+		<icon>icon.s_leopold_master</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>8</abnormalTime>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<isMagic>4</isMagic>
 		<magicLevel>78</magicLevel>
 		<effects>
-			<effect name="PhysicalAttack">
-				<amount>200</amount>
-				<mode>DIFF</mode>
-				<weaponType>
-					<item>BOW</item>
-				</weaponType>
+			<effect name="PvpDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
 			</effect>
-			<effect name="PhysicalAttackRange">
-				<amount>50</amount>
-				<mode>DIFF</mode>
-				<weaponType>
-					<item>BOW</item>
-				</weaponType>
+			<effect name="TriggerSkillByCombatPower">
+				<skillId>432</skillId> <!-- Lightning Wings - CP 0-999 -->
+				<skillLevel>1</skillLevel>
+				<min>1</min>
+				<max>999</max>
+			</effect>
+			<effect name="TriggerSkillByCombatPower">
+				<skillId>433</skillId> <!-- Lightning Wings - CP 1000-1999 -->
+				<skillLevel>1</skillLevel>
+				<min>1000</min>
+				<max>1999</max>
+			</effect>
+			<effect name="TriggerSkillByCombatPower">
+				<skillId>434</skillId> <!-- Lightning Wings - CP 2000+ -->
+				<skillLevel>1</skillLevel>
+				<min>2000</min>
+				<max>999999</max>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="432" toLevel="1" name="Lightning Wings">
-		<!-- Combat power <font color="00FF00">0-999</font>:. PvP damage +10%. <font color="87CEFA">Lightning of Judgment</font>. With a 10% chance, deals M. damage to up to 6 targets when using the skill. Power 420. -->
-		<operateType>P</operateType>
-		<magicCriticalRate>5</magicCriticalRate>
+		<!-- Combat power 0-999: PvP damage +10%. Lightning of Judgment. With a 10% chance, deals M. damage to up to 6 targets when using the skill. Power 420. -->
+		<icon>icon.s_leopold_master</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>8</abnormalTime>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<isMagic>4</isMagic>
 		<magicLevel>78</magicLevel>
 		<effects>
-			<effect name="PhysicalAttack">
-				<amount>70</amount>
-				<mode>DIFF</mode>
-				<weaponType>
-					<item>DAGGER</item>
-					<item>DUALDAGGER</item>
-				</weaponType>
-			</effect>
-			<effect name="FatalBlowRate">
-				<amount>3</amount>
-				<mode>PER</mode>
+			<effect name="TriggerSkillByMagicType">
+				<magicTypes>0;1;2;3;4;22</magicTypes>
+				<skillId>438</skillId> <!-- Lightning of Judgment -->
+				<skillLevel>1</skillLevel>
+				<chance>10</chance>
+				<targetType>TARGET</targetType>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="433" toLevel="1" name="Lightning Wings">
-		<!-- Combat power <font color="00FF00">1000-1999</font>:. PvP damage +10%. <font color="87CEFA">Lightning of Judgment</font>. With a 10% chance, deals M. damage to up to 6 targets when using the skill. Power 460. -->
-		<operateType>P</operateType>
-		<magicCriticalRate>5</magicCriticalRate>
+		<!-- Combat power 1000-1999: PvP damage +10%. Lightning of Judgment. With a 10% chance, deals M. damage to up to 6 targets when using the skill. Power 460. -->
+		<icon>icon.s_leopold_master</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>8</abnormalTime>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<isMagic>4</isMagic>
 		<magicLevel>78</magicLevel>
 		<effects>
-			<effect name="MagicalAttack">
-				<amount>3</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="DefenceAttribute">
-				<amount>5</amount>
-				<attribute>FIRE</attribute>
-			</effect>
-			<effect name="DefenceAttribute">
-				<amount>5</amount>
-				<attribute>WATER</attribute>
-			</effect>
-			<effect name="DefenceAttribute">
-				<amount>5</amount>
-				<attribute>WIND</attribute>
-			</effect>
-			<effect name="DefenceAttribute">
-				<amount>5</amount>
-				<attribute>EARTH</attribute>
+			<effect name="TriggerSkillByMagicType">
+				<magicTypes>0;1;2;3;4;22</magicTypes>
+				<skillId>438</skillId> <!-- Lightning of Judgment -->
+				<skillLevel>2</skillLevel>
+				<chance>10</chance>
+				<targetType>TARGET</targetType>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="434" toLevel="1" name="Lightning Wings">
-		<!-- Combat power <font color="00FF00">2000+</font>:. PvP damage +10%. <font color="87CEFA">Lightning of Judgment</font>. With a 10% chance, deals M. damage to up to 6 targets when using the skill. Power 500. -->
-		<operateType>P</operateType>
-		<magicCriticalRate>5</magicCriticalRate>
+		<!-- Combat power 2000+: PvP damage +10%. Lightning of Judgment. With a 10% chance, deals M. damage to up to 6 targets when using the skill. Power 500. -->
+		<icon>icon.s_leopold_master</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>8</abnormalTime>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<isMagic>4</isMagic>
 		<magicLevel>78</magicLevel>
 		<effects>
-			<effect name="MagicalAttack">
-				<amount>3</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="DefenceAttribute">
-				<amount>10</amount>
-				<attribute>DARK</attribute>
+			<effect name="TriggerSkillByMagicType">
+				<magicTypes>0;1;2;3;4;22</magicTypes>
+				<skillId>438</skillId> <!-- Lightning of Judgment -->
+				<skillLevel>3</skillLevel>
+				<chance>10</chance>
+				<targetType>TARGET</targetType>
 			</effect>
 		</effects>
 	</skill>
@@ -2531,10 +2544,17 @@
 		</effects>
 	</skill>
 	<skill id="438" toLevel="3" name="Lightning of Judgment">
+		<icon>icon.s_leopold_master</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
+		<affectLimit>6-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>300</affectRange>
+		<affectScope>RANGE</affectScope>
+		<basicProperty>MAGIC</basicProperty>
 		<effectPoint>-990</effectPoint>
 		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isTriggeredSkill>true</isTriggeredSkill>
 		<effects>
 			<effect name="MagicalDamage">
 				<power>

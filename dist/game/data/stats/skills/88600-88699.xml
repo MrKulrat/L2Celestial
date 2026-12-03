@@ -2158,27 +2158,7 @@
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>3</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>3</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>3</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>3</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>3</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>3</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3901,11 +3881,45 @@
 		<!-- The flame is burning brighter and brighter. M. Atk. +500. PvE damage bonus +10%. Increases max M. Skill Critical Rate. -->
 		<icon>icon.s_ev_season_red_aura_buff</icon>
 		<operateType>A2</operateType>
+		<abnormalTime>1200</abnormalTime>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PveDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="AddMaxMagicCriticalRate">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88681" toLevel="1" name="Bright Flame">
 		<!-- The flame is burning brighter and brighter. M. Atk. +500. PvE damage bonus +10%. Increases max M. Skill Critical Rate. -->
 		<icon>icon.s_blazing_flame</icon>
 		<operateType>A2</operateType>
+		<abnormalTime>1200</abnormalTime>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PveDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="AddMaxMagicCriticalRate">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88682" toLevel="20" name="Inferno Strike">
 		<!-- Level 1: The target is affected by a fire explosion. Deals M. damage to the target. Power 70. -->
@@ -3977,6 +3991,36 @@
 			<value level="20">75</value>
 		</mpConsume>
 		<reuseDelay>1000</reuseDelay>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>MAGIC</basicProperty>
+		<isMagic>1</isMagic>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>
+					<value level="1">70</value>
+					<value level="2">80</value>
+					<value level="3">90</value>
+					<value level="4">100</value>
+					<value level="5">110</value>
+					<value level="6">120</value>
+					<value level="7">130</value>
+					<value level="8">140</value>
+					<value level="9">145</value>
+					<value level="10">150</value>
+					<value level="11">155</value>
+					<value level="12">160</value>
+					<value level="13">165</value>
+					<value level="14">170</value>
+					<value level="15">175</value>
+					<value level="16">180</value>
+					<value level="17">185</value>
+					<value level="18">190</value>
+					<value level="19">195</value>
+					<value level="20">200</value>
+				</power>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88683" toLevel="1" name="Magic Focus">
 		<!-- It is time to focus on magic. M. Atk. +1000. M. Skill Power +5%. PvE damage bonus +10% -->
@@ -4006,27 +4050,7 @@
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>10</amount>
 				<mode>PER</mode>
 			</effect>

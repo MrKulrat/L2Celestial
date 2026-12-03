@@ -33,6 +33,8 @@ import org.l2jmobius.gameserver.mechanics.script.newquestdata.QuestCondType;
 import org.l2jmobius.gameserver.network.serverpackets.quest.ExQuestDialog;
 import org.l2jmobius.gameserver.network.serverpackets.quest.ExQuestNotification;
 
+import quests.Q10352_StopTheLizardmen1.Q10352_StopTheLizardmen1;
+
 /**
  * @author Magik
  */
@@ -143,12 +145,11 @@ public class Q10351_NotSoSilentValley5 extends Quest
 					rewardPlayer(player);
 				}
 				
-				// Removed with High Elves update.
-				// final QuestState nextQuestState = player.getQuestState(Q19904_LevelUpTo76.class.getSimpleName());
-				// if ((nextQuestState == null) || !nextQuestState.isCompleted())
-				// {
-				// player.sendPacket(new ExQuestDialog(19904, QuestDialogType.ACCEPT));
-				// }
+				final QuestState nextQuestState = player.getQuestState(Q10352_StopTheLizardmen1.class.getSimpleName());
+				if (nextQuestState == null)
+				{
+					player.sendPacket(new ExQuestDialog(10352, QuestDialogType.ACCEPT));
+				}
 				break;
 			}
 		}

@@ -2950,6 +2950,17 @@
 			<effect name="SpModify" fromLevel="6" toLevel="9">
 				<amount>5</amount>
 			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<targetType>TARGET</targetType>
+				<isCritical>false</isCritical>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>50815</skillId> <!-- Andreas van Halter Doll Presentation -->
+				<skillLevel>1</skillLevel>
+				<chance>10</chance>
+			</effect>
 		</effects>
 	</skill>
 	<skill id="50628" toLevel="6" name="Ancient Sword of Immortality">
@@ -6419,6 +6430,17 @@
 			</effect>
 			<effect name="SpModify" fromLevel="6" toLevel="9">
 				<amount>5</amount>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<targetType>TARGET</targetType>
+				<isCritical>false</isCritical>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>50816</skillId> <!-- Kelbim Doll Presentation -->
+				<skillLevel>1</skillLevel>
+				<chance>10</chance>
 			</effect>
 		</effects>
 	</skill>

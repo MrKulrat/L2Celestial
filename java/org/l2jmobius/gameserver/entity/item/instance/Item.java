@@ -107,6 +107,7 @@ import org.l2jmobius.gameserver.mechanics.variables.ItemVariables;
 import org.l2jmobius.gameserver.network.SystemMessageId;
 import org.l2jmobius.gameserver.network.enums.UserInfoType;
 import org.l2jmobius.gameserver.network.serverpackets.DropItem;
+import org.l2jmobius.gameserver.network.serverpackets.ExUserInfoEquipSlot;
 import org.l2jmobius.gameserver.network.serverpackets.GetItem;
 import org.l2jmobius.gameserver.network.serverpackets.InventoryUpdate;
 import org.l2jmobius.gameserver.network.serverpackets.SkillCoolTime;
@@ -3385,6 +3386,7 @@ public class Item extends WorldObject
 				final Player player = asPlayer();
 				if (player != null)
 				{
+					player.sendPacket(new ExUserInfoEquipSlot(player));
 					player.broadcastUserInfo();
 				}
 			}

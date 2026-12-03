@@ -7351,7 +7351,17 @@
 					<value level="9">30</value>
 				</HOLD>
 			</effect>
-			<!-- With a certain chance, summons Behemoth Doll on attack. -->
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<targetType>TARGET</targetType>
+				<isCritical>false</isCritical>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>50814</skillId> <!-- Behemoth Doll Presentation -->
+				<skillLevel>1</skillLevel>
+				<chance>10</chance>
+			</effect>
 			<effect name="PvpMagicalSkillDefenceBonus" fromLevel="6" toLevel="9">
 				<amount>2</amount>
 				<mode>PER</mode>
@@ -7473,6 +7483,17 @@
 				</skillLevel>
 				<chance>30</chance>
 				<targetType>SELF</targetType>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<targetType>TARGET</targetType>
+				<isCritical>false</isCritical>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>50813</skillId> <!-- Glakias Doll Presentation -->
+				<skillLevel>1</skillLevel>
+				<chance>10</chance>
 			</effect>
 		</effects>
 	</skill>
