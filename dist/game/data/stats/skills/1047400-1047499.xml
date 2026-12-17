@@ -13,6 +13,10 @@
 		<abnormalTime>10</abnormalTime>
 		<activateRate>80</activateRate>
 		<affectScope>RANGE</affectScope>
+		<affectLimit>1-4</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<isDebuff>true</isDebuff>
 		<attributeType>FIRE</attributeType>
 		<attributeValue>20</attributeValue>
 		<effectPoint>-800</effectPoint>
@@ -25,11 +29,11 @@
 			<value level="3">88</value>
 		</magicLevel>
 		<effects>
-			<effect name="PhysicalAttack" fromLevel="1" toLevel="3" fromSubLevel="1001" toSubLevel="1001">
+			<effect name="PhysicalAttack">
 				<amount>-1000</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="MagicalAttack" fromLevel="1" toLevel="3" fromSubLevel="1001" toSubLevel="1001">
+			<effect name="MagicalAttack">
 				<amount>-1000</amount>
 				<mode>DIFF</mode>
 			</effect>

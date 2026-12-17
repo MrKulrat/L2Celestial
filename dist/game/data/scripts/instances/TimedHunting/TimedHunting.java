@@ -33,15 +33,18 @@ import org.l2jmobius.gameserver.cache.HtmCache;
 import org.l2jmobius.gameserver.data.holders.TimedHuntingZoneHolder;
 import org.l2jmobius.gameserver.data.xml.ClassListData;
 import org.l2jmobius.gameserver.data.xml.TimedHuntingZoneData;
-import org.l2jmobius.gameserver.entity.Location;
-import org.l2jmobius.gameserver.entity.WorldObject;
+import org.l2jmobius.gameserver.entity.actor.Creature;
 import org.l2jmobius.gameserver.entity.actor.Npc;
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.actor.enums.creature.Race;
 import org.l2jmobius.gameserver.entity.actor.holders.creature.EffectList;
 import org.l2jmobius.gameserver.entity.instancezone.Instance;
+import org.l2jmobius.gameserver.entity.Location;
+import org.l2jmobius.gameserver.entity.WorldObject;
 import org.l2jmobius.gameserver.entity.item.enums.ItemProcessType;
+import org.l2jmobius.gameserver.entity.zone.ZoneType;
 import org.l2jmobius.gameserver.managers.InstanceManager;
+import org.l2jmobius.gameserver.managers.ZoneManager;
 import org.l2jmobius.gameserver.mechanics.script.InstanceScript;
 import org.l2jmobius.gameserver.mechanics.skill.Skill;
 import org.l2jmobius.gameserver.mechanics.skill.enums.SkillFinishType;
@@ -94,6 +97,7 @@ public class TimedHunting extends InstanceScript
 	
 	// Misc
 	private static final Location MANAGER_SPAWN_LOCATION = new Location(-86105, -113905, -10614, 41760);
+	private static final ZoneType TRANSCENDENT_ZONE = ZoneManager.getInstance().getZoneByName("transcendent_instance_zone_tz");
 	private static final ExChangeClientEffectInfo[] ZONE_EFFECTS =
 	{
 		ExChangeClientEffectInfo.TRANSCEDENT_GIRAN,
@@ -176,8 +180,13 @@ public class TimedHunting extends InstanceScript
 		SKILL_REPLACEMENTS.put(87705, 87778); // Bright Dance
 		SKILL_REPLACEMENTS.put(87951, 87831); // Noblesse Sacral Strike
 		SKILL_REPLACEMENTS.put(87954, 87834); // Noblesse Purify
+		SKILL_REPLACEMENTS.put(1145001, 1145006); // Cunning Shot
+		SKILL_REPLACEMENTS.put(1145002, 1145006); // Cunning Shot
+		SKILL_REPLACEMENTS.put(1145003, 1145006); // Cunning Shot: Advantage
+		SKILL_REPLACEMENTS.put(1145004, 1145006); // Cunning Shot: Advantage
+		SKILL_REPLACEMENTS.put(1145005, 1145006); // Cunning Shot: Advantage
+		SKILL_REPLACEMENTS.put(1145007, 1145086); // Cunning Throw
 	}
-	
 	private enum KeeperType
 	{
 		SPIRIT_ORE(NpcStringId.ENHANCED_WITH_SPIRIT_ORE),
@@ -209,6 +218,9 @@ public class TimedHunting extends InstanceScript
 		addFirstTalkId(KATE, DEEKHIN, BUNCH, AYAN, JOON, PANJI, DEBBIE);
 		addKillId(GUARDIANS);
 		addInstanceLeaveId(TEMPLATES);
+		if (TRANSCENDENT_ZONE != null) {
+			addEnterZoneId(TRANSCENDENT_ZONE.getId());
+		}
 	}
 	
 	/**
@@ -284,13 +296,11 @@ public class TimedHunting extends InstanceScript
 		{
 			return npc.getId() + "-finished.html";
 		}
-		
 		if (!world.getParameters().getBoolean("PlayerEnter", false))
 		{
 			world.setParameter("PlayerEnter", true);
 			world.setDuration(10);
 			
-			player.sendPacket(getRandomEntry(ZONE_EFFECTS));
 			replaceNormalSkills(player);
 			startEvent(player);
 		}
@@ -424,7 +434,15 @@ public class TimedHunting extends InstanceScript
 			addSpawn(getRandom(34120, 34126), MANAGER_SPAWN_LOCATION, false, 0, false, instance.getId());
 		}
 	}
-	
+
+	@Override
+	public void onEnterZone(Creature creature, ZoneType zone)
+	{
+		if (creature.isPlayer() && (zone == TRANSCENDENT_ZONE))
+		{
+			creature.sendPacket(getRandomEntry(ZONE_EFFECTS));
+		}
+	}
 	/**
 	 * Replaces normal skills with their transcendent versions for a player.<br>
 	 * This method checks the {@code SKILL_REPLACEMENTS} map to identify which skills to swap.<br>

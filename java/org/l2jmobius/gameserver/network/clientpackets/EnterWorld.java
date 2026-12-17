@@ -124,7 +124,6 @@ import org.l2jmobius.gameserver.network.serverpackets.ExPledgeCoinInfo;
 import org.l2jmobius.gameserver.network.serverpackets.ExPledgeCount;
 import org.l2jmobius.gameserver.network.serverpackets.ExPledgeWaitingListAlarm;
 import org.l2jmobius.gameserver.network.serverpackets.ExQuestItemList;
-import org.l2jmobius.gameserver.network.serverpackets.ExRotation;
 import org.l2jmobius.gameserver.network.serverpackets.ExShowScreenMessage;
 import org.l2jmobius.gameserver.network.serverpackets.ExSubjobInfo;
 import org.l2jmobius.gameserver.network.serverpackets.ExUnReadMailCount;
@@ -513,7 +512,6 @@ public class EnterWorld extends ClientPacket
 		}
 		
 		player.spawnMe(player.getX(), player.getY(), player.getZ());
-		player.sendPacket(new ExRotation(player.getObjectId(), player.getHeading()));
 		
 		if (player.isCursedWeaponEquipped())
 		{

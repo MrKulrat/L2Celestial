@@ -124,7 +124,12 @@
 		<icon>icon.s_deflect_shot</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY_ONLY</targetType>
-		<affectLimit>1-20</affectLimit>
+		<affectLimit>
+			<value fromLevel="1" toLevel="3" fromSubLevel="1001" toSubLevel="1001">1-12</value>
+			<value fromLevel="1" toLevel="3" fromSubLevel="1002" toSubLevel="1002">1-16</value>
+			<value fromLevel="1" toLevel="3" fromSubLevel="1003" toSubLevel="1003">1-20</value>
+			<value fromLevel="1" toLevel="3">1-8</value>
+		</affectLimit>
 		<affectObject>NOT_FRIEND</affectObject>
 		<affectRange>200</affectRange>
 		<affectScope>RANGE</affectScope>
@@ -134,9 +139,9 @@
 		<effectRange>1200</effectRange>
 		<hitTime>2000</hitTime>
 		<itemConsumeCount>
-			<value level="1">0</value>
-			<value level="2">0</value>
-			<value level="3">0</value>
+			<value level="1">7</value>
+			<value level="2">7</value>
+			<value level="3">7</value>
 			<value fromLevel="1" toLevel="3" fromSubLevel="1001" toSubLevel="1003">2</value>
 		</itemConsumeCount>
 		<itemConsumeId>3031</itemConsumeId>
@@ -164,59 +169,51 @@
 				</weaponType>
 			</condition>
 		</conditions>
-		<effects>
+		<pvpEffects>
 			<effect name="PhysicalDamage">
 				<power>
-					<value level="1">9750</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">10091</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10433</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10774</value>
-					<value level="2">10520</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">10609</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">10968</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">11326</value>
-					<value level="3">11304</value>
-					<value fromLevel="3" toLevel="3" fromSubLevel="1001" toSubLevel="1001">11700</value>
-					<value fromLevel="3" toLevel="3" fromSubLevel="1002" toSubLevel="1002">12095</value>
-					<value fromLevel="3" toLevel="3" fromSubLevel="1003" toSubLevel="1003">12491</value>
+					<value level="1">10179</value>
+					<value level="2">11837</value>
+					<value level="3">13764</value>
 				</power>
+				<repeatCount>
+					<value fromLevel="1" toLevel="3">2</value>
+					<value fromLevel="1" toLevel="3" fromSubLevel="1003" toSubLevel="1003">3</value>
+				</repeatCount>
 				<criticalChance>15</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
-				<pDefMod>0.85</pDefMod>
+				<pDefMod>0.8</pDefMod>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>47403</skillId> <!-- Chain Arrest -->
+				<skillId>1145019</skillId>
 				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
+					<value fromLevel="1" toLevel="3">1</value>
+					<value fromLevel="1" toLevel="3" fromSubLevel="1001" toSubLevel="1001">2</value>
+					<value fromLevel="1" toLevel="3" fromSubLevel="1002" toSubLevel="1002">3</value>
+					<value fromLevel="1" toLevel="3" fromSubLevel="1003" toSubLevel="1003">4</value>
 				</skillLevel>
 			</effect>
-			<effect name="CallSkill" fromSubLevel="1001" toSubLevel="1001">
-				<skillId>1047402</skillId> <!-- Chain Arrest -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
-				</skillLevel>
+		</pvpEffects>
+		<pveEffects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">10179</value>
+					<value level="2">11837</value>
+					<value level="3">13764</value>
+				</power>
+				<repeatCount>
+					<value fromLevel="1" toLevel="3">2</value>
+					<value fromLevel="1" toLevel="3" fromSubLevel="1003" toSubLevel="1003">3</value>
+				</repeatCount>
+				<criticalChance>15</criticalChance>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.8</pDefMod>
 			</effect>
-			<effect name="CallSkill" fromSubLevel="1002" toSubLevel="1002">
-				<skillId>2047402</skillId> <!-- Chain Arrest -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
-				</skillLevel>
+			<effect name="CallSkill">
+				<skillId>1145020</skillId>
+				<skillLevel>1</skillLevel>
 			</effect>
-			<effect name="CallSkill" fromSubLevel="1003" toSubLevel="1003">
-				<skillId>3047402</skillId> <!-- Chain Arrest -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
-				</skillLevel>
-			</effect>
-		</effects>
+		</pveEffects>
 	</skill>
 	<skill id="47403" toLevel="3" name="Chain Arrest">
 		<!-- The body is bound and unable to move. -->
@@ -228,7 +225,7 @@
 		<abnormalType>ROOT_PHYSICALLY</abnormalType>
 		<abnormalVisualEffect>ROOT</abnormalVisualEffect>
 		<activateRate>80</activateRate>
-		<affectLimit>1-20</affectLimit>
+		<affectLimit>1-4</affectLimit>
 		<affectObject>NOT_FRIEND</affectObject>
 		<affectRange>200</affectRange>
 		<affectScope>RANGE</affectScope>

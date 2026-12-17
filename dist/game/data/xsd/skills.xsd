@@ -3582,6 +3582,7 @@
                                 </xs:complexType>
                               </xs:element>
                               <xs:element name="chanceToRepeat" type="xs:unsignedByte" />
+                              <xs:element name="minRepeatCount" type="xs:unsignedByte" />
                               <xs:element name="triggerSkills">
                                 <xs:complexType>
                                   <xs:sequence>
@@ -7121,6 +7122,7 @@
                                 </xs:complexType>
                               </xs:element>
                               <xs:element name="chanceToRepeat" type="xs:unsignedByte" />
+                              <xs:element name="minRepeatCount" type="xs:unsignedByte" />
                               <xs:element name="triggerSkills">
                                 <xs:complexType>
                                   <xs:sequence>
@@ -10078,6 +10080,7 @@
                                 </xs:complexType>
                               </xs:element>
                               <xs:element name="chanceToRepeat" type="xs:unsignedByte" />
+                              <xs:element name="minRepeatCount" type="xs:unsignedByte" />
                               <xs:element name="triggerSkills">
                                 <xs:complexType>
                                   <xs:sequence>

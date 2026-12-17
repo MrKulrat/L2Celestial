@@ -67,6 +67,7 @@
 		<skill id="47451" starLevel="3" maxEnchantLevel="3" /> <!-- Wind Spiral -->
 		<skill id="47454" starLevel="2" maxEnchantLevel="3" /> <!-- Magic Circle -->
 		<skill id="47471" starLevel="1" maxEnchantLevel="3" /> <!-- Demolition Formula -->
+		<skill id="1145036" starLevel="1" maxEnchantLevel="3" /> <!-- Expert Sense -->
 		<skill id="47511" starLevel="3" maxEnchantLevel="3" /> <!-- Hellfire -->
 		<skill id="47513" starLevel="3" maxEnchantLevel="3" /> <!-- Hellfire -->
 		<skill id="47537" starLevel="1" maxEnchantLevel="3" /> <!-- Flame Trace -->

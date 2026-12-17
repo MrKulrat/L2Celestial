@@ -58,6 +58,7 @@ public class PhysicalDamage extends AbstractEffect
 	private final double _raceModifier;
 	private final int _chanceToRepeat;
 	private final int _repeatCount;
+	private final int _minRepeatCount;
 	private final Set<Race> _races = EnumSet.noneOf(Race.class);
 	
 	/**
@@ -103,6 +104,7 @@ public class PhysicalDamage extends AbstractEffect
 		
 		_repeatCount = params.getInt("repeatCount", 1);
 		_chanceToRepeat = params.getInt("chanceToRepeat", 0);
+		_minRepeatCount = params.getInt("minRepeatCount", 1);
 		
 		if (params.contains("amount"))
 		{
@@ -230,14 +232,20 @@ public class PhysicalDamage extends AbstractEffect
 		
 		for (int i = 0; i < _repeatCount; i++)
 		{
-			if ((i > 0) && (_chanceToRepeat > 0) && (Rnd.get(100) >= _chanceToRepeat))
+			if (_minRepeatCount > 1)
+			{
+				if ((i == _minRepeatCount) && (_chanceToRepeat > 0) && (Rnd.get(100) >= _chanceToRepeat))
+				{
+					break;
+				}
+			}
+			else if ((i > 0) && (_chanceToRepeat > 0) && (Rnd.get(100) >= _chanceToRepeat))
 			{
 				break;
 			}
 			
 			double damage = 1;
 			final boolean critical = Formulas.calcCrit(_criticalChance, effector, effected, skill);
-			
 			if (defence != -1)
 			{
 				// Trait, elements

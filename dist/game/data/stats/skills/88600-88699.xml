@@ -4331,5 +4331,11 @@
 		<!-- <font color="FF0000">Note!</font>. Available only after learning the Legendary Archer skill. Applies the legendary archer's cloak appearance on your cloak. While the buff is active, other cloak appearances cannot be applied. The effect can be cancelled by pressing Alt + Left Mouse Button. -->
 		<icon>icon.skill11872</icon>
 		<operateType>A1</operateType>
+		<conditions>
+			<condition name="OpCheckSkill">
+				<skillId>47392</skillId>
+				<affectType>CASTER</affectType>
+			</condition>
+		</conditions>
 	</skill>
 </list>

@@ -80,7 +80,9 @@
 			<item id="90045,98423" count="31" /> <!-- Magic Tablet -->
 		</skill>
 		<skill skillName="Mount Griffin" skillId="62002" skillLevel="1" getLevel="76" levelUpSp="8000" />
-		<skill skillName="Legendary Cloak" skillId="88699" skillLevel="1" getLevel="76" autoGet="true" />
+		<skill skillName="Legendary Cloak" skillId="88699" skillLevel="1" getLevel="76" autoGet="true">
+			<preRequisiteSkill id="47392" lvl="1" />
+		</skill>
 		<skill skillName="Cunning Shot" skillId="1145001" skillLevel="9" getLevel="76" autoGet="true" />
 		<skill skillName="Cunning Throw" skillId="1145007" skillLevel="4" getLevel="76" autoGet="true" />
 		<skill skillName="Force Unleashed" skillId="1145011" skillLevel="1" getLevel="76">
@@ -101,13 +103,13 @@
 		<skill skillName="Expert Advantage" skillId="1145038" skillLevel="1" getLevel="76">
 			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
-		<skill skillName="Kamael Supremacy" skillId="1145040" skillLevel="1" getLevel="76">
+		<skill skillName="Kamael Supremacy" skillId="1145040" skillLevel="1" getLevel="76" levelUpSp="8000">
 			<item id="105275,105276,105277,105278" count="1" /> <!-- Enhanced Spellbook -->
 		</skill>
-		<skill skillName="Kamael Supremacy" skillId="1145040" skillLevel="2" getLevel="76" autoGet="true" />
-		<skill skillName="Kamael Supremacy" skillId="1145040" skillLevel="3" getLevel="76" autoGet="true" />
-		<skill skillName="Kamael Supremacy" skillId="1145040" skillLevel="4" getLevel="76" autoGet="true" />
-		<skill skillName="Kamael Supremacy" skillId="1145040" skillLevel="5" getLevel="76" autoGet="true" />
+		<skill skillName="Kamael Supremacy" skillId="1145040" skillLevel="2" getLevel="76" levelUpSp="8000" />
+		<skill skillName="Kamael Supremacy" skillId="1145040" skillLevel="3" getLevel="76" levelUpSp="8000" />
+		<skill skillName="Kamael Supremacy" skillId="1145040" skillLevel="4" getLevel="76" levelUpSp="8000" />
+		<skill skillName="Kamael Supremacy" skillId="1145040" skillLevel="5" getLevel="76" levelUpSp="8000" />
 		<skill skillName="Kamael Domination" skillId="1145062" skillLevel="1" getLevel="76">
 			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
